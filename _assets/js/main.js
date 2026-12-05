@@ -15,7 +15,7 @@
     const R = inPagesDir ? '../' : '';               // prefix for links to root files
     const H = inPagesDir ? '../index.html' : '';     // prefix for home-page section anchors
 
-    const dropdownLink = 'block px-4 py-2 text-sm text-white hover:bg-accent-orange';
+    const dropdownLink = 'nav-dropdown-item';
     const submenuBox = 'absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-48 top-0 left-full z-50';
     const profileLink = 'flex items-center p-2 text-sm text-light-slate hover:bg-slate/20 hover:text-accent-orange rounded-md';
 
@@ -47,7 +47,7 @@
                         <a href="${P}research.html" class="${dropdownLink}">Research &amp; Publications</a>
                         <a href="${P}hardware-development.html" class="${dropdownLink}">Hardware &amp; Instrumentation</a>
                         <div class="relative">
-                            <a href="${P}computational-works.html" class="w-full text-left px-4 py-2 text-sm text-white hover:bg-accent-orange flex justify-between items-center">
+                            <a href="${P}computational-works.html" class="nav-dropdown-item nav-dropdown-item--flex">
                                 Computational Works <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
                             </a>
                             <div class="${submenuBox} -mt-9">
