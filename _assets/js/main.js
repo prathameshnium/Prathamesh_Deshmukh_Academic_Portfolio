@@ -88,7 +88,7 @@
                 <!-- AI / LLM / Agent Context Copy Button (copies llms.txt) -->
                 <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy profile info as llms.txt for AI assistants, LLMs, and agents" title="Copy plain-text profile info (llms.txt) for AI assistants, LLMs, or agents">
                     <i class="fas fa-copy" aria-hidden="true"></i>
-                    <span>AI Info</span>
+                    <span>llms.txt</span>
                 </button>
                 <button id="mobile-menu-button" type="button" class="text-white text-2xl" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
                     <i class="fas fa-bars" aria-hidden="true"></i>
