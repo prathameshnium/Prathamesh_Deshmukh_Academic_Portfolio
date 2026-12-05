@@ -9,6 +9,142 @@
     --ix-border: rgba(148, 163, 184, 0.5);
     --ix-text: #e2e8f0;
     --ix-muted: #a8b2d1;
+    --ix-success: #22c55e;
+}
+
+/* ---------- Header CLS reservation & performance polish ---------- */
+#site-header {
+    min-height: 4.25rem;
+}
+.card {
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.cta-button {
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ---------- Skip link (keyboard accessibility) ---------- */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0.5rem;
+    z-index: 100;
+    padding: 0.5rem 1rem;
+    background: var(--ix-accent);
+    color: var(--ix-bg);
+    font-weight: 600;
+    border-radius: 0.375rem;
+    text-decoration: none;
+}
+.skip-link:focus {
+    left: 0.75rem;
+}
+
+/* ---------- Top-bar Copy llms.txt button & responsive search ---------- */
+.site-brand {
+    font-size: 1.2rem;
+    line-height: 1.75rem;
+}
+.header-nav {
+    gap: 1.1rem;
+}
+@media (min-width: 768px) {
+    .site-brand {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+}
+@media (min-width: 1024px) {
+    .header-nav {
+        gap: 1.5rem;
+    }
+}
+.llm-copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.25;
+    white-space: nowrap;
+    color: var(--ix-accent);
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.5);
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.llm-copy-btn:hover,
+.llm-copy-btn:focus-visible {
+    background: var(--ix-accent);
+    color: var(--ix-bg);
+    border-color: var(--ix-accent);
+    outline: none;
+}
+.llm-copy-btn.copied {
+    background: rgba(34, 197, 94, 0.14);
+    border-color: var(--ix-success);
+    color: var(--ix-success);
+}
+.llm-copy-btn--compact {
+    padding: 0.25rem 0.55rem;
+    font-size: 0.75rem;
+}
+.header-search-input {
+    width: 7rem;
+    padding-right: 2rem;
+}
+.header-search-input:focus {
+    width: 12.5rem;
+}
+@media (min-width: 1024px) {
+    .header-search-input {
+        width: 8rem;
+    }
+    .header-search-input:focus {
+        width: 15rem;
+    }
+}
+
+/* ---------- Code block copy button keyboard + touch accessibility ---------- */
+.copy-button:focus-visible {
+    opacity: 1;
+    outline: 2px solid var(--ix-accent);
+    outline-offset: 2px;
+}
+@media (hover: none) {
+    .copy-button {
+        opacity: 0.9;
+    }
+}
+
+/* ---------- Blog sidebar category pills ---------- */
+[data-blog-search] {
+    padding-right: 2.5rem;
+}
+.blog-cat-btn {
+    width: 100%;
+    text-align: left;
+    padding: 0.35rem 0.65rem;
+    border-radius: 0.375rem;
+    color: var(--ix-muted);
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+.blog-cat-btn:hover,
+.blog-cat-btn:focus-visible {
+    color: var(--ix-accent);
+    background: rgba(148, 163, 184, 0.12);
+    outline: none;
+}
+.blog-cat-btn[aria-pressed="true"] {
+    color: var(--ix-bg);
+    background: var(--ix-accent);
+    border-color: var(--ix-accent);
+    font-weight: 600;
 }
 
 /* ---------- Scroll reveal ---------- */
@@ -220,5 +356,6 @@
     #scroll-progress,
     #back-to-top,
     .filter-bar,
+    .llm-copy-btn,
     .lightbox { display: none !important; }
 }

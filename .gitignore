@@ -3,3 +3,13 @@ node_modules
 
 # Claude Code local config
 .claude/
+
+# LaTeX build artifacts
+latex_cv/*.aux
+latex_cv/*.log
+latex_cv/*.out
+latex_cv/*.fls
+latex_cv/*.fdb_latexmk
+latex_cv/*.synctex.gz
+latex_cv/*.toc
+latex_cv/build/

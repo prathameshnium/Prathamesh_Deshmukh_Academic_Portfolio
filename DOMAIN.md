@@ -42,14 +42,4 @@ visitor to a domain that would not load.
 
 ## Known issues, not yet fixed
 
-- **`robots.txt` blocks `/_assets/`**, which holds the site's CSS and JS.
-  Search engines need those to render pages; this likely hurts indexing.
-- **Both `security.txt` files are expired** (`Expires: 2025-12-31`) and list
-  *different* contact addresses. `pages/security.txt` also references
-  `pgp-key.txt`, `security-acknowledgements.html` and `security-policy.html`,
-  none of which exist in this repo.
-- **Three presentation PDFs are missing** from `_assets/`, so the download links
-  on `pages/presentations.html` are dead: `Multiferroics_Year3_PPT_V2_Prathamesh_Deshmukh.pdf`,
-  `Python_Ising_Final.pdf`, `Dielectric_PPT.pdf`.
-- The footer copyright in `_assets/js/main.js` links to the `prathameshnium.github.io`
-  repository rather than this one.
+- **Three presentation PDFs are missing** from `_assets/`, if you want direct slide downloads on `pages/presentations.html`: `Multiferroics_Year3_PPT_V2_Prathamesh_Deshmukh.pdf`, `Python_Ising_Final.pdf`, `Dielectric_PPT.pdf`.

@@ -83,6 +83,7 @@ def filter_rules(css, used, icons, section):
                 section[0] = "brands" if "Brands" in family else "classic"
                 woff = FONTS[(family, weight)][1]
                 body = re.sub(r"src:[^;]+", f'src: url("{woff}") format("woff")', body)
+                body = re.sub(r"font-display:\s*block", "font-display: swap", body)
                 out.append(f"@font-face{{{body}}}")
         else:
             selectors = [s.strip() for s in prelude.split(",")]

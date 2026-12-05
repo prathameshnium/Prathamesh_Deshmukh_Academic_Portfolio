@@ -79,12 +79,18 @@
         if (!targets.length) return;
 
         const siblingCount = new Map();
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        const hiddenTargets = [];
         targets.forEach(node => {
+            // Never hide elements already inside the initial viewport (prevents above-the-fold flash/CLS).
+            if (node.getBoundingClientRect().top < vh * 0.92) return;
             const n = siblingCount.get(node.parentElement) || 0;
             siblingCount.set(node.parentElement, n + 1);
             node.dataset.revealIndex = String(n);
             node.classList.add('js-reveal');
+            hiddenTargets.push(node);
         });
+        if (!hiddenTargets.length) return;
 
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -102,7 +108,7 @@
             });
         }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-        targets.forEach(node => observer.observe(node));
+        hiddenTargets.forEach(node => observer.observe(node));
     }
 
     // ---------- Search / tag / sort filter ----------
@@ -350,8 +356,64 @@
         });
     }
 
-    setupScrollChrome();
-    setupFilters();
-    setupReveal();
-    setupLightbox();
+    // ---------- Blog sidebar search & category filter ----------
+    function setupBlogFilter() {
+        const searchInput = document.querySelector('[data-blog-search]');
+        const posts = Array.from(document.querySelectorAll('[data-blog-post]'));
+        if (!posts.length || !searchInput) return;
+
+        const catButtons = Array.from(document.querySelectorAll('[data-blog-category]'));
+        const emptyNotice = document.getElementById('blog-empty-state');
+        let activeCategory = '';
+
+        const apply = () => {
+            const terms = searchInput.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+            let shown = 0;
+            posts.forEach(post => {
+                const cats = (post.dataset.categories || '').toLowerCase().split(',').map(s => s.trim());
+                const text = post.textContent.toLowerCase();
+                const matchText = terms.every(t => text.includes(t));
+                const matchCat = !activeCategory || cats.includes(activeCategory);
+                const visible = matchText && matchCat;
+                post.hidden = !visible;
+                post.classList.toggle('is-filtered-out', !visible);
+                if (visible) shown++;
+            });
+            if (emptyNotice) emptyNotice.hidden = shown > 0;
+        };
+
+        searchInput.addEventListener('input', apply);
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && searchInput.value) {
+                searchInput.value = '';
+                apply();
+            }
+        });
+
+        catButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const cat = (btn.dataset.blogCategory || '').toLowerCase();
+                activeCategory = activeCategory === cat ? '' : cat;
+                catButtons.forEach(b => {
+                    const isPressed = (b.dataset.blogCategory || '').toLowerCase() === activeCategory;
+                    b.setAttribute('aria-pressed', String(isPressed));
+                });
+                apply();
+            });
+        });
+    }
+
+    function initInteractive() {
+        setupScrollChrome();
+        setupFilters();
+        setupBlogFilter();
+        setupReveal();
+        setupLightbox();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initInteractive);
+    } else {
+        initInteractive();
+    }
 })();

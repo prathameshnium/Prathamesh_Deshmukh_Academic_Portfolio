@@ -1,0 +1,42 @@
+\documentclass[a4paper,10pt]{article}
+\input{sections/preamble}
+
+\begin{document}
+
+\input{sections/header}
+
+\section*{Technical Profile}
+Experimental condensed matter physics PhD scholar specializing in custom cryogenic measurement hardware, low-noise signal conditioning, and Python-based laboratory instrument automation. Lead developer of the open-source PICA automation suite and ITMS cryogenic probe hardware validated up to 14~T and across 24 orders of magnitude in electrical resistance ($10^{-8}$ to $10^{16}~\Omega$).
+
+\section*{Core Technical Skills}
+\begin{itemize}[leftmargin=*, itemsep=0.4ex]
+    \item \textbf{Lab Automation \& Software:} Python (\texttt{PyVISA}, \texttt{PyMeasure}, NumPy, Pandas, SciPy, Matplotlib, Tkinter), SCPI/GPIB/VISA instrument control, multiprocessing UI-isolated acquisition, OriginPro Python automation (\texttt{originpro}), Git, \LaTeX, HTML/JavaScript.
+    \item \textbf{Instrumentation \& Hardware:} Cryogenic probe design and fabrication (LN$_2$ dewars 77--320~K; Quantum Design PPMS 5--380~K, 14~T), high-vacuum systems ($10^{-5}$~torr), RG178 micro-coaxial low-noise cabling, sapphire thermal stages, custom glass-epoxy PCB layout, opto-electronic laser integration (650~nm), PID temperature control.
+    \item \textbf{Hardware Interfaced:} Keithley (6221, 2182A, 2400, 6517B), Keysight (E4980A, E4991B), LakeShore (340, 350), Cryo-con, Novocontrol Alpha-AN, Quantum Design PPMS, Pfeiffer HiCube Vacuum Station.
+    \item \textbf{Characterization \& Analysis:} Broadband dielectric and magnetodielectric spectroscopy, I--V / R--T / pyroelectric transport, VSM magnetometry, neutron powder diffraction, XRD, UV--Vis/Raman spectroscopy, FullProf Suite, OriginPro, MATLAB; coursework/training in COMSOL Multiphysics.
+\end{itemize}
+
+\section*{Key Instrumentation \& Software Projects}
+\begin{itemize}[leftmargin=*, itemsep=0.5ex]
+    \item \textbf{PICA (Python-based Instrument Control and Automation):} \textbf{Deshmukh, P.}, \& Mukherjee, S. Open-source (MIT) modular Python suite (\texttt{pica-suite}, v1.0.8) with a central Tkinter launcher and fault-tolerant multiprocessing architecture automating I--V, R--T, capacitance/dielectric (20~Hz--2~MHz), pyroelectric ($\sim 10^{-15}$~A resolution), and memristor measurements from $10^{-8}$ to $10^{16}~\Omega$. \\
+    \textit{Zenodo DOI:} \href{https://doi.org/10.5281/zenodo.18377216}{10.5281/zenodo.18377216} \quad -- \quad \textit{OSF Preprint (Dec 2025):} \href{https://doi.org/10.17605/OSF.IO/7QK2S}{10.17605/OSF.IO/7QK2S}.
+
+    \item \textbf{ITMS Hardware (Integrated Transport Measurement System):} Open-source hardware designs (CC BY-SA 4.0) including BOM, wiring schematics, and assembly documentation for modular LN$_2$ (high-voltage pyroelectric \& variable-range transport) and 14~T PPMS multifunctional probes. \\
+    \textit{Repository:} \href{https://github.com/prathameshnium/ITMS-Hardware}{github.com/prathameshnium/ITMS-Hardware} \quad -- \quad \textit{Documentation:} \href{https://prathameshnium.github.io/ITMS-Hardware/}{ITMS Docs}.
+
+    \item \textbf{Kusanagi-AI:} Open-source (MIT) local and browser-based AI toolkit for researchers using Ollama (offline Tkinter desktop apps for RAG over PDFs and multi-model chat) and client-side API workflows with no intermediary server. \href{https://github.com/prathameshnium/Kusanagi-AI}{github.com/prathameshnium/Kusanagi-AI}.
+
+    \item \textbf{Analysis \& Automation Toolkits:} \href{https://github.com/prathameshnium/Solid-State-Physics-Calculators}{Solid-State-Physics-Calculators} (Arrhenius, Mott-VRH, Curie--Weiss fits), \href{https://github.com/prathameshnium/Python-for-OriginPro}{Python-for-OriginPro} (\texttt{originpro} plotting/fitting pipelines), and \href{https://github.com/prathameshnium/Physics-Simulation-Toolkit}{Physics-Simulation-Toolkit} (Ising \& dielectric simulations).
+
+    \item \textbf{Lean 4 Formalization Contributor:} Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community \href{https://github.com/lefttosolve2/open-math-agents}{\texttt{open-math-agents}} repository (\href{https://lefttosolve.com/a/prathameshnium}{Left to Solve profile}).
+\end{itemize}
+
+\newpage
+\input{sections/education}
+\input{sections/phd_research}
+\input{sections/publications}
+\input{sections/conferences}
+\input{sections/awards}
+\input{sections/certificates}
+
+\end{document}

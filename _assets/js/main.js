@@ -20,12 +20,13 @@
     const profileLink = 'flex items-center p-2 text-sm text-light-slate hover:bg-slate/20 hover:text-accent-orange rounded-md';
 
     const headerHTML = `
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="${R}index.html" class="text-2xl font-bold text-white font-serif">Prathamesh Deshmukh</a>
-            <nav class="hidden md:flex items-center space-x-6">
+        <a href="#main-content" class="skip-link">Skip to content</a>
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center gap-3">
+            <a href="${R}index.html" class="site-brand font-bold text-white font-serif whitespace-nowrap">Prathamesh Deshmukh</a>
+            <nav class="hidden md:flex items-center header-nav" aria-label="Main navigation">
                 <a href="${R}index.html" class="nav-link">Home</a>
                 <div id="about-container" class="relative nav-dropdown">
-                    <button id="about-button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="about-menu">
+                    <button id="about-button" type="button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="about-menu">
                         About <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
                     </button>
                     <div id="about-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-56 top-full left-0 mt-2 z-50">
@@ -38,7 +39,7 @@
                     </div>
                 </div>
                 <div id="skills-container" class="relative nav-dropdown">
-                    <button id="skills-button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="skills-menu">
+                    <button id="skills-button" type="button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="skills-menu">
                         Skills <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
                     </button>
                     <div id="skills-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-56 top-full left-0 mt-2 z-50">
@@ -60,7 +61,7 @@
                     </div>
                 </div>
                 <div id="contact-container" class="relative nav-dropdown">
-                    <button id="contact-button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="contact-menu">
+                    <button id="contact-button" type="button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="contact-menu">
                         Contact <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
                     </button>
                     <div id="contact-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-56 top-full left-0 mt-2 z-50">
@@ -71,23 +72,33 @@
                         <a href="https://x.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="${profileLink}"><i class="fab fa-x-twitter w-6 mr-2" aria-hidden="true"></i> X (Twitter)</a>
                     </div>
                 </div>
-                <form action="${P}search.html" method="GET" class="relative ml-4 group">
-                    <input type="search" name="q" placeholder="Search..." class="bg-card-bg border border-gray-700 rounded-lg w-32 py-1 px-3 text-sm text-light-slate focus:outline-none focus:border-accent-orange focus:w-64 transition-all duration-300">
+                <button type="button" class="llm-copy-btn" data-copy-llm aria-label="Copy llms.txt Markdown context for LLMs" title="Copy llms.txt (Markdown context for AI)">
+                    <i class="fas fa-copy" aria-hidden="true"></i>
+                    <span>Copy llms.txt</span>
+                </button>
+                <form action="${P}search.html" method="GET" class="relative group">
+                    <input type="search" name="q" placeholder="Search..." aria-label="Search site" class="header-search-input bg-card-bg border border-gray-700 rounded-lg py-1 px-3 text-sm text-light-slate focus:outline-none focus:border-accent-orange transition-all duration-300">
                     <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate group-focus-within:text-accent-orange transition-colors" aria-label="Submit search">
                         <i class="fas fa-search" aria-hidden="true"></i>
                     </button>
                 </form>
             </nav>
-            <button id="mobile-menu-button" class="md:hidden text-white text-2xl" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
-                <i class="fas fa-bars" aria-hidden="true"></i>
-            </button>
+            <div class="flex items-center gap-3 md:hidden">
+                <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm aria-label="Copy llms.txt Markdown context for LLMs" title="Copy llms.txt">
+                    <i class="fas fa-copy" aria-hidden="true"></i>
+                    <span>llms.txt</span>
+                </button>
+                <button id="mobile-menu-button" type="button" class="text-white text-2xl" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
         <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
             <div class="my-2">
                 <a href="${R}index.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Home</a>
             </div>
             <div class="my-2">
-                <button class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-about-menu">
+                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-about-menu">
                     <span>About</span>
                     <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
                 </button>
@@ -101,7 +112,7 @@
                 </div>
             </div>
             <div class="my-2">
-                <button class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-skills-menu">
+                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-skills-menu">
                     <span>Skills</span>
                     <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
                 </button>
@@ -117,7 +128,7 @@
                 </div>
             </div>
             <div class="my-2">
-                <button class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-contact-menu">
+                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-contact-menu">
                     <span>Contact</span>
                     <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
                 </button>
@@ -143,7 +154,7 @@
                 <a href="https://bsky.app/profile/prathameshnium.bsky.social" target="_blank" rel="noopener noreferrer" class="social-icon text-2xl" aria-label="BlueSky"><i class="fab fa-bluesky" aria-hidden="true"></i></a>
                 <a href="https://fediscience.org/@prathamesh" target="_blank" rel="noopener noreferrer" class="social-icon text-2xl" aria-label="Mastodon"><i class="fab fa-mastodon" aria-hidden="true"></i></a>
                 <div class="relative" id="footer-more-links-container">
-                    <button id="footer-more-links-button" class="social-icon text-2xl" aria-label="More social and academic links" aria-haspopup="true" aria-expanded="false" aria-controls="footer-more-links-menu">
+                    <button id="footer-more-links-button" type="button" class="social-icon text-2xl" aria-label="More social and academic links" aria-haspopup="true" aria-expanded="false" aria-controls="footer-more-links-menu">
                         <i class="fas fa-ellipsis-h" aria-hidden="true"></i>
                     </button>
                     <div id="footer-more-links-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg p-2 w-max bottom-full mb-2 left-1/2 -translate-x-1/2 z-50">
@@ -159,21 +170,77 @@
                     </div>
                 </div>
             </div>
-            <div class="mb-6">
+            <div class="mb-6 flex justify-center items-center flex-wrap gap-4 text-sm">
                 <a href="${P}sitemap.html" class="hover:text-accent-orange transition-colors">Sitemap &amp; Link Directory</a>
+                <span aria-hidden="true" class="text-slate">&middot;</span>
+                <a href="${R}llms.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">llms.txt</a>
+                <span aria-hidden="true" class="text-slate">&middot;</span>
+                <a href="${R}llms-full.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">llms-full.txt</a>
             </div>
-            <p><a href="https://github.com/prathameshnium/prathameshnium.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">&copy; 2026 Prathamesh Keshao Deshmukh. All Rights Reserved.</a></p>
+            <p><a href="https://github.com/prathameshnium/Prathamesh_Deshmukh/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">&copy; 2026 Prathamesh Keshao Deshmukh. All Rights Reserved.</a></p>
         </div>`;
 
-    // Hide the preloader as soon as the page is parsed and the header/footer are
-    // injected. Waiting for 'load' kept the page hidden until every font, icon
-    // font and image had finished downloading.
-    document.addEventListener('DOMContentLoaded', () => {
-        const preloader = document.getElementById('preloader');
-        if (preloader) {
-            preloader.style.display = 'none';
+    // Shared clipboard writer with non-HTTPS fallback
+    function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+            return navigator.clipboard.writeText(text);
         }
-    });
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand('copy');
+        area.remove();
+        return Promise.resolve();
+    }
+
+    // Top-bar Copy llms.txt button (cached after first fetch)
+    let llmTextPromise = null;
+    function getLlmText() {
+        if (!llmTextPromise) {
+            llmTextPromise = fetch(`${R}llms.txt`)
+                .then(res => {
+                    if (!res.ok) throw new Error('HTTP ' + res.status);
+                    return res.text();
+                })
+                .catch(err => {
+                    llmTextPromise = null;
+                    throw err;
+                });
+        }
+        return llmTextPromise;
+    }
+
+    function setupLlmCopyButtons() {
+        document.querySelectorAll('[data-copy-llm]').forEach(button => {
+            const originalHtml = button.innerHTML;
+            const originalLabel = button.getAttribute('aria-label') || 'Copy llms.txt';
+            let resetTimer;
+
+            button.addEventListener('click', () => {
+                clearTimeout(resetTimer);
+                getLlmText()
+                    .then(text => copyText(text))
+                    .then(() => {
+                        button.innerHTML = '<i class="fas fa-check" aria-hidden="true"></i><span>Copied!</span>';
+                        button.classList.add('copied');
+                        button.setAttribute('aria-label', 'llms.txt copied to clipboard');
+                        resetTimer = setTimeout(() => {
+                            button.innerHTML = originalHtml;
+                            button.classList.remove('copied');
+                            button.setAttribute('aria-label', originalLabel);
+                        }, 2000);
+                    })
+                    .catch(() => {
+                        // Graceful fallback (e.g., local file:// CORS block): open llms.txt directly.
+                        window.open(`${R}llms.txt`, '_blank', 'noopener,noreferrer');
+                    });
+            });
+        });
+    }
 
     // Fallback images without inline onerror handlers (CSP-friendly):
     // <img src="..." data-fallback-src="...">
@@ -192,8 +259,8 @@
         });
     }
 
-    // Generic dropdown handler (hover + click + Escape) used for the
-    // "more links" menus on the home page and in the footer
+    // Generic dropdown handler (hover + click + Escape) used for top-level
+    // desktop hubs and the "more links" menus
     function setupDropdown(containerId, buttonId, menuId) {
         const container = document.getElementById(containerId);
         const button = document.getElementById(buttonId);
@@ -218,7 +285,7 @@
                 menuTimeout = setTimeout(() => {
                     menu.classList.add('hidden');
                     button.setAttribute('aria-expanded', 'false');
-                }, 200); // delay allows moving the mouse into the menu
+                }, 200);
             }
         };
 
@@ -249,8 +316,6 @@
     }
 
     // Hover behavior for nested fly-out submenus inside the desktop dropdowns.
-    // Scoped to `.relative` wrappers that live *inside* a `.dropdown-menu` so it
-    // only wires the nested fly-outs; the top-level hubs are owned by setupDropdown.
     function setupDesktopSubmenus() {
         document.querySelectorAll('header nav .dropdown-menu .relative').forEach(item => {
             const menu = item.querySelector('.dropdown-menu');
@@ -260,7 +325,6 @@
 
             item.addEventListener('mouseenter', () => {
                 clearTimeout(timeout);
-                // Hide any other open submenus at the same level
                 item.parentElement.querySelectorAll(':scope > .relative > .dropdown-menu').forEach(m => {
                     if (m !== menu) m.classList.add('hidden');
                 });
@@ -270,7 +334,7 @@
             item.addEventListener('mouseleave', () => {
                 timeout = setTimeout(() => {
                     menu.classList.add('hidden');
-                }, 200); // delay allows moving the mouse into the submenu
+                }, 200);
             });
         });
     }
@@ -292,27 +356,55 @@
         });
     }
 
-    // Everything that reacts to scrolling runs from a single rAF-throttled
-    // listener, so a fast scroll can't queue up layout reads per event.
+    // Mark the current page in the navigation for accessibility
+    function markActiveNav() {
+        const currentPath = window.location.pathname.replace(/\/$/, '/index.html');
+        document.querySelectorAll('header nav a[href]').forEach(link => {
+            const href = link.getAttribute('href');
+            if (!href || href.startsWith('#') || href.startsWith('http')) return;
+            try {
+                const resolved = new URL(href, window.location.href).pathname;
+                if (resolved === currentPath) {
+                    link.setAttribute('aria-current', 'page');
+                    if (link.classList.contains('nav-link')) {
+                        link.classList.add('active');
+                    }
+                }
+            } catch (_) { /* ignore */ }
+        });
+    }
+
+    // Scroll effects: header elevation + active section link on home page.
+    // Section offsets are cached and updated on resize to avoid layout thrashing on scroll.
     function setupScrollEffects() {
         const pageHeader = document.querySelector('header');
-        const sections = document.querySelectorAll('main section[id]');
-        const navLinks = document.querySelectorAll('header nav a[href^="#"], header nav a[href*="index.html#"]');
+        const sections = Array.from(document.querySelectorAll('main section[id]'));
+        const navLinks = Array.from(document.querySelectorAll('header nav a[href^="#"], header nav a[href*="index.html#"]'));
         const highlightNav = sections.length > 0 && navLinks.length > 0;
         if (!pageHeader && !highlightNav) return;
 
+        let sectionOffsets = [];
+        const measure = () => {
+            if (!highlightNav) return;
+            sectionOffsets = sections.map(section => ({
+                id: section.getAttribute('id'),
+                top: section.offsetTop - 80
+            }));
+        };
+
         const update = () => {
+            const y = window.scrollY;
             if (pageHeader) {
-                pageHeader.classList.toggle('scrolled', window.scrollY > 50);
+                pageHeader.classList.toggle('scrolled', y > 50);
             }
             if (!highlightNav) return;
 
             let current = '';
-            sections.forEach(section => {
-                if (window.scrollY >= section.offsetTop - 70) {
-                    current = section.getAttribute('id');
+            for (let i = 0; i < sectionOffsets.length; i++) {
+                if (y >= sectionOffsets[i].top) {
+                    current = sectionOffsets[i].id;
                 }
-            });
+            }
 
             navLinks.forEach(link => {
                 link.classList.toggle('active', Boolean(current) && link.getAttribute('href').endsWith('#' + current));
@@ -329,6 +421,12 @@
             });
         }, { passive: true });
 
+        window.addEventListener('resize', () => {
+            measure();
+            update();
+        }, { passive: true });
+
+        measure();
         update();
     }
 
@@ -339,8 +437,9 @@
             wrapper.className = 'relative group';
 
             const copyButton = document.createElement('button');
+            copyButton.type = 'button';
             copyButton.className = 'copy-button';
-            copyButton.innerHTML = '<i class="fas fa-copy mr-2"></i> Copy';
+            copyButton.innerHTML = '<i class="fas fa-copy mr-2" aria-hidden="true"></i> Copy';
             copyButton.setAttribute('aria-label', 'Copy code to clipboard');
 
             block.parentNode.insertBefore(wrapper, block);
@@ -349,12 +448,12 @@
 
             copyButton.addEventListener('click', () => {
                 const code = block.querySelector('code')?.innerText || block.innerText;
-                navigator.clipboard.writeText(code).then(() => {
-                    copyButton.innerHTML = '<i class="fas fa-check mr-2"></i> Copied!';
+                copyText(code).then(() => {
+                    copyButton.innerHTML = '<i class="fas fa-check mr-2" aria-hidden="true"></i> Copied!';
                     copyButton.classList.add('copied');
 
                     setTimeout(() => {
-                        copyButton.innerHTML = '<i class="fas fa-copy mr-2"></i> Copy';
+                        copyButton.innerHTML = '<i class="fas fa-copy mr-2" aria-hidden="true"></i> Copy';
                         copyButton.classList.remove('copied');
                     }, 2000);
                 });
@@ -364,20 +463,6 @@
 
     // Copy a ready-made citation ([data-citation]) or a DOI link ([data-copy-doi])
     function setupCitationButtons() {
-        const copyText = text => {
-            if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
-            const area = document.createElement('textarea');
-            area.value = text;
-            area.setAttribute('readonly', '');
-            area.style.position = 'fixed';
-            area.style.opacity = '0';
-            document.body.appendChild(area);
-            area.select();
-            document.execCommand('copy');
-            area.remove();
-            return Promise.resolve();
-        };
-
         document.querySelectorAll('[data-citation], [data-copy-doi]').forEach(button => {
             const isDoi = button.hasAttribute('data-copy-doi');
             const originalHtml = button.innerHTML;
@@ -398,25 +483,37 @@
         });
     }
 
-    // Load the interactive layer (scroll reveal, filters, lightbox) next to this
-    // file. The script waits for its stylesheet so nothing animates unstyled.
-    function loadInteractive() {
+    // Fallback loader only if a page did not directly include interactive.css / interactive.js
+    function ensureInteractive() {
         if (!thisScript || !thisScript.src) return;
+        const hasScript = Boolean(document.querySelector('script[src*="interactive.js"]'));
+        const hasCss = Boolean(document.querySelector('link[href*="interactive.css"]'));
+        if (hasScript && hasCss) return;
+
         const jsBase = thisScript.src.replace(/[^/]*$/, '');
-        const link = document.createElement('link');
-        link.rel = 'stylesheet';
-        link.href = jsBase + '../interactive.css';
         const loadScript = () => {
+            if (hasScript) return;
             const script = document.createElement('script');
             script.src = jsBase + 'interactive.js';
             document.body.appendChild(script);
         };
-        link.addEventListener('load', loadScript);
-        link.addEventListener('error', loadScript);
-        document.head.appendChild(link);
+        if (!hasCss) {
+            const link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = jsBase + '../interactive.css';
+            link.addEventListener('load', loadScript);
+            link.addEventListener('error', loadScript);
+            document.head.appendChild(link);
+        } else {
+            loadScript();
+        }
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
+    function init() {
+        // Hide any legacy preloader if present
+        const preloader = document.getElementById('preloader');
+        if (preloader) preloader.style.display = 'none';
+
         // Inject the shared header and footer
         const header = document.getElementById('site-header');
         if (header) {
@@ -435,7 +532,6 @@
             const menu = document.getElementById(button.getAttribute('aria-controls'));
             if (!menu) return;
 
-            // classList.toggle returns true when the class was *added*
             const isHidden = menu.classList.toggle('hidden');
             button.setAttribute('aria-expanded', String(!isHidden));
             const icon = button.querySelector('i');
@@ -445,17 +541,24 @@
             }
         });
 
-        // Top-level desktop hubs: hover + click + Escape via the generic handler
         ['about', 'skills', 'contact'].forEach(k =>
             setupDropdown(`${k}-container`, `${k}-button`, `${k}-menu`));
         setupDropdown('more-links-container', 'more-links-button', 'more-links-menu');
         setupDropdown('footer-more-links-container', 'footer-more-links-button', 'footer-more-links-menu');
         setupDesktopSubmenus();
         setupMobileMenu();
+        markActiveNav();
+        setupLlmCopyButtons();
         setupCopyButtons();
         setupCitationButtons();
         setupImageFallbacks();
         setupScrollEffects();
-        loadInteractive();
-    });
+        ensureInteractive();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
 })();

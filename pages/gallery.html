@@ -19,21 +19,20 @@
     <link rel="shortcut icon" href="../favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
+    <link rel="preload" href="../_assets/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../_assets/fonts.css">
     <link rel="stylesheet" href="../_assets/vendor/fontawesome/icons.css">
 <link rel="stylesheet" href="../_assets/style.css">
+<link rel="stylesheet" href="../_assets/interactive.css">
 </head>
 <body class="antialiased font-sans bg-dark-bg text-gray-200">
-    <div id="preloader" class="fixed top-0 left-0 w-full h-full bg-dark-bg flex justify-center items-center z-[100]">
-        <div class="loader"></div>
-    </div>
     <!-- Header & Navigation -->
     <header id="site-header" class="bg-dark-bg/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700"></header>
 
-    <main class="container mx-auto px-6 py-12">
+    <main id="main-content" class="container mx-auto px-6 py-12">
         <section id="gallery-content" class="py-10 max-w-6xl mx-auto">
             <div class="text-center mb-12">
-                <h2 class="text-4xl md:text-5xl font-bold section-title mb-2">Visual Works & Data</h2>
+                <h1 class="text-4xl md:text-5xl font-bold section-title mb-2">Visual Works & Data</h1>
                 <p class="text-lg text-slate">A collection of images from my research, including data visualizations and experimental setups.</p>
             </div>
             
@@ -42,7 +41,7 @@
                 <!-- Item 1 -->
                 <div class="card rounded-lg overflow-hidden">
                     <a href="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/kusanagi-ai/One_Tail_Screenshot.jpg" data-lightbox="gallery" data-title="Kusanagi-AI: One Tail Screenshot">
-                        <img src="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/kusanagi-ai/One_Tail_Screenshot.jpg" alt="Kusanagi-AI: One Tail Screenshot" class="w-full h-48 object-cover">
+                        <img decoding="async" src="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/kusanagi-ai/One_Tail_Screenshot.jpg" alt="Kusanagi-AI: One Tail Screenshot" class="w-full h-48 object-cover">
                     </a>
                     <div class="p-4 text-center">
                         <h3 class="font-semibold text-white">Kusanagi-AI</h3>
@@ -79,5 +78,6 @@
     <footer id="site-footer" class="border-t border-gray-800 bg-dark-bg py-8"></footer>
 
     <script src="../_assets/js/main.js" defer></script>
+    <script src="../_assets/js/interactive.js" defer></script>
 </body>
 </html>

@@ -74,5 +74,10 @@
         "url": "https://fediscience.org/@prathamesh",
         "title": "Prathamesh Deshmukh on Mastodon (Fediscience)",
         "content": "Academic social media profile for Prathamesh Deshmukh on Fediscience (Mastodon). Follow for open science, physics research, and academic discussions. Handle is @prathamesh@fediscience.org."
+    },
+    {
+        "url": "https://lefttosolve.com/a/prathameshnium",
+        "title": "Prathamesh Deshmukh on Left to Solve (Lean 4)",
+        "content": "Lean 4 formalization contributor profile for Prathamesh Deshmukh (prathameshnium). Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community open-math-agents repository."
     }
 ]

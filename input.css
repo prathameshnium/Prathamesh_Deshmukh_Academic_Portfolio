@@ -33,36 +33,13 @@
         background-color: theme('colors.dark-bg/90');
         backdrop-filter: blur(16px);
     }
-    
-    #preloader {
-        position: fixed;
-        top: 0;
-        left: 0; 
-        width: 100%;
-        height: 100%;
-        background-color: theme('colors.dark-bg');
-        z-index: 9999;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+
+    #site-header {
+        min-height: 4.25rem;
     }
-    
-    .loader { 
-        border: 8px solid theme('colors.slate');
-        border-top: 8px solid theme('colors.accent-orange');
-        border-radius: 50%; 
-        width: 60px;
-        height: 60px;
-        animation: spin 2s linear infinite;
-    }
-    
-    @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-    }
-    
+
     .section-title { font-family: theme('fontFamily.serif'); color: theme('colors.true-white'); }
-    .card { background-color: theme('colors.card-bg'); border: 1px solid theme('colors.slate / 50%'); transition: all 0.3s ease-in-out; }
+    .card { background-color: theme('colors.card-bg'); border: 1px solid theme('colors.slate / 50%'); transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
     .card:hover { border-color: theme('colors.accent-orange'); transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(251, 191, 36, 0.1), 0 4px 6px -2px rgba(251, 191, 36, 0.05); }
     .nav-link { transition: color 0.3s, border-bottom-color 0.3s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
     .nav-link:hover, .nav-link.active { color: theme('colors.accent-orange'); }
@@ -74,7 +51,7 @@
     .timeline-item { position: relative; margin-bottom: 2.5rem; }
     .timeline-item:last-child { margin-bottom: 0; }
     .timeline-dot { position: absolute; left: -2.0625rem; top: 0.25rem; height: 1rem; width: 1rem; background-color: theme('colors.accent-orange'); border-radius: 50%; border: 2px solid theme('colors.card-bg'); }
-    .cta-button { transition: all 0.3s ease; }
+    .cta-button { transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
     .cta-button:hover { background-color: theme('colors.accent-orange'); color: theme('colors.dark-bg'); transform: translateY(-3px); box-shadow: 0 4px 6px theme('colors.accent-orange / 20%'); }
     .social-icon { transition: transform 0.2s ease-in-out, color 0.2s ease-in-out; color: theme('colors.light-slate'); }
     .social-icon:hover { transform: translateY(-3px) scale(1.1); color: theme('colors.accent-orange'); }
