@@ -49,7 +49,7 @@ This repository hosts the source code for my **Academic Portfolio** ([live site]
 
 - **Research Focus:** Synthesis and low-temperature characterization of multiferroic and magnetoelectric composites, neutron & X-ray diffraction, cryogenic probe design, and open-source lab instrumentation software.
 - **Public CVs:** Modular LaTeX sources live in [`latex_cv/`](latex_cv/), compiling into both the [Academic CV](_assets/Deshmukh_Prathamesh_CV_2026.pdf) and [Technical CV](_assets/Deshmukh_Prathamesh_CV_Technical_2026.pdf).
-- **AI / LLM / Agent Context:** Machine-readable summaries are published at [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) (with a one-click **Copy for AI** button in the site header).
+- **AI / LLM / Agent Context:** Machine-readable summaries are published at [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) (with a one-click **Copy Info for AI** button in the site header).
 - **Contact:** **prathameshnium[at]duck[dot]com**.
 
 ---
