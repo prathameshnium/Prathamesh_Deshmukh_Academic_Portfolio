@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Academic Portfolio Website of Prathamesh K. Deshmukh",
   "scripts": {
-    "build": "npx tailwindcss -i ./input.css -o ./_assets/style.css --minify"
+    "build": "tailwindcss -i ./input.css -o ./_assets/style.css --minify"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.0"

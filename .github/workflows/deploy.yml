@@ -3,6 +3,16 @@ name: Build and Deploy to GitHub Pages
 on:
   push:
     branches: [ "main" ]
+    paths-ignore:
+      - 'AGENTS.md'
+      - 'README.md'
+      - 'DOMAIN.md'
+      - 'latex_cv/**'
+      - 'tools/**'
+      - '.gitignore'
+      - '.claude/**'
+      - 'index.rst'
+      - 'Deshmukh_Prathamesh_Publications_OpenAlex.txt'
   workflow_dispatch:
 
 permissions:
@@ -14,35 +24,30 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
-env:
-  # Opts into the latest Node 24 runtime for Actions to eliminate deprecation warnings
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        uses: actions/setup-node@v6
         with:
-          node-version: '22'
+          node-version: '24'
           cache: 'npm'
 
-      - name: Install dependencies
-        # npm ci is faster and stricter for CI environments
-        run: npm ci
-
-      - name: Build the site
-        # This generates ./_assets/style.css as seen in your logs
-        run: npm run build
-
-      - name: Stage site files
+      - name: Build CSS & stage site
         # Publish only what the site serves, so node_modules, build config and
         # repo docs never reach the live site.
         run: |
+          npm ci --no-audit --no-fund --prefer-offline
+          ./node_modules/.bin/tailwindcss -i ./input.css -o ./_assets/style.css --minify
           mkdir -p _site/.well-known
           cp -r *.html pages _assets _site/
           cp favicon.ico favicon-*.png apple-touch-icon.png android-chrome-*.png site.webmanifest _site/
@@ -51,10 +56,12 @@ jobs:
           rm -f _site/_assets/README.md
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        uses: actions/deploy-pages@v5
+        with:
+          reporting_interval: 2000
