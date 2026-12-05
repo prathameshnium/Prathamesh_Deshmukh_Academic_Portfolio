@@ -19,23 +19,22 @@
     <link rel="shortcut icon" href="../favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
+    <link rel="preload" href="../_assets/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../_assets/fonts.css">
     <link rel="stylesheet" href="../_assets/vendor/fontawesome/icons.css">
 <link rel="stylesheet" href="../_assets/style.css">
+<link rel="stylesheet" href="../_assets/interactive.css">
     
 </head>
 <body class="antialiased font-sans bg-dark-bg text-gray-200">
-    <div id="preloader">
-        <div class="loader"></div>
-    </div>
     <header id="site-header" class="bg-dark-bg/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700"></header>
 
-    <main class="container mx-auto px-6 py-12">
+    <main id="main-content" class="container mx-auto px-6 py-12">
 
         <section id="about" class="py-20 text-center">
             <div class="w-full max-w-4xl mx-auto">
                 <i class="fas fa-atom text-5xl text-accent-orange mb-4" aria-hidden="true"></i>
-                <h2 class="text-5xl font-bold section-title mb-4">Sudip Mukherjee Materials Physics Lab</h2>
+                <h1 class="text-5xl font-bold section-title mb-4">Sudip Mukherjee Materials Physics Lab</h1>
                 <p class="text-lg max-w-3xl mx-auto mb-8 text-light-slate">
                     We are a research group focused on materials science and condensed matter physics, operating within the UGC-DAE CSR. Our lab is dedicated to the advanced characterization of electronic and optical properties of novel materials. All our systems are fully automated with custom LabVIEW and Python programs for precise and efficient data acquisition.
                 </p>
@@ -188,6 +187,7 @@
     <footer id="site-footer" class="border-t border-gray-800 bg-dark-bg py-8"></footer>
 
     <script src="../_assets/js/main.js" defer></script>
+    <script src="../_assets/js/interactive.js" defer></script>
 
 </body>
 </html>

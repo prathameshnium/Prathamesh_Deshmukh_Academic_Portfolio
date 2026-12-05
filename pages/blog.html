@@ -25,19 +25,20 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
     <link rel="stylesheet" href="../_assets/vendor/fontawesome/icons.css">
+<link rel="preload" href="../_assets/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../_assets/fonts.css">
     <link rel="stylesheet" href="../_assets/style.css">
+    <link rel="stylesheet" href="../_assets/interactive.css">
 
 </head>
 <body class="antialiased font-sans bg-dark-bg text-gray-200">
-    <div id="preloader"><div class="loader"></div></div>
     <!-- Header & Navigation -->
     <header id="site-header" class="bg-dark-bg/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700"></header>
 
-    <main class="container mx-auto px-6 py-12">
+    <main id="main-content" class="container mx-auto px-6 py-12">
         <section id="blog-posts" class="py-10 max-w-6xl mx-auto">
             <div class="text-center mb-12">
-                <h2 class="text-4xl md:text-5xl font-bold section-title mb-2">Notes & Insights</h2>
+                <h1 class="text-4xl md:text-5xl font-bold section-title mb-2">Notes & Insights</h1>
                 <p class="text-lg text-slate">Thoughts on physics, programming, and the life of a researcher.</p>
             </div>
 
@@ -45,9 +46,9 @@
                 <!-- Main Content -->
                 <div class="w-full lg:w-2/3">
                     <div class="space-y-12">
-                        <!-- Sample Blog Post -->
-                        <div class="card p-8 rounded-lg">
-                            <h3 class="text-3xl font-semibold text-white mb-4">The Rise of Local AI: Privacy, Power, and Portability</h3>
+                        <!-- Blog Post -->
+                        <article id="post-local-ai" class="card p-8 rounded-lg" data-blog-post data-categories="Scientific Programming, Local AI">
+                            <h2 class="text-3xl font-semibold text-white mb-4">The Rise of Local AI: Privacy, Power, and Portability</h2>
                             <p class="text-sm text-light-slate mb-4">Posted on November 15, 2025</p>
                             <div class="text-light-slate space-y-4">
                                 <p>In an era dominated by cloud-based services, a new paradigm is quietly gaining momentum: local AI. The ability to run powerful artificial intelligence models directly on your own hardware is no longer a futuristic dream but a practical reality, thanks to projects like Ollama and the proliferation of open-source models.</p>
@@ -55,7 +56,8 @@
                                 <p>My own work on <a href="Project_Kusanagi-AI.html" class="text-accent-orange hover:underline">Kusanagi-AI</a> is a testament to this vision. By creating a toolkit that runs on standard laptops, I aim to make advanced AI accessible to a wider audience, fostering innovation and empowering individuals to build the next generation of intelligent applications.</p>
                                 <p>The journey is just beginning, but the message is clear: the future of AI is not just in the cloud, but in the hands of the user.</p>
                             </div>
-                        </div>
+                        </article>
+                        <p id="blog-empty-state" class="text-light-slate text-center py-8" hidden>No posts match your current search or category filter.</p>
 
                     </div>
                 </div>
@@ -64,25 +66,30 @@
                     <div class="sticky top-28 space-y-8">
                         <!-- Search -->
                         <div class="card p-6 rounded-lg">
-                            <h4 class="text-xl font-semibold text-white mb-4">Search</h4>
+                            <h3 class="text-xl font-semibold text-white mb-4">Search</h3>
                             <div class="relative">
-                                <input type="search" placeholder="Search posts..." class="bg-dark-bg border border-slate rounded-lg w-full py-2 px-4 text-light-slate focus:outline-none focus:border-accent-orange">
-                                <i class="fas fa-search absolute right-4 top-1/2 -translate-y-1/2 text-slate"></i>
+                                <input type="search" data-blog-search placeholder="Search posts..." aria-label="Search blog posts" class="bg-dark-bg border border-slate rounded-lg w-full py-2 px-4 text-light-slate focus:outline-none focus:border-accent-orange">
+                                <i class="fas fa-search absolute right-4 top-1/2 -translate-y-1/2 text-slate" aria-hidden="true"></i>
                             </div>
                         </div>
                         <!-- Recent Posts -->
                         <div class="card p-6 rounded-lg">
-                            <h4 class="text-xl font-semibold text-white mb-4">Recent Posts</h4>
-                            <p class="text-light-slate">No posts yet.</p>
+                            <h3 class="text-xl font-semibold text-white mb-4">Recent Posts</h3>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="#post-local-ai" class="text-light-slate hover:text-accent-orange transition-colors block">The Rise of Local AI: Privacy, Power, and Portability</a>
+                                    <span class="text-xs text-slate">Nov 15, 2025</span>
+                                </li>
+                            </ul>
                         </div>
                         <!-- Categories -->
                         <div class="card p-6 rounded-lg">
-                            <h4 class="text-xl font-semibold text-white mb-4">Categories</h4>
-                            <ul class="space-y-3">
-                                <li class="text-light-slate">Condensed Matter Physics</li>
-                                <li class="text-light-slate">Scientific Programming</li>
-                                <li class="text-light-slate">Lab Automation</li>
-                                <li class="text-light-slate">Data Analysis</li>
+                            <h3 class="text-xl font-semibold text-white mb-4">Categories</h3>
+                            <ul class="space-y-2">
+                                <li><button type="button" class="blog-cat-btn" data-blog-category="Scientific Programming" aria-pressed="false">Scientific Programming</button></li>
+                                <li><button type="button" class="blog-cat-btn" data-blog-category="Local AI" aria-pressed="false">Local AI</button></li>
+                                <li><button type="button" class="blog-cat-btn" data-blog-category="Condensed Matter Physics" aria-pressed="false">Condensed Matter Physics</button></li>
+                                <li><button type="button" class="blog-cat-btn" data-blog-category="Lab Automation" aria-pressed="false">Lab Automation</button></li>
                             </ul>
                         </div>
                     </div>
@@ -95,6 +102,7 @@
     <footer id="site-footer" class="border-t border-gray-800 bg-dark-bg py-8"></footer>
 
     <script src="../_assets/js/main.js" defer></script>
+    <script src="../_assets/js/interactive.js" defer></script>
 
 </body>
 </html>

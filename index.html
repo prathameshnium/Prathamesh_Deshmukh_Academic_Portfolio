@@ -43,12 +43,14 @@
     <link rel="manifest" href="site.webmanifest">
     
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-C4JV6510PN"></script>
-    <script src="_assets/js/analytics.js"></script>
+    <script src="_assets/js/analytics.js" defer></script>
     
 
     <link rel="stylesheet" href="_assets/vendor/fontawesome/icons.css">
+<link rel="preload" href="_assets/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="_assets/fonts.css">
     <link rel="stylesheet" href="_assets/style.css">
+    <link rel="stylesheet" href="_assets/interactive.css">
     
 <script type="application/ld+json">
 {
@@ -91,15 +93,12 @@
     
 </head>
 <body class="antialiased font-sans bg-dark-bg text-gray-200">
-    <div id="preloader" class="fixed top-0 left-0 w-full h-full bg-dark-bg flex justify-center items-center z-[100]">
-        <div class="loader"></div>
-    </div>
 
     <header id="site-header" class="bg-dark-bg/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700"></header>
 
-    <main class="container mx-auto px-6 py-12">
+    <main id="main-content" class="container mx-auto px-6 py-12">
 
-        <section id="about" class="min-h-screen flex items-center py-20 -mt-16">
+        <section id="about" class="flex items-center py-20">
             <div class="w-full">
                 <div class="text-center">
                     <h1 class="text-4xl md:text-5xl font-bold section-title mb-2">Prathamesh Keshao Deshmukh</h1>
@@ -273,7 +272,7 @@
                         <a href="pages/computational-works.html" class="cta-button text-sm text-center bg-accent-orange/10 border-2 border-accent-orange/70 text-accent-orange font-semibold py-2 px-4 rounded-lg hover:bg-accent-orange hover:text-dark-bg transition-colors">
                             View All Projects
                         </a>
-                        <a href="pages/project-pica.html" class="cta-button text-sm text-center bg-accent-orange/10 border-2 border-accent-orange/70 text-accent-orange font-semibold py-2 px-4 rounded-lg col-span-full hover:bg-accent-orange hover:text-dark-bg transition-colors">
+                        <a href="pages/project-pica.html" class="cta-button text-sm text-center bg-accent-orange/10 border-2 border-accent-orange/70 text-accent-orange font-semibold py-2 px-4 rounded-lg hover:bg-accent-orange hover:text-dark-bg transition-colors">
                             PICA Project
                         </a>
                     </div>
@@ -284,7 +283,6 @@
                         <span class="tag px-3 py-1 rounded-full">Python (NumPy, SciPy)</span>
                         <span class="tag px-3 py-1 rounded-full">MATLAB</span>
                         <span class="tag px-3 py-1 rounded-full">COMSOL</span>
-                        <span class="tag px-3 py-1 rounded-full">DFT</span>
                         <span class="tag px-3 py-1 rounded-full">Origin</span>
                         <span class="tag px-3 py-1 rounded-full">FullProf Suite</span>
                         <span class="tag px-3 py-1 rounded-full">Git</span>
@@ -341,6 +339,7 @@
     <footer id="site-footer" class="border-t border-gray-800 bg-dark-bg py-8"></footer>
 
     <script src="_assets/js/main.js" defer></script>
+    <script src="_assets/js/interactive.js" defer></script>
     
 </body>
 </html>

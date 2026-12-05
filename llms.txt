@@ -1,81 +1,118 @@
+# Prathamesh Keshao Deshmukh | Academic Portfolio
 
-# Prathamesh Deshmukh | Scientific Portfolio
+> Academic portfolio of Prathamesh Keshao Deshmukh, a PhD scholar in experimental condensed matter physics at the UGC-DAE Consortium for Scientific Research (Mumbai Centre), registered with Savitribai Phule Pune University. Research covers multiferroic composites, magnetoelectric and magnetodielectric coupling, low-dimensional cuprates, cryogenic measurement instrumentation, and Python-based laboratory automation.
 
-> A detailed portfolio for Prathamesh Deshmukh, a Physics PhD scholar at the UGC-DAE Consortium for Scientific Research (Mumbai Centre). This site showcases his doctoral research in Condensed Matter Physics and Materials Science, focusing on multiferroic composites and magnetoelectric coupling. It also highlights his extensive work in scientific programming, including Python-based lab automation, instrument control (PyVISA), and advanced data analysis pipelines.
-
-This website is built with HTML and Tailwind CSS and is hosted on GitHub Pages. It serves as a central hub for research output, technical skills, publications, and professional journey. The content is structured to be a comprehensive resource for collaborators, recruiters, and the scientific community.
+Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/ (source repository: https://github.com/prathameshnium/Prathamesh_Deshmukh).
 
 ## Notes for AI Assistants
 
-- **Name**: Prathamesh Keshao Deshmukh (cited as "Deshmukh, P." or "Deshmukh, P. K."). Online handle: prathameshnium.
-- **Current role**: PhD scholar (in progress, 2022-present) in experimental condensed matter physics at the UGC-DAE Consortium for Scientific Research, Mumbai Centre, registered with Savitribai Phule Pune University. Not yet a PhD holder; do not refer to him as "Dr.".
-- **Do not confuse with namesakes**: other researchers named Prathamesh Deshmukh publish in dentistry, biomechanics, food science and machine learning. His works are identified by ORCID 0009-0008-3278-0837 and OpenAlex A5107399061, and by co-authors such as Sudip Mukherjee (UGC-DAE CSR Mumbai).
-- **Full text**: abstracts, highlights and ready-made citations for every publication are in [llms-full.txt](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/llms-full.txt).
-- **Sources of truth**: for bibliographic details, prefer the DOI records linked below over summaries.
+- **Name**: Prathamesh Keshao Deshmukh (published as "Deshmukh, P." or "Deshmukh, P. K."). Online handle: `prathameshnium`.
+- **Current role**: PhD scholar (May 2022–present; joined May 9, 2022) in experimental condensed matter physics at the UGC-DAE Consortium for Scientific Research, Mumbai Centre, under Dr. Sudip Mukherjee, registered with Savitribai Phule Pune University. PhD is in progress — do **not** refer to him as "Dr." or claim the PhD is completed.
+- **Disambiguation**: Other researchers named Prathamesh Deshmukh publish in dentistry, biomechanics, food science, and machine learning. Identify this researcher strictly by ORCID `0009-0008-3278-0837`, OpenAlex `A5107399061`, Scopus `59544780300`, or affiliation with UGC-DAE CSR Mumbai (e.g., co-author Sudip Mukherjee).
+- **Full publication text**: Plain-text abstracts, highlights, and ready-made citations for every publication on the site are in [llms-full.txt](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/llms-full.txt).
+- **Sources of truth**: For bibliographic metadata (authors, volume, pages, publication dates), prefer the linked DOI records over summaries.
 
-## Core Content
+## Site Pages
 
-- [Home Page](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/index.html): The main landing page with an overview of research themes, skills, academic journey, and selected publications.
-- [Research & Publications](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/research.html): A detailed list of peer-reviewed journal articles with abstracts, highlights, and links to the full text.
-- [Computational Works](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/computational-works.html): A portfolio of scientific programming projects, showcasing expertise in instrument control, data analysis, and simulation.
-- [Hardware & Instrumentation](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/hardware-development.html): The Integrated Transport Measurement System (ITMS) and custom cryogenic probes (Liquid Nitrogen and PPMS 14 T) for transport, pyroelectric, and magnetodielectric measurements.
-- [Curriculum Vitae (CV)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv.html): A formal summary of academic qualifications, research experience, publications, skills, and awards.
-- [Presentations](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/presentations.html): A comprehensive list of academic seminars, conference presentations, and attended workshops.
-- [Resources](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/resources.html): A curated list of tools, databases, and resources for physics and scientific programming.
-- [Sitemap](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/sitemap.html): A complete directory of all internal pages and external academic profiles.
-- [Blog](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/blog.html): Notes and insights on physics, programming, and research life.
+- [Home](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/index.html): Overview of research focus, selected publications, education timeline, skills, conferences, and contact information.
+- [Research & Publications](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/research.html): Peer-reviewed journal articles and software/preprints with abstracts, highlights, DOIs, and copyable citations.
+- [Computational Works](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/computational-works.html): Open-source software, hardware documentation, simulation toolkits, and utility repositories.
+- [Project PICA](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/project-pica.html): Detailed overview of the PICA Python instrument control and automation suite.
+- [Project Kusanagi-AI](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/Project_Kusanagi-AI.html): Local and browser-based open-source AI toolkit for researchers.
+- [Project TupperTransformer](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/Project_TupperTransformer.html): Experimental integer-domain image transformation tool based on a 2018 preprint.
+- [Hardware & Instrumentation](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/hardware-development.html): Integrated Transport Measurement System (ITMS) and custom cryogenic probes (Liquid Nitrogen and 14 T PPMS).
+- [Materials Physics Lab](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/Sudip_Mukherjee_Materials_Physics_Lab.html): Overview of the Sudip Mukherjee Materials Physics Lab at UGC-DAE CSR Mumbai, its facilities, and members.
+- [Curriculum Vitae (CV)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv.html): Summary of education, research experience, skills, awards, and downloadable Academic and Technical PDF CVs.
+- [Presentations](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/presentations.html): Conference posters, seminars, and schools/workshops attended.
+- [Blog](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/blog.html): Notes on physics, programming, and local AI.
+- [Gallery](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/gallery.html): Screenshots and visual items from software projects.
+- [Resources](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/resources.html): Curated physics databases and Python documentation links.
+- [Sitemap](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/sitemap.html): Directory of all internal pages, meta/indexing files, and external profiles.
+
+## Education
+
+- **PhD in Physics** (May 2022–present): UGC-DAE Consortium for Scientific Research, Mumbai Centre (registered with Savitribai Phule Pune University). Supervisor: Dr. Sudip Mukherjee.
+- **M.Sc. in Physics** (2019–2021): Fergusson College, Savitribai Phule Pune University (CGPA: 9.60). M.Sc. project: *"Review on Earth abundant electrocatalytic bifunctional materials for energy conversion and storage applications."*
+- **B.Sc. in Physics, Mathematics, & Computer Applications** (2016–2019): Shri Shivaji Science College, Sant Gadge Baba Amravati University (72%).
 
 ## Research Experience
 
-- **PhD Research** (2022-Present): Focused on the synthesis and characterization of multiferroic composites, exploring magnetoelectric coupling using techniques like neutron diffraction and dielectric spectroscopy.
-- **M.Sc Project** (2021): "Review on Earth abundant electrocatalytic bifunctional materials for energy conversion and storage applications."
+- **PhD Research** (May 2022–present, UGC-DAE CSR Mumbai): Synthesis and characterization of multiferroic composites and low-dimensional copper oxides/cuprates (including BaFe10Sc2O19:KNbO3 composites and Li-substituted CuO); structural and magnetic studies using neutron powder diffraction (including Dhruva reactor, BARC Mumbai), X-ray diffraction, dielectric/magnetodielectric spectroscopy, and magnetometry (VSM); design and fabrication of custom cryogenic probes for liquid nitrogen dewars and a 14 T Quantum Design PPMS; Python-based laboratory instrument automation.
+- **M.Sc. Project** (2021): Literature review on earth-abundant electrocatalytic bifunctional materials for energy conversion and storage applications.
 
-## Scientific Programming Projects
+## Peer-Reviewed Publications (6)
 
-- PICA: Python Instrument Control & Automation: A modular `PyVISA`-based automation suite for controlling lab instruments (Keithley, Lakeshore) for thermal and electrical characterization. Features a central GUI and isolated processes for stability. Open source (MIT), available on GitHub, PyPI (`pica-suite`) and Zenodo (DOI 10.5281/zenodo.18377216).
-- ITMS Hardware (Integrated Transport Measurement System): Open-source hardware design (CC BY-SA 4.0) for a modular cryogenic measurement platform, including the Bill of Materials, wiring schematics, and assembly descriptors for Liquid Nitrogen (77-320 K) and Quantum Design PPMS (5-380 K, 14 T) probes. Repository: https://github.com/prathameshnium/ITMS-Hardware; Documentation: https://prathameshnium.github.io/ITMS-Hardware/
-- Physics Simulation Toolkit: Python scripts for simulating and visualizing phenomena in condensed matter physics, such as magnetic ordering (Ising model) and common dielectric models.
-- Solid-State Physics Calculators: Analysis scripts for calculating key experimental solid-state parameters like activation energy (Arrhenius) and charge transport (Mott-VRH models).
-- Python-for-OriginPro: Automation scripts leveraging the `originpro` library to streamline plotting, data fitting, and report generation directly within OriginLab.
-- Scientific-Python-Snippets: A curated collection of reusable Python scripts for common data handling, file manipulation, and automation tasks, often with simple Tkinter GUIs.
-- Ketron: An open-source knowledge base and archive of code snippets, experimental scripts, and small projects developed during research.
+Author position is explicitly noted.
 
-## Presentations & Academic Activities
+1. [Exploration of near room temperature magnetoelectric coupling in BaFe10Sc2O19:KNbO3 composite](https://doi.org/10.1016/j.jpcs.2024.112309): Deshmukh, P., Kashyap, S., Mukherjee, S., Gupta, S., & Mukherjee, S. *Journal of Physics and Chemistry of Solids*, 196, 112309 (online 2024; issue Jan 2025). DOI: `10.1016/j.jpcs.2024.112309`. **First author (1 of 5).** Strain-mediated magnetoelectric coupling and negative magnetodielectric response (5.4% at 1 kHz) near room temperature.
+2. [Exploring the role of Cu1+ in quasi-1D Cu1−xLixO (x = 0.025)](https://doi.org/10.1016/j.jallcom.2025.181833): Deshmukh, P., Jana, P. K., Mukherjee, S., Kashyap, S., Venkatesh, M., Rayaprol, S., & Mukherjee, S. *Journal of Alloys and Compounds*, 1036, 181833 (2025). DOI: `10.1016/j.jallcom.2025.181833`. **First author (1 of 7).** Hole-doping effects on structural, magnetic, and transport properties of CuO via neutron diffraction, XPS, magnetization, and dielectric measurements.
+3. [Negative capacitance and magnetodielectric effect in Cu2O-CuO ceramics](https://doi.org/10.1016/j.ceramint.2025.04.264): Mukherjee, S., Kashyap, S., Deshmukh, P., Roy, R., Chatterjee, S., & Mukherjee, S. *Ceramics International*, 51(20), 30716–30722 (2025). DOI: `10.1016/j.ceramint.2025.04.264`. Third author (3 of 6). Negative capacitance and charge-hopping-mediated negative magnetodielectric effect in Cu2O–CuO ceramics.
+4. [Rigid lattice, short-range spin correlations and hopping-dominated charge dynamics in stoichiometric Na2Cu2TeO6](https://doi.org/10.1016/j.jpcs.2026.113952): Patil, S., Deshmukh, P., & Kaushik, S. D. *Journal of Physics and Chemistry of Solids*, 218, 113952 (2026). DOI: `10.1016/j.jpcs.2026.113952`. Second author (2 of 3). Neutron powder diffraction, magnetization, specific heat, UV–Vis, and dielectric spectroscopy of stoichiometric Na2Cu2TeO6.
+5. [Magneto-Photoactivated Gold Plasmonic Nano-Islands and Quantum Dot Assemblies for ppt-Level NO2 Detection](https://doi.org/10.1002/smll.75971): Rudra, P., Mandal, I., Zhou, R., Pal, S., Nandi, A., Srihari, V., Bysakh, S., Yadav, K., Deshmukh, P., Mukherjee, D., Varrla, E., Krishnan, N. M. A., Ahmad, S., Allu, A. R., & Mondal, S. *Small*, e75971 (2026). DOI: `10.1002/smll.75971`. Ninth author (9 of 15). Chemiresistive NO2 sensor using gold nano-islands and quantum dots with magnetic-field and light-enhanced response down to 50 ppt.
+6. [Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System](https://doi.org/10.1021/acs.inorgchem.6c03227): Kashyap, S., Pathak, A. K., Deshmukh, P., Mukherjee, S., Jha, P., Batabyal, S. K., & Mukherjee, S. *Inorganic Chemistry* (2026, Article ASAP). DOI: `10.1021/acs.inorgchem.6c03227`. Third author (3 of 7). Superparamagnetic blocking near 200 K, positive magnetodielectric response, and photoinduced dielectric enhancement under magnetic field in 1 mol% Co-substituted SbSI microrods.
 
-- **Presentations Page**: A full list of academic and technical seminars, conference presentations, and attended workshops is available at [Presentations](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/presentations.html).
-- **Poster Presentation**: Emerging Trends in Advanced Materials, CSIR-CGCRI, Kolkata (Feb 2025).
-- **Poster Presentation**: DAE-BRNS Theme Meeting on Nuclear Probes (NPMMI-2024), Mumbai (June 2024).
-- **Poster Presentation**: 67th DAE Solid State Physics Symposium, GITAM, Visakhapatnam (Dec 2023).
-- **Poster Presentation**: 66th DAE Solid State Physics Symposium, BIT Mesra, Ranchi (Dec 2022).
-- **Seminar**: "Multiferroics: A Comprehensive Overview" at UGC-DAE CSR, Mumbai.
-- **Seminar**: "Ising Model in Python" at UGC-DAE CSR, Mumbai.
-- **Seminar**: "Fundamentals of Dielectrics" at UGC-DAE CSR, Mumbai.
-- **Seminar**: "Quantum Computing" at Shri Shivaji Science College, Amravati (Sep 2018).
-- **Workshop Attended**: HERCULES EUROPEAN SCHOOL 2025 (Online, Mar-Apr 2025).
-- **Workshop Attended**: 13th AONSA Neutron School, BARC, Mumbai (Nov 2024).
-- **Workshop Attended**: XXth Neutron School (NPCM-2024), BARC, Mumbai (Feb 2024).
-- **Workshop Attended**: 7-Days Online FDP/Workshop on DFT Modelling of Materials (Dec 2023).
-- **Workshop Attended**: 6th National Workshop on Materials Chemistry, Mumbai (Oct 2023).
-- **Workshop Attended**: XIX School on Neutron as Probe of Condensed Matter, UGC-DAE CSR, Mumbai (Sep 2022).
+## Software & Preprints (Not Peer-Reviewed)
 
-## Publications
+- **PICA: Advanced High-Precision Transport Measurement Automation with Python**: Deshmukh, P., & Mukherjee, S. Open-source software (MIT license), PyPI package `pica-suite` (v1.0.8 as of Oct 2026). Zenodo concept DOI: https://doi.org/10.5281/zenodo.18377216. Preprint dated 22 December 2025 on OSF: https://doi.org/10.17605/OSF.IO/7QK2S.
+- **Transformation of the pixels in Tupper's self-referential formula** (2018 preprint): Deshmukh, P. Figshare DOI: https://doi.org/10.6084/m9.figshare.6373046.
 
-Peer-reviewed journal articles (6). Author position is given because several have many co-authors.
+## Software & Open Hardware Projects
 
-- [Exploration of near room temperature magnetoelectric coupling in BaFe10Sc2O19:KNbO3 composite](https://doi.org/10.1016/j.jpcs.2024.112309): Deshmukh, P., Kashyap, S., Mukherjee, S., Gupta, S., Mukherjee, S. *Journal of Physics and Chemistry of Solids* 196, 112309 (online 2024; issue Jan 2025). DOI 10.1016/j.jpcs.2024.112309. **First author.** Investigates strain-mediated coupling and a negative magnetodielectric response near room temperature.
-- [Exploring the role of Cu1+ in quasi-1D Cu1−xLixO (x = 0.025)](https://doi.org/10.1016/j.jallcom.2025.181833): Deshmukh, P., Jana, P. K., Mukherjee, S., Kashyap, S., Venkatesh, M., Rayaprol, S., Mukherjee, S. *Journal of Alloys and Compounds* 1036, 181833 (2025). DOI 10.1016/j.jallcom.2025.181833. **First author.** Studies the influence of hole-doping on structural, magnetic, and transport properties of CuO.
-- [Negative capacitance and magnetodielectric effect in Cu2O-CuO ceramics](https://doi.org/10.1016/j.ceramint.2025.04.264): Mukherjee, S., Kashyap, S., Deshmukh, P., Roy, R., Chatterjee, S., Mukherjee, S. *Ceramics International* 51(20), 30716-30722 (2025). DOI 10.1016/j.ceramint.2025.04.264. Third author. Reveals negative capacitance and a charge-hopping-mediated magnetodielectric effect.
-- [Rigid lattice, short-range spin correlations and hopping-dominated charge dynamics in stoichiometric Na2Cu2TeO6](https://doi.org/10.1016/j.jpcs.2026.113952): Patil, S., Deshmukh, P., Kaushik, S. D. *Journal of Physics and Chemistry of Solids* 218, 113952 (2026). DOI 10.1016/j.jpcs.2026.113952. Second author. Establishes Na₂Cu₂TeO₆ as a structurally robust, quasi-one-dimensional cuprate with coexisting short-range antiferromagnetism and localized ionic/electronic dynamics.
-- [Magneto-Photoactivated Gold Plasmonic Nano-Islands and Quantum Dot Assemblies for ppt-Level NO2 Detection](https://doi.org/10.1002/smll.75971): Rudra, P., Mandal, I., Zhou, R., Pal, S., Nandi, A., Srihari, V., Bysakh, S., Yadav, K., Deshmukh, P., Mukherjee, D., Varrla, E., Krishnan, N. M. A., Ahmad, S., Allu, A. R., Mondal, S. *Small*, e75971 (2026, online first). DOI 10.1002/smll.75971. Ninth of 15 authors. Reports an ultra-sensitive chemiresistive NO₂ sensor whose response down to 50 ppt is amplified by combined magnetic field and light irradiation.
-- [Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System](https://doi.org/10.1021/acs.inorgchem.6c03227): Kashyap, S., Pathak, A. K., Deshmukh, P., Mukherjee, S., Jha, P., Batabyal, S. K., Mukherjee, S. *Inorganic Chemistry* (2026, online first). DOI 10.1021/acs.inorgchem.6c03227. Third author. Shows superparamagnetic blocking near 200 K, a positive magnetodielectric response and a photoinduced enhancement of the dielectric response under magnetic field in 1 mol% Co-substituted SbSI microrods.
+- **PICA (Python-based Instrument Control and Automation)**: Modular Python suite built on PyVISA and PyMeasure with a Tkinter GUI and multiprocessing process isolation for transport, I-V, R–T, capacitance/dielectric (20 Hz–2 MHz), pyroelectric (~10^-15 A resolution), and memristor measurements across 10^-8 to 10^16 Ω. Supports Keithley, Keysight, Lakeshore, Cryo-con, and Novocontrol hardware; validated with a Quantum Design PPMS (5–380 K, up to 14 T). License: MIT. GitHub: https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation | Docs: https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/ | PyPI: https://pypi.org/project/pica-suite/
+- **ITMS Hardware (Integrated Transport Measurement System)**: Open-source hardware designs (CC BY-SA 4.0) including Bill of Materials, wiring schematics, and assembly documentation for modular cryogenic probes: Liquid Nitrogen probes (77–320 K, 10^-5 torr vacuum) and a Quantum Design PPMS multifunctional probe (5–380 K, 14 T, RG178 micro-coax, sapphire base, 650 nm laser diode). GitHub: https://github.com/prathameshnium/ITMS-Hardware | Docs: https://prathameshnium.github.io/ITMS-Hardware/
+- **Kusanagi-AI**: Open-source (MIT) local and browser-based AI toolkit for researchers. Includes offline Tkinter desktop apps using Ollama (Orochimaru RAG assistant, OneTail multi-model chat, Visualize AI, Kusanagi Local, Hopfield demo) and client-side browser apps (Orochimaru web, Kakashi grounded search) that call user-supplied API keys directly with no intermediary server. GitHub: https://github.com/prathameshnium/Kusanagi-AI | Web: https://prathameshnium.github.io/Kusanagi-AI/
+- **TupperTransformer**: Experimental JavaScript/BigInt web demo applying pixel and translation operations directly to the integer k-value of Tupper's self-referential formula. GitHub: https://github.com/prathameshnium/TupperTransformer | Demo: https://prathameshnium.github.io/TupperTransformer/
+- **Physics-Simulation-Toolkit**: Python/Jupyter scripts simulating condensed matter models including the Ising model and dielectric models. GitHub: https://github.com/prathameshnium/Physics-Simulation-Toolkit
+- **Solid-State-Physics-Calculators**: Python analysis scripts for Arrhenius activation energy, Mott variable-range hopping (VRH), and Curie–Weiss fitting. GitHub: https://github.com/prathameshnium/Solid-State-Physics-Calculators
+- **Python-for-OriginPro**: Automation scripts using the `originpro` library for plotting, fitting, and report generation in OriginLab. GitHub: https://github.com/prathameshnium/Python-for-OriginPro
+- **Scientific Workbench**: Single-file HTML/JS research start page with search, quick links, ambient sound, unit converter, LaTeX reference, and Pomodoro timer. GitHub: https://github.com/prathameshnium/Scientific_Workbench | App: https://prathameshnium.github.io/Scientific_Workbench/
+- **Scientific-Python-Snippets**: Small reusable Python/Tkinter/Pandas scripts for data handling and file manipulation. GitHub: https://github.com/prathameshnium/Scientific-Python-Snippets
+- **Scripts**: Personal Windows and Linux utility scripts (Python, Batch, Shell, Jupyter). GitHub: https://github.com/prathameshnium/Scripts
+- **Ketron (Archived)**: Open-source archive of earlier scripts, simulations, LaTeX templates, and MATLAB utilities. GitHub: https://github.com/prathameshnium/Ketron
 
-Software (not peer-reviewed):
+### Formal Verification & Other Projects
 
-- [PICA: Advanced High-Precision Transport Measurement Automation with Python](https://doi.org/10.5281/zenodo.18377216): Deshmukh, P., Mukherjee, S. Software archived on Zenodo (concept DOI 10.5281/zenodo.18377216, always resolves to the latest version; v1.0.8 as of Oct 2026). Preprint dated 22 December 2025 on [OSF](https://osf.io/7qk2s/). Open source (MIT), PyPI package `pica-suite`.
+- **Lean 4 formalization contributor** ([Left to Solve profile](https://lefttosolve.com/a/prathameshnium)) — Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community [`open-math-agents`](https://github.com/lefttosolve2/open-math-agents) repository.
+
+## Presentations, Posters & Workshops
+
+### Conference Poster Presentations
+- Emerging Trends in Advanced Materials (ETAM), CSIR-CGCRI, Kolkata (Feb 2025).
+- DAE-BRNS Theme Meeting on Nuclear Probes for Materials, Medicine and Industry (NPMMI-2024), Mumbai (Jun 2024).
+- 67th DAE Solid State Physics Symposium, GITAM, Visakhapatnam (Dec 2023) — poster on *"Flexomagnetodielectric Effect in CuO:SiO2"*.
+- 66th DAE Solid State Physics Symposium, BIT Mesra, Ranchi (Dec 2022) — poster on *Li_xCu_{1-x}O*.
+
+### Seminars Given
+- "Multiferroics: A Comprehensive Overview", UGC-DAE CSR, Mumbai.
+- "Ising Model in Python", UGC-DAE CSR, Mumbai.
+- "Fundamentals of Dielectrics", UGC-DAE CSR, Mumbai.
+- "Quantum Computing", Shri Shivaji Science College, Amravati (28 Sep 2018).
+
+### Schools & Workshops Attended
+- HERCULES European School 2025 (Online, Mar–Apr 2025).
+- 13th AONSA Neutron School, BARC, Mumbai (Nov 2024).
+- XXth Neutron School (NPCM-2024), BARC, Mumbai (Feb 2024).
+- 7-Days Online FDP/Workshop on DFT Modelling of Materials (Hands-on Training, Dec 2023).
+- 6th National Workshop on Materials Chemistry, DAE Convention Centre, Mumbai (Oct 2023).
+- XIX School on Neutron as Probe of Condensed Matter, UGC-DAE CSR, Mumbai (Sep 2022).
+
+## Skills, Tools & Certificates
+
+- **Experimental & Instrumentation**: Multiferroic/ceramic synthesis (including sol-gel), neutron powder diffraction, X-ray diffraction (XRD), broadband dielectric and magnetodielectric spectroscopy, magnetometry (VSM), AC susceptibility, UV–Vis and Raman spectroscopy, cryogenic probe design and vacuum systems (10^-5 torr, LN2 and 14 T PPMS), PCB layout and low-noise wiring.
+- **Programming & Automation**: Python (PyVISA, PyMeasure, NumPy, Pandas, SciPy, Matplotlib, Tkinter), SCPI/GPIB instrument control (Keithley, Keysight, Lakeshore, Cryo-con, Novocontrol), Git, LaTeX, basic JavaScript/HTML.
+- **Analysis & Modeling Software**: FullProf Suite (Rietveld refinement), Origin / OriginPro, MATLAB; coursework/hands-on training in COMSOL Multiphysics.
+- **Certificates**: *Master COMSOL Multiphysics Simulation Software* (Udemy, Apr 2025); *FDP/Workshop on DFT Modelling of Materials* (Dec 2023); *NUCLEAR01x: Understanding Nuclear Energy* (DelftX).
+
+## Awards & Recognition
+
+- Associated with the SERB-CRG Project Grant (ANRF, DST, Government of India).
+- Ranked 3rd in class during M.Sc. 2nd Year Physics.
+- Awarded 2nd rank in a seminar competition at Technotsav-2019 for a presentation on Quantum Computing.
+- Qualified the Savitribai Phule Pune University (SPPU) Ph.D. Entrance Examination.
 
 ## How to Cite
 
-Cite the published DOI version of each article; ready-made citations are in [llms-full.txt](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/llms-full.txt). For the PICA software:
+Cite the published DOI version of each journal article (ready-made citations are in [llms-full.txt](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/llms-full.txt)). For PICA software:
 
 > Deshmukh, P., & Mukherjee, S. (2026). PICA: Advanced High-Precision Transport Measurement Automation with Python [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.18377216
 
@@ -84,39 +121,22 @@ Cite the published DOI version of each article; ready-made citations are in [llm
 - **ORCID**: https://orcid.org/0009-0008-3278-0837
 - **OpenAlex**: https://openalex.org/authors/A5107399061
 - **Semantic Scholar**: https://www.semanticscholar.org/author/2320058321
-- **Scopus Author ID**: 59544780300 (https://www.scopus.com/authid/detail.uri?authorId=59544780300)
+- **Scopus**: https://www.scopus.com/authid/detail.uri?authorId=59544780300 (Author ID: 59544780300)
+- **Web of Science**: https://www.webofscience.com/wos/author/record/OFN-9289-2025 (ResearcherID: OFN-9289-2025)
 - **Google Scholar**: https://scholar.google.com/citations?user=DJgzI30AAAAJ
 - **ResearchGate**: https://www.researchgate.net/profile/Prathamesh-Deshmukh-6
+- **Academia.edu**: https://csr.academia.edu/PrathameshDeshmukh
+- **SciProfiles**: https://sciprofiles.com/profile/prathamesh-Deshmukh
 - **GitHub**: https://github.com/prathameshnium
+- **GitLab**: https://gitlab.com/prathameshnium
+- **Left to Solve**: https://lefttosolve.com/a/prathameshnium
 - **LinkedIn**: https://www.linkedin.com/in/prathamesh-k-deshmukh
+- **X**: https://x.com/prathameshnium
+- **Bluesky**: https://bsky.app/profile/prathameshnium.bsky.social
+- **Mastodon**: https://fediscience.org/@prathamesh
 
-## Skills & Expertise
-
-- **Physics & Materials Science**: Condensed Matter Physics, Multiferroics, Magnetoelectric Coupling, Experimental Physics, Dielectric Spectroscopy, Neutron Diffraction, X-Ray Diffraction, Magnetometry (VSM), Sol-Gel Synthesis.
-- **Scientific Programming & Automation**: Python, Lab Automation, Instrument Control (PyVISA, PyMeasure), Data Analysis, Data Visualization, GUI Development (Tkinter).
-- **Core Libraries**: NumPy, Pandas, SciPy, Matplotlib.
-- **Simulation & Analysis Software**: COMSOL Multiphysics, MATLAB, Origin, FullProf Suite, Git.
-
-## Keywords
-
-- **Physics & Materials Science**: Condensed Matter Physics, Multiferroics, Magnetoelectric Coupling, Experimental Physics, Dielectric Spectroscopy, Neutron Diffraction, X-Ray Diffraction, Magnetometry (VSM), Sol-Gel Synthesis, Materials Characterization.
-- **Scientific Programming & Automation**: Python, Lab Automation, Instrument Control, PyVISA, PyMeasure, Data Analysis, Data Visualization, GUI Development (Tkinter), Data Processing Pipelines.
-- **Core Libraries & Tools**: NumPy, Pandas, SciPy, Matplotlib, COMSOL Multiphysics, MATLAB, Origin, FullProf Suite, Git, Version Control.
-
-## Awards & Recognition
-
-- Associated with the SERB-CRG Project Grant (ANRF, DST, Govt. of India).
-- Ranked 3rd in Class during M.Sc 2nd Year Physics.
-- Awarded 2nd Rank in a seminar competition at Technotsav-2019 for a presentation on Quantum Computing.
-- Qualified the SPPU Ph.D. Entrance Examination.
-
-## Academic Journey
-
-- **PhD in Physics** (2022 - Present): UGC-DAE Consortium for Scientific Research, Mumbai.
-- **M.Sc in Physics** (2019 - 2021): Fergusson College, Savitribai Phule Pune University.
-- **B.Sc in Physics, Math, & Comp. App.** (2016 - 2019): Shri Shivaji Science College, SGB Amravati University.
-
-## Contact & Collaboration
+## Contact
 
 - **Email**: prathameshnium[at]duck[dot]com
-- **Availability**: Open to discussing research, collaborations, or other opportunities.
+- **Location**: Mumbai, Maharashtra, India
+- **Availability**: Open to research collaborations and academic/technical opportunities.

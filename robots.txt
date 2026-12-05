@@ -8,7 +8,8 @@
 #      academic and written work is not ingested into similarity
 #      databases that could later flag the author's own content as
 #      "matched" against itself.
-#   3. DISALLOW build/asset paths from all crawlers.
+#   3. DISALLOW non-public build/deployment paths from all crawlers
+#      (keeping /_assets/ crawlable so search engines can render CSS/JS).
 #
 # Last reviewed: 2026-05-21
 # =====================================================================
@@ -248,8 +249,6 @@ Allow: /
 # Allow general crawling, but keep build/asset directories private.
 # ---------------------------------------------------------------------
 User-agent: *
-Disallow: /assets/
-Disallow: /_assets/
 Disallow: /deployment/
 Disallow: /Setup/
 Allow: /

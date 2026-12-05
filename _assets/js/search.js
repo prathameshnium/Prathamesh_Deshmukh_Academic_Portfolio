@@ -83,6 +83,18 @@
         }
     }
 
+    // Cache fetched index in memory so repeat searches don't re-download every page.
+    let cachedIndexPromise = null;
+    function loadIndex() {
+        if (!cachedIndexPromise) {
+            cachedIndexPromise = Promise.all([
+                fetchSocialProfiles(),
+                ...PAGES.map(fetchPage)
+            ]).then(([profiles, ...pages]) => [...profiles, ...pages].filter(Boolean));
+        }
+        return cachedIndexPromise;
+    }
+
     async function performSearch() {
         const query = searchInput.value.trim();
         if (!query) {
@@ -92,14 +104,9 @@
 
         searchResults.textContent = 'Searching…';
 
-        const [profiles, ...pages] = await Promise.all([
-            fetchSocialProfiles(),
-            ...PAGES.map(fetchPage)
-        ]);
-
+        const entries = await loadIndex();
         const needle = query.toLowerCase();
-        const results = [...profiles, ...pages]
-            .filter(Boolean)
+        const results = entries
             .filter(entry => `${entry.title} ${entry.content}`.toLowerCase().includes(needle));
 
         displayResults(results, query);

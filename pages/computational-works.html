@@ -24,23 +24,24 @@
     <link rel="shortcut icon" href="../favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
+    <link rel="preload" href="../_assets/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../_assets/fonts.css">
     <link rel="stylesheet" href="../_assets/vendor/fontawesome/icons.css">
 <link rel="stylesheet" href="../_assets/style.css">
+<link rel="stylesheet" href="../_assets/interactive.css">
 
 </head>
 <body class="antialiased font-sans bg-dark-bg text-gray-200">
-    <div id="preloader"><div class="loader"></div></div>
     <!-- Header & Navigation -->
     <header id="site-header" class="bg-dark-bg/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700"></header>
 
-    <main class="container mx-auto px-6 py-12">
+    <main id="main-content" class="container mx-auto px-6 py-12">
 
         <!-- About Section -->
         <section id="about" class="py-20 text-center">
             <div class="w-full max-w-4xl mx-auto">
                 <i class="fas fa-code text-5xl text-accent-orange mb-4" aria-hidden="true"></i>
-                <h2 class="text-5xl font-bold section-title mb-4">Computational Physics & Scientific Programming</h2>
+                <h1 class="text-5xl font-bold section-title mb-4">Computational Physics & Scientific Programming</h1>
                 <p class="text-lg max-w-3xl mx-auto mb-8 text-light-slate">
                     This portfolio showcases a collection of my projects focused on instrument control, data analysis, and simulation. Below, you will find highlights of my key projects, the technical tools I use, and links to my work.
                 </p>
@@ -190,6 +191,25 @@
                     </div>
                 </div>
 
+                <!-- Formal Verification & Other Projects -->
+                <div class="text-center">
+                    <h3 class="text-3xl font-bold section-title mb-2">Formal Verification &amp; Other Projects</h3>
+                    <p class="text-xl text-accent-orange mb-8">Lean 4 &amp; Mathematics</p>
+                    <div class="max-w-2xl mx-auto">
+                        <div class="card p-6 rounded-lg flex flex-col h-full">
+                            <h4 class="font-bold text-xl text-accent-orange mb-2">Lean 4 Formalization Contributor</h4>
+                            <p class="text-light-slate mb-4 flex-grow">Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community <a href="https://github.com/lefttosolve2/open-math-agents" target="_blank" rel="noopener noreferrer" class="text-accent-orange/90 hover:text-accent-orange hover:underline">open-math-agents</a> repository.</p>
+                            <div class="flex flex-wrap gap-2 mt-auto mb-6 justify-center">
+                                <span class="tag px-3 py-1 rounded-full">Lean 4</span><span class="tag px-3 py-1 rounded-full">Formal Verification</span><span class="tag px-3 py-1 rounded-full">OEIS</span><span class="tag px-3 py-1 rounded-full">Number Theory</span>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <a href="https://lefttosolve.com/a/prathameshnium" target="_blank" rel="noopener noreferrer" class="cta-button text-center bg-transparent border-2 border-accent-orange text-accent-orange font-semibold py-2 px-4 rounded-lg flex-1"><i class="fas fa-check-double mr-2" aria-hidden="true"></i> Left to Solve Profile</a>
+                                <a href="https://github.com/lefttosolve2/open-math-agents" target="_blank" rel="noopener noreferrer" class="cta-button text-center bg-transparent border-2 border-accent-orange/70 text-accent-orange font-semibold py-2 px-4 rounded-lg flex-1"><i class="fab fa-github mr-2" aria-hidden="true"></i> open-math-agents</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Code Collections -->
                 <div>
                     <h3 class="text-3xl font-bold section-title mb-8 text-center">Utilities, Collections & Archives</h3>
@@ -264,6 +284,7 @@
     <footer id="site-footer" class="border-t border-gray-800 bg-dark-bg py-8"></footer>
 
     <script src="../_assets/js/main.js" defer></script>
+    <script src="../_assets/js/interactive.js" defer></script>
 
 </body>
 </html>
