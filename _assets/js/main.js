@@ -72,9 +72,10 @@
                         <a href="https://x.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="${profileLink}"><i class="fab fa-x-twitter w-6 mr-2" aria-hidden="true"></i> X (Twitter)</a>
                     </div>
                 </div>
-                <button type="button" class="llm-copy-btn" data-copy-llm aria-label="Copy llms.txt Markdown context for LLMs" title="Copy llms.txt (Markdown context for AI)">
+                <!-- AI / LLM / Agent Context Copy Button (copies llms.txt plain-text Markdown summary) -->
+                <button type="button" class="llm-copy-btn" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy llms.txt plain-text summary for AI assistants, LLMs, and agents" title="Copy llms.txt — plain-text profile for AI assistants, LLMs &amp; agents">
                     <i class="fas fa-copy" aria-hidden="true"></i>
-                    <span>Copy llms.txt</span>
+                    <span>Copy for AI</span>
                 </button>
                 <form action="${P}search.html" method="GET" class="relative group">
                     <input type="search" name="q" placeholder="Search..." aria-label="Search site" class="header-search-input bg-card-bg border border-gray-700 rounded-lg py-1 px-3 text-sm text-light-slate focus:outline-none focus:border-accent-orange transition-all duration-300">
@@ -84,9 +85,10 @@
                 </form>
             </nav>
             <div class="flex items-center gap-3 md:hidden">
-                <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm aria-label="Copy llms.txt Markdown context for LLMs" title="Copy llms.txt">
+                <!-- AI / LLM / Agent Context Copy Button (copies llms.txt) -->
+                <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy llms.txt plain-text summary for AI assistants, LLMs, and agents" title="Copy llms.txt for AI assistants, LLMs &amp; agents">
                     <i class="fas fa-copy" aria-hidden="true"></i>
-                    <span>llms.txt</span>
+                    <span>For AI</span>
                 </button>
                 <button id="mobile-menu-button" type="button" class="text-white text-2xl" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
                     <i class="fas fa-bars" aria-hidden="true"></i>
@@ -173,9 +175,10 @@
             <div class="mb-6 flex justify-center items-center flex-wrap gap-4 text-sm">
                 <a href="${P}sitemap.html" class="hover:text-accent-orange transition-colors">Sitemap &amp; Link Directory</a>
                 <span aria-hidden="true" class="text-slate">&middot;</span>
-                <a href="${R}llms.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">llms.txt</a>
+                <span class="text-slate">For AI / LLMs / Agents:</span>
+                <a href="${R}llms.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors" title="Concise plain-text profile for AI assistants and agents">llms.txt</a>
                 <span aria-hidden="true" class="text-slate">&middot;</span>
-                <a href="${R}llms-full.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">llms-full.txt</a>
+                <a href="${R}llms-full.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors" title="Full publication abstracts and citations for AI assistants and agents">llms-full.txt</a>
             </div>
             <p><a href="https://github.com/prathameshnium/Prathamesh_Deshmukh/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">&copy; 2026 Prathamesh Keshao Deshmukh. All Rights Reserved.</a></p>
         </div>`;
