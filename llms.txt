@@ -2,7 +2,7 @@
 
 > Academic portfolio of Prathamesh Keshao Deshmukh, a PhD scholar in experimental condensed matter physics at the UGC-DAE Consortium for Scientific Research (Mumbai Centre), registered with Savitribai Phule Pune University. Research covers multiferroic composites, magnetoelectric and magnetodielectric coupling, low-dimensional cuprates, cryogenic measurement instrumentation, and Python-based laboratory automation.
 
-Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/ (source repository: https://github.com/prathameshnium/Prathamesh_Deshmukh).
+Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/ (source repository: https://github.com/prathameshnium/Prathamesh_Deshmukh_Academic_Portfolio).
 
 ## Notes for AI Assistants
 
