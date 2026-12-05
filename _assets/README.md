@@ -1,55 +1,33 @@
+# Assets for Prathamesh Deshmukh's Academic Portfolio
 
-<div align="center">
-  <a href="https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/">
-    <img src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/_assets/LOGO/PICA_LOGO_NBG.png" alt="PICA Logo" width="80">
-  </a>
-</div>
+Static assets served by the **Academic Portfolio Website** ([live site](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/)). Note that `_assets/README.md` is excluded during CI staging and is not published to GitHub Pages.
 
-# Assets for the Academic Portfolio of Prathamesh Deshmukh
-
-This `_assets/` directory contains all static files for the **Academic Portfolio Website** of Prathamesh Deshmukh. The main project showcases his work as a Physics PhD scholar specializing in Condensed Matter Physics and Scientific Programming with Python.
-
-The main repository can be found here:
-*   **Main Repository:** prathameshnium/Prathamesh_Deshmukh
-
----
-
-## Live Status
+- **Repository:** [prathameshnium/Prathamesh_Deshmukh_Academic_Portfolio](https://github.com/prathameshnium/Prathamesh_Deshmukh_Academic_Portfolio)
 
 <p align="left">
-  <!-- Website Uptime -->
   <a href="https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/" target="_blank">
-    <img src="https://img.shields.io/website?label=prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio&style=for-the-badge&up_message=online&down_message=offline&url=https%3A%2F%2Fprathameshnium.github.io%2FPrathamesh_Deshmukh_Academic_Portfolio%2F" alt="Website Status"/>
+    <img src="https://img.shields.io/website?label=Live_Site&style=flat-square&up_message=online&down_message=offline&url=https%3A%2F%2Fprathameshnium.github.io%2FPrathamesh_Deshmukh_Academic_Portfolio%2F" alt="Website Status"/>
   </a>
-  <!-- GitHub Actions Build Status -->
-  <a href="https://github.com/prathameshnium/Prathamesh_Deshmukh/actions/workflows/deploy.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/prathameshnium/Prathamesh_Deshmukh/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white" alt="Build and Deploy Status"/>
+  <a href="https://github.com/prathameshnium/Prathamesh_Deshmukh_Academic_Portfolio/actions/workflows/deploy.yml" target="_blank">
+    <img src="https://img.shields.io/github/actions/workflow/status/prathameshnium/Prathamesh_Deshmukh_Academic_Portfolio/deploy.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=Deploy" alt="Build and Deploy Status"/>
   </a>
 </p>
----
 
-## Directory Structure
+## Directory Layout
 
-The assets are organized into the following subdirectories:
+- `style.css` — Minified Tailwind CSS v3 output built from `input.css` via `npm run build`.
+- `interactive.css` — Standalone custom UI & interactive styles loaded on every page (preserved across CI Tailwind rebuilds).
+- `fonts.css` & `fonts/` — Self-hosted Inter and Junicode `.woff2` font files.
+- `js/` — Vanilla JavaScript modules:
+  - `main.js` — Shared header/footer injection, dropdowns, mobile menu, copy-to-clipboard (`llms.txt`, citations, DOIs, code), active navigation.
+  - `interactive.js` — Scroll progress bar, back-to-top button, viewport-aware scroll reveal, `[data-filter]` search/tag/sort toolbars, lightbox, hover link prefetching.
+  - `search.js` — Client-side site search across HTML pages and `social-search-index.json`.
+  - `analytics.js` — Idle-deferred Google Analytics loader (`index.html` only).
+- `vendor/fontawesome/` — Trimmed, self-hosted Font Awesome 6 subset (`icons.css` + `.woff` fonts) built by `tools/build_icons.py`.
+- `Deshmukh_Prathamesh_CV_2026.pdf` & `Deshmukh_Prathamesh_CV_Technical_2026.pdf` — Compiled Academic and Technical CVs (LaTeX sources in `latex_cv/`).
+- `banner.png` & `Prathamesh_Photo~3.jpeg` — Open Graph banner (`1200×630`) and profile portrait.
+- `social-search-index.json` — External academic/social profile index consumed by `js/search.js`.
 
-*   `/_assets/css/`: Contains stylesheets for the website.
-    *   `style.css`: The primary custom stylesheet.
-    *   `fonts.css`: Font-face definitions for custom fonts.
+## License
 
-*   `/_assets/js/`: Contains JavaScript files for interactive features.
-    *   `main.js`: Core script for navigation, dropdowns, animations, and other dynamic elements.
-    *   `search.js`: Logic for the client-side search functionality powered by a JSON index.
-
-*   `/_assets/img/`: Contains images, logos, and banners used across the site.
-
-*   `/_assets/docs/`: Contains downloadable documents, such as the CV in PDF format.
-
-*   `/_assets/icons/`: Contains SVG icons and the main icon sprite.
-
----
-
-## Usage
-
-These assets are specifically tailored for the portfolio website. If you wish to use or adapt any part of this project, please refer to the main repository's **`LICENSE`** file.
-
-For any questions or contributions, please **open an issue** on the main repository.
+See the repository [`LICENSE`](../LICENSE) file.

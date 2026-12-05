@@ -8,6 +8,7 @@ on:
       - 'README.md'
       - 'DOMAIN.md'
       - 'latex_cv/**'
+      - 'tests/**'
       - 'tools/**'
       - '.gitignore'
       - '.claude/**'
@@ -42,12 +43,13 @@ jobs:
           node-version: '24'
           cache: 'npm'
 
-      - name: Build CSS & stage site
+      - name: Build CSS, test & stage site
         # Publish only what the site serves, so node_modules, build config and
         # repo docs never reach the live site.
         run: |
           npm ci --no-audit --no-fund --prefer-offline
           ./node_modules/.bin/tailwindcss -i ./input.css -o ./_assets/style.css --minify
+          python3 -m unittest discover -s tests
           mkdir -p _site/.well-known
           cp -r *.html pages _assets _site/
           cp favicon.ico favicon-*.png apple-touch-icon.png android-chrome-*.png site.webmanifest _site/

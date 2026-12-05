@@ -15,7 +15,7 @@
     const R = inPagesDir ? '../' : '';               // prefix for links to root files
     const H = inPagesDir ? '../index.html' : '';     // prefix for home-page section anchors
 
-    const dropdownLink = 'nav-dropdown-item';
+    const dropdownLink = 'block px-4 py-2 text-sm text-white hover:bg-accent-orange';
     const submenuBox = 'absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-48 top-0 left-full z-50';
     const profileLink = 'flex items-center p-2 text-sm text-light-slate hover:bg-slate/20 hover:text-accent-orange rounded-md';
 
@@ -47,7 +47,7 @@
                         <a href="${P}research.html" class="${dropdownLink}">Research &amp; Publications</a>
                         <a href="${P}hardware-development.html" class="${dropdownLink}">Hardware &amp; Instrumentation</a>
                         <div class="relative">
-                            <a href="${P}computational-works.html" class="nav-dropdown-item nav-dropdown-item--flex">
+                            <a href="${P}computational-works.html" class="w-full text-left px-4 py-2 text-sm text-white hover:bg-accent-orange flex justify-between items-center">
                                 Computational Works <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
                             </a>
                             <div class="${submenuBox} -mt-9">
@@ -180,7 +180,7 @@
                 <span aria-hidden="true" class="text-slate">&middot;</span>
                 <a href="${R}llms-full.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors" title="Full publication abstracts and citations for AI assistants and agents">llms-full.txt</a>
             </div>
-            <p><a href="https://github.com/prathameshnium/Prathamesh_Deshmukh/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">&copy; 2026 Prathamesh Keshao Deshmukh. All Rights Reserved.</a></p>
+            <p><a href="https://github.com/prathameshnium/Prathamesh_Deshmukh_Academic_Portfolio/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors">&copy; 2026 Prathamesh Keshao Deshmukh. All Rights Reserved.</a></p>
         </div>`;
 
     // Shared clipboard writer with non-HTTPS fallback

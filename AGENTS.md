@@ -33,7 +33,8 @@ This is a static multi-page academic portfolio built with plain HTML, Tailwind C
 | `_assets/js/search.js` | Client-side site search (fetches pages + `_assets/social-search-index.json`, cached in memory) |
 | `llms.txt`, `llms-full.txt` | Public LLM-friendly Markdown summary and full publication abstracts/citations |
 | `latex_cv/` | Modular LaTeX CV sources (`sections/`, `cv_main.tex` without Kusanagi-AI, `cv_technical.tex` with Kusanagi-AI); not deployed to GitHub Pages |
-| `.github/workflows/deploy.yml` | GitHub Actions workflow: `npm ci`, `npm run build`, stages public files into `_site/`, deploys to GitHub Pages |
+| `tests/test_site.py` | Zero-dependency Python `unittest` suite verifying HTML landmarks, CSP, links, images, icons, CSS classes, JSON, ground truth, and deploy workflow |
+| `.github/workflows/deploy.yml` | GitHub Actions workflow: builds Tailwind CSS, runs `tests/test_site.py`, stages public files into `_site/`, deploys to GitHub Pages |
 | `DOMAIN.md` | Deployment URL notes (currently served from GitHub Pages project subpath, custom domain disabled) |
 
 ## 3. Critical Engineering Constraints
@@ -57,4 +58,4 @@ This is a static multi-page academic portfolio built with plain HTML, Tailwind C
 
 - **Adding/updating a publication:** Update `pages/research.html` (card + JSON-LD), `index.html` (publication count and Selected Publications if applicable), `llms.txt`, `llms-full.txt`, `pages/sitemap.html`, and `sitemap.xml` `lastmod`.
 - **Adding/removing a page:** Update `pages/sitemap.html`, `sitemap.xml`, `_assets/js/search.js` (`PAGES` array), `_assets/js/main.js` (nav if applicable), and `llms.txt`.
-- **Verification before finishing:** Check that all local links exist, all `fa-*` icons exist in `_assets/vendor/fontawesome/icons.css`, no page has broken headings (every page should have one `<h1>`), and no inline script violates CSP.
+- **Verification before finishing:** Run `python -m unittest discover -s tests -v` to check links, Font Awesome icons, headings, CSP compliance, image heights, CSS parity, JSON validity, and author ground-truth rules.
