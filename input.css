@@ -30,8 +30,8 @@
 
 @layer components {
     header.scrolled {
-        background-color: theme('colors.dark-bg/90');
-        backdrop-filter: blur(16px);
+        background-color: theme('colors.dark-bg/95');
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
     }
 
     #site-header {

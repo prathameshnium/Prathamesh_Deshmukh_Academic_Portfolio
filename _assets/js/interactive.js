@@ -36,10 +36,15 @@
             window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
         });
 
+        let maxScroll = 0;
+        const measure = () => {
+            maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+        };
+
         const update = () => {
-            const max = document.documentElement.scrollHeight - window.innerHeight;
-            bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ')';
-            top.classList.toggle('is-shown', window.scrollY > 600);
+            const y = window.scrollY;
+            bar.style.transform = 'scaleX(' + (maxScroll > 0 ? Math.min(y / maxScroll, 1) : 0) + ')';
+            top.classList.toggle('is-shown', y > 600);
         };
 
         let ticking = false;
@@ -51,7 +56,17 @@
                 ticking = false;
             });
         }, { passive: true });
-        window.addEventListener('resize', update, { passive: true });
+        window.addEventListener('resize', () => {
+            measure();
+            update();
+        }, { passive: true });
+        if ('ResizeObserver' in window) {
+            new ResizeObserver(() => {
+                measure();
+                update();
+            }).observe(document.body);
+        }
+        measure();
         update();
     }
 
@@ -403,12 +418,49 @@
         });
     }
 
+    // ---------- Hover/focus prefetch for internal pages ----------
+    function setupLinkPrefetch() {
+        const conn = navigator.connection;
+        if (conn && (conn.saveData || /(?:^|-)2g$/.test(conn.effectiveType || ''))) return;
+
+        const prefetched = new Set([window.location.href.split('#')[0]]);
+        const prefetch = (event) => {
+            const link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+            if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
+            const href = link.getAttribute('href');
+            if (!href || href.startsWith('#') || href.startsWith('mailto:')) return;
+
+            let url;
+            try {
+                url = new URL(href, window.location.href);
+            } catch (_) {
+                return;
+            }
+            if (url.origin !== window.location.origin) return;
+            if (!/\.html?$/i.test(url.pathname) && !url.pathname.endsWith('/')) return;
+
+            const clean = url.origin + url.pathname + url.search;
+            if (prefetched.has(clean)) return;
+            prefetched.add(clean);
+
+            const hint = document.createElement('link');
+            hint.rel = 'prefetch';
+            hint.as = 'document';
+            hint.href = clean;
+            document.head.appendChild(hint);
+        };
+
+        document.addEventListener('pointerenter', prefetch, { capture: true, passive: true });
+        document.addEventListener('focusin', prefetch, { passive: true });
+    }
+
     function initInteractive() {
         setupScrollChrome();
         setupFilters();
         setupBlogFilter();
         setupReveal();
         setupLightbox();
+        setupLinkPrefetch();
     }
 
     if (document.readyState === 'loading') {

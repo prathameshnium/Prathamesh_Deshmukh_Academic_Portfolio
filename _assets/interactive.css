@@ -16,11 +16,23 @@
 #site-header {
     min-height: 4.25rem;
 }
+header.scrolled {
+    background-color: rgba(15, 23, 42, 0.94);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+main > section + section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 500px;
+}
 .card {
     transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 .cta-button {
     transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.pica-badges img {
+    height: 20px;
+    width: auto;
 }
 
 /* ---------- Skip link (keyboard accessibility) ---------- */
