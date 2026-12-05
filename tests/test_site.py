@@ -222,6 +222,7 @@ class TestDataFilesGroundTruthAndWorkflow(unittest.TestCase):
         self.assertIn("llms.txt", wf)
         self.assertIn("llms-full.txt", wf)
         self.assertIn(".well-known/security.txt", wf)
+        self.assertIn("include-hidden-files: true", wf, "upload-pages-artifact must include .well-known/security.txt")
         self.assertIn("actions/deploy-pages@v5", wf)
 
 
