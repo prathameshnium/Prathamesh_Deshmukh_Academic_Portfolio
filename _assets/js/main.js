@@ -22,7 +22,8 @@
         <a href="#main-content" class="skip-link">Skip to content</a>
         <div class="container mx-auto px-6 py-4 flex justify-between items-center gap-3">
             <a href="${R}index.html" class="site-brand font-bold text-white font-serif whitespace-nowrap">Prathamesh Deshmukh</a>
-            <nav class="desktop-nav items-center header-nav" aria-label="Main navigation">
+            <nav class="hidden md:flex items-center header-nav" aria-label="Main navigation">
+                <a href="${R}index.html" class="nav-link whitespace-nowrap">Home</a>
                 <a href="${P}research.html" class="nav-link whitespace-nowrap">Research</a>
                 <div id="projects-container" class="relative nav-dropdown">
                     <button id="projects-button" type="button" class="nav-link nav-dropdown-btn flex items-center whitespace-nowrap" aria-haspopup="true" aria-expanded="false" aria-controls="projects-menu">
@@ -48,7 +49,7 @@
                     </button>
                     <div id="more-menu" class="hidden dropdown-menu nav-dropdown-menu nav-dropdown-menu--right border border-gray-700 rounded-md shadow-lg py-2 w-56 z-50">
                         <div class="nav-dropdown-label">Explore</div>
-                        <a href="${R}index.html" class="${dropdownLink}">Home &amp; Biography</a>
+                        <a href="${H}#about" class="${dropdownLink}">Biography</a>
                         <a href="${H}#skills" class="${dropdownLink}">Skills Overview</a>
                         <a href="${P}blog.html" class="${dropdownLink}">Blog</a>
                         <a href="${P}gallery.html" class="${dropdownLink}">Gallery</a>
@@ -65,7 +66,8 @@
                 <!-- AI / LLM / Agent Context Copy Button (copies llms.txt plain-text Markdown summary) -->
                 <button type="button" class="llm-copy-btn" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy profile info as llms.txt for AI assistants, LLMs, and agents" title="Copy plain-text profile info (llms.txt) to paste into AI assistants, LLMs, or agents">
                     <i class="fas fa-copy" aria-hidden="true"></i>
-                    <span>Copy Info for AI</span>
+                    <span class="llm-copy-label-full">Copy Info for AI</span>
+                    <span class="llm-copy-label-short">llms.txt</span>
                 </button>
                 <form action="${P}search.html" method="GET" class="relative group">
                     <input type="search" name="q" placeholder="Search..." aria-label="Search site" class="header-search-input bg-card-bg border border-gray-700 rounded-lg py-1 px-3 text-sm text-light-slate focus:outline-none focus:border-accent-orange transition-all duration-300">
@@ -74,7 +76,7 @@
                     </button>
                 </form>
             </nav>
-            <div class="mobile-nav-controls items-center gap-3">
+            <div class="flex items-center gap-3 md:hidden">
                 <!-- AI / LLM / Agent Context Copy Button (copies llms.txt) -->
                 <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy profile info as llms.txt for AI assistants, LLMs, and agents" title="Copy plain-text profile info (llms.txt) to paste into AI assistants, LLMs, or agents">
                     <i class="fas fa-copy" aria-hidden="true"></i>
@@ -85,7 +87,7 @@
                 </button>
             </div>
         </div>
-        <div id="mobile-menu" class="hidden mobile-nav-drawer px-6 pb-4">
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
             <div class="my-2">
                 <a href="${R}index.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Home</a>
             </div>
