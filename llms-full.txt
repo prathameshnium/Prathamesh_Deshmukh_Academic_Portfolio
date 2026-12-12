@@ -132,3 +132,18 @@ Abstract reproduced from Inorg. Chem. 2026, Article ASAP. DOI: 10.1021/acs.inorg
 ### Abstract
 
 PICA (Python-based Instrument Control and Automation) is a modular open-source software suite designed to automate advanced transport measurements for electronic devices and material samples. It provides an extensible, unified GUI-based framework to coordinate high-precision instruments including current sources (DC/AC), nanovoltmeters, electrometers, impedance analysers, and temperature controllers.
+
+## Oral Presentation: Near Room Temperature Magnetodielectric Coupling in BaFe10Sc2O19:KNbO3 Composite (RSW-2026)
+
+- **Presenter**: Prathamesh K. Deshmukh (PhD scholar, UGC-DAE CSR Mumbai Centre / Savitribai Phule Pune University; supervisor: Dr. Sudip Mukherjee)
+- **Type**: Oral presentation (nominated by the Academic Committee, UGC-DAE CSR Mumbai Centre; 15-minute slot: 12 min talk + 3 min Q&A). Not a separate peer-reviewed publication; presents results from the published JPCS 2025 paper below.
+- **Event**: Research Scholars' Workshop (RSW-2026) — UGC-DAE CSR Annual Science Day
+- **Venue & Date**: UGC-DAE CSR Headquarters, Indore, India; 10 December 2026 (workshop dates: 10–11 Dec 2026)
+- **Associated Paper**: Deshmukh, P., Kashyap, S., Mukherjee, S., Gupta, S., & Mukherjee, S., *Journal of Physics and Chemistry of Solids* 196, 112309 (2025). DOI: https://doi.org/10.1016/j.jpcs.2024.112309
+
+### Summary
+
+- Biphasic hexagonal BaFe10Sc2O19 (P6_3/mmc) + orthorhombic KNbO3 (Amm2) ceramic composite sintered at 900 °C.
+- Negative magnetodielectric response peaking at −5.42% at 305 K under 5 T at 1 kHz (−2.6% at 100 kHz), with linear M^2 scaling below ~1 T consistent with strain-mediated magnetoelectric coupling (Ginzburg–Landau framework) and possible local strain-gradient contributions.
+- Dielectric loss analysis resolves two thermally activated relaxation processes: small-polaron hopping (E_a = 0.093 ± 0.002 eV) and grain-boundary internal barrier-layer capacitance (IBLC, E_a = 0.156 ± 0.002 eV).
+- Included a brief overview of the in-house cryogen-free ITMS/CCR measurement platform and PICA Python automation suite developed in Dr. Sudip Mukherjee's group at UGC-DAE CSR Mumbai Centre.
