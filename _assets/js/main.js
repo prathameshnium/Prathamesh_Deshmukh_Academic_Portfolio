@@ -530,6 +530,17 @@
         setupDropdown('more-links-container', 'more-links-button', 'more-links-menu');
         setupDropdown('footer-more-links-container', 'footer-more-links-button', 'footer-more-links-menu');
         setupMobileMenu();
+        // Press '/' anywhere (outside inputs) to focus the search box.
+        document.addEventListener('keydown', (event) => {
+            if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+            const tag = (document.activeElement?.tagName || '').toLowerCase();
+            if (tag === 'input' || tag === 'textarea' || tag === 'select' || document.activeElement?.isContentEditable) return;
+            const searchField = document.getElementById('search-input') || document.querySelector('header .header-search-input');
+            if (searchField && searchField.offsetParent !== null) {
+                event.preventDefault();
+                searchField.focus();
+            }
+        });
         markActiveNav();
         setupLlmCopyButtons();
         setupCopyButtons();
