@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="gqXby3bCBpTg3cCRqXcM8gw0MCjKbasMPXbApaRxZME" />
-    
+
     <!-- SEO: Primary Meta Tags -->
     <title>PICA: Advanced High-Precision Transport Measurement Automation with Python</title>
     <meta name="description" content="PICA (Python-based Instrument Control and Automation) is a modular open-source software suite designed to automate advanced transport measurements covering 24 orders of magnitude (10^-8 to 10^16 Ω).">
@@ -34,7 +34,7 @@
     <meta property="twitter:description" content="A modular software suite for automating laboratory measurements in physics research.">
     <meta property="twitter:image" content="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/00_PICA_Launcher.png">
 
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://raw.githubusercontent.com https://github.com https://upload.wikimedia.org https://www.vectorlogo.zone https://static.wikia.nocookie.net https://seeklogo.com https://codecov.io https://zenodo.org https://joss.theoj.org https://img.shields.io https://placehold.co; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://raw.githubusercontent.com https://github.com https://upload.wikimedia.org https://www.vectorlogo.zone https://static.wikia.nocookie.net https://seeklogo.com https://codecov.io https://zenodo.org https://img.shields.io https://placehold.co; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Styles and Fonts -->
@@ -50,7 +50,7 @@
     <link rel="preload" href="../_assets/fonts/junicode-v2-latin-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../_assets/fonts.css">
     <link rel="stylesheet" href="../_assets/vendor/fontawesome/icons.css">
-<!-- SEO: JSON-LD Structured Data -->
+    <!-- SEO: JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -85,637 +85,403 @@
     <header id="site-header" class="bg-dark-bg/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-700"></header>
 
     <main id="main-content" class="container mx-auto px-6 py-12">
-        <section id="pica-summary" class="py-20 text-center">
-            <div class="max-w-3xl mx-auto">
+        <!-- Hero -->
+        <section id="pica-summary" class="py-12 text-center">
+            <div class="max-w-4xl mx-auto">
                 <div class="card p-8 md:p-12 rounded-lg">
-                    <img src="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/pica/logo/pica-logo-nbg.png" 
-                         data-fallback-src="https://placehold.co/128x128/1f2937/f59e0b?text=PICA" 
+                    <img src="https://raw.githubusercontent.com/prathameshnium/static-files/main/projects/pica/logo/pica-logo-nbg.png"
+                         data-fallback-src="https://placehold.co/128x128/1f2937/f59e0b?text=PICA"
                          alt="PICA Logo" width="128" height="128"
                          class="w-32 h-32 mx-auto mb-6">
-                    <h1 class="text-4xl md:text-5xl font-bold section-title mb-4">PICA: Python-based Instrument Control and Automation</h1>
-                    <p class="text-lg text-slate max-w-2xl mx-auto mb-8">
-                        PICA is a modular open-source software suite designed to automate advanced transport measurements. It supports resistance measurements covering <strong>24 orders of magnitude (10<sup>-8</sup> to 10<sup>16</sup> Ω)</strong> and orchestrates Keithley, Keysight, Lakeshore, Cryo-con and Novocontrol instruments over GPIB/VISA and SCPI for cryogenic transport, resistivity, I-V, dielectric, pyroelectric and memristor measurements, using a multiprocessing, fault-tolerant architecture. Validated in the lab with a Quantum Design PPMS (5-380 K, up to 14 T).
+                    <h1 class="text-3xl md:text-5xl font-bold section-title mb-4">PICA: Python-based Instrument Control &amp; Automation</h1>
+                    <p class="text-lg text-slate max-w-2xl mx-auto mb-6 leading-relaxed">
+                        Open-source modular Python suite for laboratory transport measurements covering <strong>24 orders of magnitude (10<sup>&minus;8</sup> to 10<sup>16</sup> &Omega;)</strong>. Orchestrates Keithley, Keysight, Lake Shore, Cryo-con, and Novocontrol hardware over GPIB/VISA/SCPI with process-isolated GUI modules. Validated on a Quantum Design PPMS (5&ndash;380 K, up to 14 T).
                     </p>
 
-                    <div class="bg-dark-bg/50 border border-gray-700 rounded-lg p-4 mb-8 text-sm text-left inline-block mx-auto">
-                        <p class="text-light-slate mb-2"><strong>Preprint Status:</strong> Published on December 22, 2025.</p>
-                        <div class="flex flex-wrap gap-3">
-                            <a href="https://doi.org/10.5281/zenodo.18377216" target="_blank" rel="noopener noreferrer" class="bg-accent-orange text-dark-bg px-2 py-1 rounded font-bold hover:bg-white transition-colors">DOI (Zenodo): 10.5281/zenodo.18377216</a>
-                            <a href="https://doi.org/10.17605/OSF.IO/7QK2S" target="_blank" rel="noopener noreferrer" class="bg-blue-500 text-white px-2 py-1 rounded font-bold hover:bg-blue-400 transition-colors">DOI (OSF): 10.17605/OSF.IO/7QK2S</a>
-                        </div>
+                    <!-- Essential Status Badges -->
+                    <div class="pica-badges flex flex-wrap justify-center items-center gap-2 mb-6">
+                        <a href="https://pypi.org/project/pica-suite/" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/pypi/v/pica-suite.svg?style=flat-square&label=PyPI&color=blue" alt="PyPI Version"></a>
+                        <a href="https://doi.org/10.5281/zenodo.18377216" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://zenodo.org/badge/DOI/10.5281/zenodo.18377216.svg" alt="Zenodo DOI"></a>
+                        <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/test.yml" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/test.yml/badge.svg" alt="Automated Testing"></a>
+                        <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT"></a>
+                        <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/pypi/pyversions/pica-suite?style=flat-square&logo=python&logoColor=white" alt="Supported Python versions">
                     </div>
 
-                    <div class="bg-accent-orange/10 border-2 border-accent-orange rounded-lg p-6 mb-10 text-center">
-                        <h2 class="text-2xl font-bold text-accent-orange mb-2">🎉 v1.0.8 is now live!</h2>
-                        <p class="text-light-slate">Experimental Novocontrol Alpha-AN modules, a 3.3 MB package, a faster launcher and a new device and driver diagnostic.</p>
-                        <code class="block bg-dark-bg p-2 mt-4 rounded text-accent-orange">pip install --upgrade pica-suite</code>
+                    <!-- Quick Install Strip -->
+                    <div class="max-w-md mx-auto bg-dark-bg border border-gray-700 rounded-lg px-4 py-2 mb-6 flex items-center justify-between gap-3 text-sm">
+                        <code class="text-accent-orange">pip install pica-suite</code>
+                        <span class="text-xs text-slate whitespace-nowrap">v1.0.8 &middot; MIT</span>
                     </div>
 
-                    <div class="pica-badges flex flex-wrap justify-center items-center gap-2 mb-8">
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/test.yml"><img loading="lazy" decoding="async" height="20" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/test.yml/badge.svg" alt="Automated Testing"></a>
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/lint.yml"><img loading="lazy" decoding="async" height="20" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/lint.yml/badge.svg" alt="Lint and Style Checks"></a>
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/codeql.yml"><img loading="lazy" decoding="async" height="20" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/codeql.yml/badge.svg" alt="CodeQL Analysis"></a>
-  <a href="https://codecov.io/gh/prathameshnium/PICA-Python-Instrument-Control-and-Automation"><img loading="lazy" decoding="async" height="20" src="https://codecov.io/gh/prathameshnium/PICA-Python-Instrument-Control-and-Automation/branch/main/graph/badge.svg" alt="Code Coverage"></a>
-  <a href="https://doi.org/10.5281/zenodo.18377216"><img loading="lazy" decoding="async" height="20" src="https://zenodo.org/badge/DOI/10.5281/zenodo.18377216.svg" alt="DOI"></a>
-  <a href="https://pypi.org/project/pica-suite/"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/pypi/v/pica-suite.svg?style=flat-square&label=PyPI&color=blue" alt="PyPI Version"></a>
-  <a href="https://pypi.org/project/pica-suite/"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/pypi/dm/pica-suite?style=flat-square&label=PyPI%20Downloads" alt="PyPI Downloads"></a>
-  <a href="https://pica-python-instrument-control-and-automation.readthedocs.io/en/latest/"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/Docs-Read_the_Docs-blue?style=flat-square&logo=read-the-docs&logoColor=white" alt="Read the Docs"></a>
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/draft-pdf.yml"><img loading="lazy" decoding="async" height="20" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/actions/workflows/draft-pdf.yml/badge.svg" alt="Draft PDF"></a>
-  <a href="https://pypi.org/project/pica-suite/"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/pypi/pyversions/pica-suite?style=flat-square&logo=python&logoColor=white" alt="Supported Python versions"></a>
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/CI%20tested-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-brightgreen?style=flat-square&logo=python&logoColor=white" alt="Tested on Python 3.10, 3.11, 3.12, 3.13">
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT"></a>
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/User_Manual.md" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/Docs-User_Manual-blue.svg?logo=markdown&style=flat-square" alt="Documentation"></a>
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/Contributing-Guidelines-orange.svg?style=flat-square" alt="Contributing Guidelines"></a>
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/Code%20of%20Conduct-Contributor%20Covenant-ff69b4.svg?style=flat-square" alt="Code of Conduct"></a>
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/Project_Inception-June%202022-orange?style=flat-square&logo=calendar" alt="Project_Inception Date">
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/badge/Project%20Age-4%2B%20Years-blueviolet?style=flat-square" alt="Project Age">
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/github/created-at/prathameshnium/PICA-Python-Instrument-Control-and-Automation?style=flat-square" alt="GitHub created-at">
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/github/downloads/prathameshnium/PICA-Python-Instrument-Control-and-Automation/total?style=flat-square&color=blue" alt="Total Downloads">
-  <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/stargazers"><img loading="lazy" decoding="async" height="20" src="https://img.shields.io/github/stars/prathameshnium/PICA-Python-Instrument-Control-and-Automation?style=flat-square&logo=github" alt="Stars"></a>
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/github/forks/prathameshnium/PICA-Python-Instrument-Control-and-Automation?style=flat-square&logo=github" alt="Forks">
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/github/languages/code-size/prathameshnium/PICA-Python-Instrument-Control-and-Automation?style=flat-square&color=blue" alt="Code Size">
-  <img loading="lazy" decoding="async" height="20" src="https://img.shields.io/github/last-commit/prathameshnium/PICA-Python-Instrument-Control-and-Automation?style=flat-square&color=critical" alt="Last Commit">
-</div>
-
-                    <div class="mb-8">
-                        <p class="text-light-slate"><strong>Demonstration:</strong> A screencast of the High Resistance IV module is <a href="https://drive.google.com/file/d/13W-Z4N-08t9m0xxuR30sjTLmUVG1VyQd/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline font-bold">available here <i class="fas fa-external-link-alt text-xs"></i></a>.</p>
-                    </div>
-
-                    <div class="flex flex-wrap justify-center gap-4">
-                        <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation" target="_blank" rel="noopener noreferrer" class="cta-button bg-accent-orange border-2 border-accent-orange text-dark-bg font-semibold py-2 px-6 rounded-lg">
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-wrap justify-center gap-3 mb-6">
+                        <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation" target="_blank" rel="noopener noreferrer" class="cta-button bg-accent-orange border-2 border-accent-orange text-dark-bg font-semibold py-2 px-5 rounded-lg">
                             <i class="fab fa-github mr-2" aria-hidden="true"></i> GitHub
                         </a>
-                        <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-6 rounded-lg transition-colors">
-                            <i class="fas fa-book mr-2"></i> Documentation
+                        <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-5 rounded-lg transition-colors">
+                            <i class="fas fa-book mr-2" aria-hidden="true"></i> Documentation
                         </a>
-                        <a href="https://pypi.org/project/pica-suite/" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-6 rounded-lg transition-colors">
-                            <i class="fab fa-python mr-2"></i> PyPI
+                        <a href="https://pypi.org/project/pica-suite/" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-5 rounded-lg transition-colors">
+                            <i class="fab fa-python mr-2" aria-hidden="true"></i> PyPI
                         </a>
-                        <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/pica-paper.pdf" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-6 rounded-lg transition-colors">
-                            <i class="fas fa-file-pdf mr-2"></i> PDF Preprint
+                        <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/pica-paper.pdf" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-5 rounded-lg transition-colors">
+                            <i class="fas fa-file-pdf mr-2" aria-hidden="true"></i> PDF Preprint
                         </a>
-                        <a href="https://www.academia.edu/165176821/PICA_Advanced_High_Precision_Transport_Measurement_Automation_with_Python" target="_blank" rel="noopener noreferrer" class="cta-button border-2 border-accent-orange/70 text-white hover:bg-accent-orange hover:text-dark-bg py-2 px-6 rounded-lg transition-colors">Academia.edu</a>
+                    </div>
+
+                    <!-- Secondary Links -->
+                    <p class="text-xs text-slate">
+                        Preprint (Dec 2025):
+                        <a href="https://doi.org/10.17605/OSF.IO/7QK2S" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">OSF</a> &middot;
+                        <a href="https://doi.org/10.5281/zenodo.18377216" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Zenodo</a> &middot;
+                        <a href="https://www.academia.edu/165176821/PICA_Advanced_High_Precision_Transport_Measurement_Automation_with_Python" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Academia.edu</a> &middot;
+                        <a href="https://drive.google.com/file/d/13W-Z4N-08t9m0xxuR30sjTLmUVG1VyQd/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Video Demo <i class="fas fa-external-link-alt text-xs" aria-hidden="true"></i></a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architecture & Key Capabilities -->
+        <section id="overview-features" class="py-10 max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold section-title mb-8 text-center">Architecture &amp; Capabilities</h2>
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="card p-6 rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-2"><i class="fas fa-microchip text-accent-orange mr-2" aria-hidden="true"></i>Hardware Abstraction</h3>
+                    <p class="text-sm text-light-slate leading-relaxed">
+                        Built on <strong>PyVISA</strong> and <strong>PyMeasure</strong> over GPIB, USB, and Ethernet. Verifies instruments via <code>*IDN?</code>, resets cleanly (<code>*RST</code>/<code>*CLS</code>), and shuts off sources and heaters on finish, stop, error, or window close.
+                    </p>
+                </div>
+                <div class="card p-6 rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-2"><i class="fas fa-sync text-accent-orange mr-2" aria-hidden="true"></i>Process Isolation</h3>
+                    <p class="text-sm text-light-slate leading-relaxed">
+                        Every measurement module runs in its own <code>multiprocessing</code> worker, so long sweeps never freeze the UI and a hardware timeout or driver crash cannot take down the launcher.
+                    </p>
+                </div>
+                <div class="card p-6 rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-2"><i class="fas fa-database text-accent-orange mr-2" aria-hidden="true"></i>Write-on-Acquisition</h3>
+                    <p class="text-sm text-light-slate leading-relaxed">
+                        Data is flushed to CSV via <code>pandas</code> immediately after each point, preventing loss during power interruptions. Verified by <strong>3,500+ mocked <code>pytest</code> tests</strong> with no hardware required.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card p-6 rounded-lg">
+                <div class="grid md:grid-cols-2 gap-6 text-sm text-light-slate">
+                    <div>
+                        <h3 class="text-lg font-semibold text-accent-orange mb-2">Why PICA?</h3>
+                        <p class="leading-relaxed">
+                            Experimentalists often choose between costly proprietary suites and brittle one-off scripts. PICA packages common condensed-matter transport protocols into self-contained, single-file GUI modules (plus ~15 headless <code>Instrument_Control</code> CLI templates) that can be copied and adapted by editing SCPI commands.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-accent-orange mb-2">Built-In Utilities</h3>
+                        <ul class="space-y-2">
+                            <li><i class="fas fa-search text-accent-orange mr-2" aria-hidden="true"></i><strong>VISA Scanner &amp; SCPI Console:</strong> bus address discovery and raw command terminal.</li>
+                            <li><i class="fas fa-chart-line text-accent-orange mr-2" aria-hidden="true"></i><strong>Plotter &amp; PPMS Helpers:</strong> multi-file live/post-run plotting, sequence visualizer, and time estimator.</li>
+                            <li><i class="fas fa-stethoscope text-accent-orange mr-2" aria-hidden="true"></i><strong>Diagnostics &amp; Calculators:</strong> driver/device checks, MD-ratio, PID simulator, unit converter, and memristor analysis.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="overview-features" class="py-10 max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold section-title mb-8 text-center">Motivation & Key Features</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                <div class="card p-6 rounded-lg">
-                    <h3 class="text-xl font-semibold text-accent-orange mb-4">Motivation</h3>
-                    <p class="text-light-slate text-sm leading-relaxed">
-                        Researchers often face a binary choice: purchase expensive proprietary software or develop custom measurement scripts from scratch. 
-                        <strong>PICA builds upon powerful libraries like PyVISA and PyMeasure</strong> to offer a turnkey application. It provides a ready-to-run graphical interface that abstracts the underlying control logic, allowing experimentalists to focus on data acquisition without extensive software development overhead.
-                    </p>
-                </div>
-                <div class="card p-6 rounded-lg">
-                    <h3 class="text-xl font-semibold text-accent-orange mb-4">Key Features</h3>
-                    <ul class="space-y-3 text-sm text-light-slate">
-                        <li><i class="fas fa-check text-accent-orange mr-2"></i><strong>Accessibility:</strong> A GUI launcher lets researchers without coding experience configure and run measurement protocols from pre-packaged modules.</li>
-                        <li><i class="fas fa-flask text-accent-orange mr-2"></i><strong>Operational Validation:</strong> Validated via cryogenic transport measurements with a custom probe in a PPMS (5-380 K, up to 14 T) at UGC-DAE CSR, Mumbai.</li>
-                        <li><i class="fas fa-shield-alt text-accent-orange mr-2"></i><strong>Fault Tolerance:</strong> Each measurement program runs in its own process, so a hardware timeout or driver crash never freezes the launcher.</li>
-                        <li><i class="fas fa-terminal text-accent-orange mr-2"></i><strong>CLI Templates:</strong> About fifteen measurements also ship an <code>Instrument_Control</code> script for headless automation.</li>
-                        <li><i class="fas fa-eye text-accent-orange mr-2"></i><strong>Operational Transparency:</strong> Real-time, time-stamped logs of every operation aid debugging and reproducibility.</li>
-                        <li><i class="fas fa-code-branch text-accent-orange mr-2"></i><strong>Extensibility:</strong> Every module is one self-contained file; add an instrument by copying the closest module and changing its SCPI commands.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="design-implementation" class="py-10 max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold section-title mb-8 text-center">Design & Implementation</h2>
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="card p-6 rounded-lg">
-                    <h3 class="text-lg font-bold text-white mb-3"><i class="fas fa-microchip text-accent-orange mr-2"></i>Hardware Abstraction</h3>
-                    <p class="text-xs text-light-slate leading-relaxed">
-                        Utilizes <strong>PyVISA</strong> to abstract low-level communication (GPIB, USB, Ethernet). Implements strict initialization routines: connection verification via <code>*IDN?</code>, instrument resets (<code>*RST</code>/<code>*CLS</code>), and safe shutdown that switches off sources and heaters on finish, stop, error or window close.
-                    </p>
-                </div>
-                <div class="card p-6 rounded-lg">
-                    <h3 class="text-lg font-bold text-white mb-3"><i class="fas fa-sync text-accent-orange mr-2"></i>Process Isolation</h3>
-                    <p class="text-xs text-light-slate leading-relaxed">
-                        Decouples the UI from instrumentation logic using Python's <code>multiprocessing</code>. This prevents UI freezes during long acquisitions and ensures hardware timeouts don't crash the main dashboard.
-                    </p>
-                </div>
-                <div class="card p-6 rounded-lg">
-                    <h3 class="text-lg font-bold text-white mb-3"><i class="fas fa-database text-accent-orange mr-2"></i>Data Integrity</h3>
-                    <p class="text-xs text-light-slate leading-relaxed">
-                        A <strong>"write on acquisition"</strong> strategy ensures data is saved to CSV via <code>pandas</code> immediately after every point, preventing loss during power failures or system hangs.
-                    </p>
-                </div>
-            </div>
-            <div class="mt-6 text-center">
-                <p class="text-sm text-slate italic">
-                    PICA includes a testing suite using <code>pytest</code> and <code>unittest.mock</code> to simulate VISA resources, allowing logic verification without physical hardware. The suite has 3,500+ tests, all run against mocked instruments.
-                </p>
-            </div>
-        </section>
-
-        <section id="whats-new" class="py-16 bg-card-bg/30 border-y border-gray-800">
-            <div class="max-w-4xl mx-auto text-center">
-                <h2 class="text-3xl font-bold section-title mb-6">What's New in v1.0.8</h2>
-                <p class="text-lg text-slate mb-10">Released 27 October 2026 on PyPI and GitHub Releases. Upgrade with <code>pip install --upgrade pica-suite</code>.</p>
-                <div class="grid md:grid-cols-3 gap-6 text-left">
-                    <div class="p-4 bg-white/5 rounded-lg border border-gray-700">
-                        <p class="font-bold text-accent-orange">Novocontrol Alpha-AN (experimental)</p>
-                        <p class="text-sm text-slate">C-V, calibration (REF, load-short, open), temperature-step frequency scan and temperature scan modules (Lakeshore 350 / 340, Cryo-con 34) writing WinDETA-compatible files. Not yet run on hardware.</p>
-                    </div>
-                    <div class="p-4 bg-white/5 rounded-lg border border-gray-700">
-                        <p class="font-bold text-accent-orange">Frequency Scan</p>
-                        <p class="text-sm text-slate">64-bit VISA edition, custom and E4980A frequency lists, and a reliable reconnect after <code>*RST</code>.</p>
-                    </div>
-                    <div class="p-4 bg-white/5 rounded-lg border border-gray-700">
-                        <p class="font-bold text-accent-orange">Smaller Package</p>
-                        <p class="text-sm text-slate">Wheel down to 3.3 MB from 9.9 MB; screenshots and unused logos no longer ship, and scipy is no longer a dependency.</p>
-                    </div>
-                    <div class="p-4 bg-white/5 rounded-lg border border-gray-700">
-                        <p class="font-bold text-accent-orange">Faster Launcher</p>
-                        <p class="text-sm text-slate">Heavy libraries load only when needed, <code>pica-gui</code> opens straight into Advanced Options, and the Instrument Status table fills in as each address answers.</p>
-                    </div>
-                    <div class="p-4 bg-white/5 rounded-lg border border-gray-700">
-                        <p class="font-bold text-accent-orange">Device Diagnostic</p>
-                        <p class="text-sm text-slate">Read-only Connected Devices and Drivers view: for each USB, COM or LAN device, whether Windows sees it, whether it has a driver, and any Windows error code.</p>
-                    </div>
-                    <div class="p-4 bg-white/5 rounded-lg border border-gray-700">
-                        <p class="font-bold text-accent-orange">Plotter, Fixes &amp; CI</p>
-                        <p class="text-sm text-slate">Excel (BOM / UTF-16) and WinDETA (cp1252) files now load; Pfeiffer TPG 361, memristor legend and Cryo-con 34 fixes; CI on Python 3.10-3.15.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="hardware-support" class="py-16 max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold section-title mb-8 text-center">Supported Hardware & Ranges</h2>
+        <!-- Supported Hardware & Ranges -->
+        <section id="hardware-support" class="py-12 max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold section-title mb-8 text-center">Supported Hardware &amp; Ranges</h2>
             <div class="overflow-x-auto card rounded-lg">
                 <table class="w-full text-left text-sm">
                     <thead class="bg-dark-bg text-accent-orange uppercase text-xs">
                         <tr>
                             <th class="px-6 py-4">Module</th>
                             <th class="px-6 py-4">Instruments</th>
-                            <th class="px-6 py-4">Range</th>
+                            <th class="px-6 py-4">Range / Capability</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-gray-800 text-light-slate">
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Ultra Low Resistance</td>
-                            <td class="px-6 py-4">K6221 + K2182 + LS350/340</td>
-                            <td class="px-6 py-4">10 nΩ - 100 MΩ</td>
+                            <td class="px-6 py-3 font-semibold text-white">Ultra-Low Resistance</td>
+                            <td class="px-6 py-3">K6221 + K2182 + LS350/340</td>
+                            <td class="px-6 py-3">10 n&Omega; &ndash; 100 M&Omega; (Delta Mode)</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Mid-Resistance (Standard)</td>
-                            <td class="px-6 py-4">K2400 + LS350/340</td>
-                            <td class="px-6 py-4">100 µΩ - 200 MΩ</td>
+                            <td class="px-6 py-3 font-semibold text-white">Mid-Resistance (Standard)</td>
+                            <td class="px-6 py-3">K2400 + LS350/340</td>
+                            <td class="px-6 py-3">100 &mu;&Omega; &ndash; 200 M&Omega;</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Mid-Resistance (High-Precision)</td>
-                            <td class="px-6 py-4">K2400 + K2182 + LS350/340</td>
-                            <td class="px-6 py-4">1 µΩ - 100 MΩ</td>
+                            <td class="px-6 py-3 font-semibold text-white">Mid-Resistance (High-Precision)</td>
+                            <td class="px-6 py-3">K2400 + K2182 + LS350/340</td>
+                            <td class="px-6 py-3">1 &mu;&Omega; &ndash; 100 M&Omega;</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">High-Resistance</td>
-                            <td class="px-6 py-4">K6517B + LS350/340</td>
-                            <td class="px-6 py-4">1 Ω - 10 PΩ</td>
+                            <td class="px-6 py-3 font-semibold text-white">High-Resistance</td>
+                            <td class="px-6 py-3">K6517B + LS350/340</td>
+                            <td class="px-6 py-3">1 &Omega; &ndash; 10 P&Omega;</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Capacitance / LCR</td>
-                            <td class="px-6 py-4">Keysight E4980A + LS350/340</td>
-                            <td class="px-6 py-4">20 Hz - 2 MHz</td>
+                            <td class="px-6 py-3 font-semibold text-white">Capacitance / LCR</td>
+                            <td class="px-6 py-3">Keysight E4980A + LS350/340</td>
+                            <td class="px-6 py-3">20 Hz &ndash; 2 MHz</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Pyroelectric</td>
-                            <td class="px-6 py-4">K6517B + LS350/340</td>
-                            <td class="px-6 py-4">10<sup>-15</sup> A resolution</td>
+                            <td class="px-6 py-3 font-semibold text-white">Pyroelectric Current</td>
+                            <td class="px-6 py-3">K6517B + LS350/340</td>
+                            <td class="px-6 py-3">10<sup>&minus;15</sup> A resolution</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Broadband Dielectric <em>(experimental)</em></td>
-                            <td class="px-6 py-4">Novocontrol Alpha-AN + ZG4</td>
-                            <td class="px-6 py-4">20 Hz - 10 MHz</td>
+                            <td class="px-6 py-3 font-semibold text-white">Memristor Switching</td>
+                            <td class="px-6 py-3">K2400</td>
+                            <td class="px-6 py-3">&plusmn;200 V source, per-run compliance</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">AC Transport <em>(experimental)</em></td>
-                            <td class="px-6 py-4">K6221 + SR830 lock-in or K197A</td>
-                            <td class="px-6 py-4">Four-probe AC I-V, frequency scan, R-T</td>
+                            <td class="px-6 py-3 font-semibold text-white">Broadband Dielectric <em>(experimental)</em></td>
+                            <td class="px-6 py-3">Novocontrol Alpha-AN + ZG4</td>
+                            <td class="px-6 py-3">20 Hz &ndash; 10 MHz (not yet hardware-tested)</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-4 font-semibold text-white">Memristor Switching <em>(v1.0.7)</em></td>
-                            <td class="px-6 py-4">K2400</td>
-                            <td class="px-6 py-4">±200 V source, compliance set per run</td>
+                            <td class="px-6 py-3 font-semibold text-white">AC Transport <em>(experimental)</em></td>
+                            <td class="px-6 py-3">K6221 + SR830 lock-in or K197A</td>
+                            <td class="px-6 py-3">Four-probe AC I&ndash;V, frequency scan, R&ndash;T</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
-            <p class="text-sm text-slate italic text-center mt-4">Temperature control also supports the Cryo-con 34. Each module drives specific instruments; adapting one to a similar model usually means editing its SCPI commands.</p>
-        </section>
-
-        <section id="utilities" class="py-10 max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold section-title mb-8 text-center">Utilities &amp; Tools</h2>
-            <div class="card p-6 rounded-lg">
-                <ul class="space-y-3 text-sm text-light-slate">
-                    <li><i class="fas fa-search text-accent-orange mr-2"></i><strong>VISA Instrument Scanner:</strong> queries the GPIB/USB/Ethernet bus (<code>*IDN?</code>) to map connected instrument addresses.</li>
-                    <li><i class="fas fa-chart-line text-accent-orange mr-2"></i><strong>PICA Plotter Utility:</strong> multi-file plotting for comparison during or after measurements.</li>
-                    <li><i class="fas fa-terminal text-accent-orange mr-2"></i><strong>SCPI Console:</strong> interactive terminal for sending raw SCPI commands to any VISA instrument.</li>
-                    <li><i class="fas fa-stethoscope text-accent-orange mr-2"></i><strong>Diagnostic Tools:</strong> read-only checks of the Python environment, drivers, interfaces, the Cryo-con 34 and the Alpha-AN.</li>
-                    <li><i class="fas fa-snowflake text-accent-orange mr-2"></i><strong>PPMS Helpers:</strong> plotter, sequence visualizer and time estimator for Quantum Design PPMS workflows.</li>
-                    <li><i class="fas fa-calculator text-accent-orange mr-2"></i><strong>Calculators &amp; Helpers:</strong> List Maker, Quick Calc, unit converter, MD-ratio calculator, PID simulator, Time Utility and Memristor Analysis.</li>
-                </ul>
+            <div class="mt-4 text-center">
+                <p class="text-sm text-slate italic">Temperature control also supports the Cryo-con 34. Adapting a module to a similar instrument typically requires editing its SCPI commands.</p>
+                <details class="read-more mt-2 inline-block text-left max-w-3xl">
+                    <summary class="read-more-toggle text-sm text-accent-orange font-semibold">Note on Keithley "Delta Mode"</summary>
+                    <p class="text-sm text-light-slate mt-2 bg-card-bg border border-gray-700 rounded-lg p-4">
+                        "Delta Mode" refers specifically to the AC current-reversal technique used by Keithley 6220/6221 with a 2182/2182A nanovoltmeter to cancel thermal EMFs during ultra-low resistance measurements. In PICA, <strong>Ultra-Low Resistance</strong> is used as the general category name, while "Delta Mode" appears in the corresponding Keithley modules.
+                    </p>
+                </details>
             </div>
         </section>
 
-        <section id="gallery" class="py-20">
-            <h2 class="text-4xl font-bold section-title mb-8 text-center">Available Modules</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Screenshots Gallery -->
+        <section id="gallery" class="py-12 max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold section-title mb-2 text-center">Interface &amp; Modules</h2>
+            <p class="text-sm text-slate text-center mb-8">Click any screenshot to inspect full size.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <div class="card rounded-lg overflow-hidden">
                     <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/00_PICA_Launcher.png" data-lightbox="pica-gallery" data-title="PICA Launcher">
                         <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/00_PICA_Launcher.png" alt="PICA Launcher" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
                     </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">PICA Launcher</h3>
-                    </div>
+                    <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">PICA Launcher</h3></div>
                 </div>
                 <div class="card rounded-lg overflow-hidden">
                     <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/01_GPIB_Scanner.png" data-lightbox="pica-gallery" data-title="GPIB Scanner">
                         <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/01_GPIB_Scanner.png" alt="GPIB Scanner" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
                     </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">GPIB Scanner</h3>
-                    </div>
+                    <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">GPIB Scanner</h3></div>
                 </div>
                 <div class="card rounded-lg overflow-hidden">
                     <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/02_Plotter_Utility.png" data-lightbox="pica-gallery" data-title="Plotter Utility">
                         <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/02_Plotter_Utility.png" alt="Plotter Utility" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
                     </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">Plotter Utility</h3>
-                    </div>
+                    <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">Plotter Utility</h3></div>
                 </div>
                 <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_IV.png" data-lightbox="pica-gallery" data-title="K2400 2182 IV">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_IV.png" alt="K2400 2182 IV" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K2400 2182 IV</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Control.png" data-lightbox="pica-gallery" data-title="K2400 2182 RT Control">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Control.png" alt="K2400 2182 RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K2400 2182 RT Control</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K2400 2182 RT Sensing">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Sensing.png" alt="K2400 2182 RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K2400 2182 RT Sensing</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_IV_Sweep.png" data-lightbox="pica-gallery" data-title="K2400 IV Sweep">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_IV_Sweep.png" alt="K2400 IV Sweep" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K2400 IV Sweep</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Control.png" data-lightbox="pica-gallery" data-title="K2400 RT Control">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Control.png" alt="K2400 RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K2400 RT Control</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K2400 RT Sensing">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Sensing.png" alt="K2400 RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K2400 RT Sensing</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_IV_Sweep.png" data-lightbox="pica-gallery" data-title="K6221 IV Sweep">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_IV_Sweep.png" alt="K6221 IV Sweep" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K6221 IV Sweep</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Control.png" data-lightbox="pica-gallery" data-title="K6221 RT Control">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Control.png" alt="K6221 RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K6221 RT Control</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K6221 RT Sensing">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Sensing.png" alt="K6221 RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K6221 RT Sensing</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_IV.png" data-lightbox="pica-gallery" data-title="K6517B IV">
+                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_IV.png" data-lightbox="pica-gallery" data-title="K6517B High-Resistance IV">
                         <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_IV.png" alt="K6517B IV" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
                     </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K6517B IV</h3>
-                    </div>
+                    <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K6517B High-Resistance IV</h3></div>
                 </div>
                 <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Control.png" data-lightbox="pica-gallery" data-title="K6517B RT Control">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Control.png" alt="K6517B RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Control.png" data-lightbox="pica-gallery" data-title="K6221 Ultra-Low Resistance R-T Control">
+                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Control.png" alt="K6221 RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
                     </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K6517B RT Control</h3>
-                    </div>
+                    <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K6221 R&ndash;T Control</h3></div>
                 </div>
                 <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K6517B RT Sensing">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Sensing.png" alt="K6517B RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">K6517B RT Sensing</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Keysight_CV.png" data-lightbox="pica-gallery" data-title="Keysight CV">
+                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Keysight_CV.png" data-lightbox="pica-gallery" data-title="Keysight E4980A C-V">
                         <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Keysight_CV.png" alt="Keysight CV" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
                     </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">Keysight CV</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Control.png" data-lightbox="pica-gallery" data-title="Lakeshore Temp Control">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Control.png" alt="Lakeshore Temp Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">Lakeshore Temp Control</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Monitor.png" data-lightbox="pica-gallery" data-title="Lakeshore Temp Monitor">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Monitor.png" alt="Lakeshore Temp Monitor" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">Lakeshore Temp Monitor</h3>
-                    </div>
-                </div>
-                <div class="card rounded-lg overflow-hidden">
-                    <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Pyroelectric_Current.png" data-lightbox="pica-gallery" data-title="Pyroelectric Current">
-                        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Pyroelectric_Current.png" alt="Pyroelectric Current" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
-                    </a>
-                    <div class="p-4 text-center">
-                        <h3 class="font-semibold text-white">Pyroelectric Current</h3>
-                    </div>
+                    <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">Keysight E4980A C&ndash;V</h3></div>
                 </div>
             </div>
-        </section>
 
-        <section id="delta-mode-note" class="py-10">
-            <div class="max-w-3xl mx-auto">
-                <div class="bg-blue-900/20 border-l-4 border-blue-500 text-blue-100 p-6 rounded-r-lg">
-                    <h3 class="font-bold text-lg mb-2"><i class="fas fa-info-circle mr-2"></i>Understanding "Delta Mode"</h3>
-                    <p class="text-sm">
-                        "Delta Mode" refers specifically to a technique used by Keithley Models 6220 and 6221 in conjunction with the Model 2182/2182A Nanovoltmeter for ultra-low resistance measurements. It cancels thermal EMFs via an AC method. In PICA, <strong>"Ultra Low Resistance Measurements"</strong> is the general term used, while "Delta Mode" appears in specific Keithley-related modules.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="getting-started" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">Getting Started</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">Option 1: Install from PyPI (Recommended)</h3>
-                    <code class="block bg-dark-bg p-4 mb-6 rounded text-sm text-light-slate">pip install pica-suite</code>
-                    
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">Option 2: Install from Source</h3>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>git clone https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation.git
-cd PICA-Python-Instrument-Control-and-Automation</code></pre>
+            <details class="read-more mt-6 text-center">
+                <summary class="read-more-toggle text-sm text-accent-orange font-semibold">Show 13 more module screenshots</summary>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6 text-left">
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_IV.png" data-lightbox="pica-gallery" data-title="K2400 2182 IV">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_IV.png" alt="K2400 2182 IV" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K2400 + 2182 IV</h3></div>
                     </div>
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">2. Create Virtual Environment & Install</h3>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code># Create and activate a virtual environment
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Control.png" data-lightbox="pica-gallery" data-title="K2400 2182 RT Control">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Control.png" alt="K2400 2182 RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K2400 + 2182 R&ndash;T Control</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K2400 2182 RT Sensing">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_2182_RT_Sensing.png" alt="K2400 2182 RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K2400 + 2182 R&ndash;T Sensing</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_IV_Sweep.png" data-lightbox="pica-gallery" data-title="K2400 IV Sweep">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_IV_Sweep.png" alt="K2400 IV Sweep" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K2400 IV Sweep</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Control.png" data-lightbox="pica-gallery" data-title="K2400 RT Control">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Control.png" alt="K2400 RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K2400 R&ndash;T Control</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K2400 RT Sensing">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K2400_RT_Sensing.png" alt="K2400 RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K2400 R&ndash;T Sensing</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_IV_Sweep.png" data-lightbox="pica-gallery" data-title="K6221 IV Sweep">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_IV_Sweep.png" alt="K6221 IV Sweep" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K6221 IV Sweep</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K6221 RT Sensing">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6221_RT_Sensing.png" alt="K6221 RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K6221 R&ndash;T Sensing</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Control.png" data-lightbox="pica-gallery" data-title="K6517B RT Control">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Control.png" alt="K6517B RT Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K6517B R&ndash;T Control</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Sensing.png" data-lightbox="pica-gallery" data-title="K6517B RT Sensing">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/K6517B_RT_Sensing.png" alt="K6517B RT Sensing" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">K6517B R&ndash;T Sensing</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Control.png" data-lightbox="pica-gallery" data-title="Lakeshore Temp Control">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Control.png" alt="Lakeshore Temp Control" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">Lakeshore Temp Control</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Monitor.png" data-lightbox="pica-gallery" data-title="Lakeshore Temp Monitor">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Lakeshore_Temp_Monitor.png" alt="Lakeshore Temp Monitor" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">Lakeshore Temp Monitor</h3></div>
+                    </div>
+                    <div class="card rounded-lg overflow-hidden">
+                        <a href="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Pyroelectric_Current.png" data-lightbox="pica-gallery" data-title="Pyroelectric Current">
+                            <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/main/pica/assets/Images/screenshots/Pyroelectric_Current.png" alt="Pyroelectric Current" width="256" height="160" class="w-64 h-40 object-cover mx-auto">
+                        </a>
+                        <div class="p-4 text-center"><h3 class="font-semibold text-white text-sm">Pyroelectric Current</h3></div>
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <!-- Quick Start & Compatibility -->
+        <section id="getting-started" class="py-12 max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold section-title mb-8 text-center">Quick Start &amp; Compatibility</h2>
+            <div class="card p-8 rounded-lg space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="text-lg font-semibold text-accent-orange mb-3">Install &amp; Launch</h3>
+                        <pre class="text-sm text-light-slate overflow-x-auto"><code>pip install pica-suite
+pica-gui</code></pre>
+                        <p class="text-xs text-slate mt-4">
+                            Also available: Launcher v2 in testing (<code>python -m pica.main_v2</code>), legacy headless CLI (<code>pica-cli</code>), or individual modules (e.g., <code>python -m pica.keithley.k6517b.High_Resistance.IV_K6517B_GUI</code>).
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-accent-orange mb-3">Platform &amp; VISA Requirements</h3>
+                        <ul class="list-disc list-inside text-sm text-light-slate space-y-2">
+                            <li><strong>Windows 10/11 (x86_64):</strong> daily lab use with real hardware.</li>
+                            <li><strong>Linux:</strong> install, tests, and GUIs verified in CI; live hardware not yet verified.</li>
+                            <li><strong>macOS:</strong> untested.</li>
+                            <li><strong>VISA backend:</strong> requires NI-VISA (recommended) or <code>pyvisa-py</code> fallback. 32-bit <code>gpib-32.dll</code> tools run on Windows only.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-t border-gray-700 pt-4 space-y-3">
+                    <details class="read-more">
+                        <summary class="read-more-toggle text-sm text-accent-orange font-semibold">Install from source (Git)</summary>
+                        <div class="mt-4">
+                            <pre class="text-sm text-light-slate overflow-x-auto"><code>git clone https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation.git
+cd PICA-Python-Instrument-Control-and-Automation
 python -m venv venv
 venv\Scripts\activate
-
-# Install the package and its dependencies
 pip install .</code></pre>
-                    </div>
-                    <p class="text-light-slate mb-4">To update PICA to the latest version, run the following command in the project directory:</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>pip install --upgrade .</code></pre>
-                    </div>
-                    <p class="text-light-slate mb-4">If you are already in your virtual environment and want to force Python to reinstall the package (overwriting the old one), run this in your root project folder:</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>pip install --force-reinstall .</code></pre>
-                    </div>
-                    <p class="text-light-slate mb-4"><em>Note: Ensure you have the NI-VISA drivers installed on your host machine to allow <a href="https://github.com/pyvisa/pyvisa" class="text-accent-orange hover:underline"><code>PyVISA</code></a> to communicate with the hardware.</em></p>
+                        </div>
+                    </details>
+                    <details class="read-more">
+                        <summary class="read-more-toggle text-sm text-accent-orange font-semibold">Linux setup notes</summary>
+                        <div class="mt-4 text-sm text-light-slate space-y-2">
+                            <p>Install system packages (<code>sudo apt install python3-venv python3-tk fonts-noto-color-emoji</code>), create a venv, and run <code>pip install pica-suite</code>. USB-TMC requires <code>pyusb</code> + udev rules; GPIB cards require <code>linux-gpib</code> and <code>pip install "pica-suite[gpib]"</code>. See the <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation#option-3-installing-on-linux" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Linux install guide</a>.</p>
+                        </div>
+                    </details>
+                    <details class="read-more">
+                        <summary class="read-more-toggle text-sm text-accent-orange font-semibold">Run the 3,500+ test suite locally (no hardware needed)</summary>
+                        <div class="mt-4">
+                            <pre class="text-sm text-light-slate overflow-x-auto"><code>pip install -r requirements-dev.txt
+python -B -m pytest -p no:cacheprovider</code></pre>
+                        </div>
+                    </details>
                 </div>
             </div>
         </section>
 
-        <section id="running-software" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">Running the Software</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">1. Graphical Launcher (Recommended)</h3>
-                    <p class="text-light-slate mb-4">The central dashboard for accessing all modules, the plotter, and the scanner.</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>pica-gui</code></pre>
-                    </div>
-                    <div class="text-light-slate mb-4">
-                        <p>You can also run any of the individual GUI measurement modules independently. This is useful for quickly accessing a specific measurement without opening the main launcher. To do this, simply run the Python script for the desired module.</p>
-                        <p>For example:</p>
-                    </div>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>python -m pica.keithley.k6517b.High_Resistance.IV_K6517B_GUI</code></pre>
-                    </div>
-
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">2. Launcher v2 (in testing)</h3>
-                    <p class="text-light-slate mb-4">Opens on a <strong>Quick Select</strong> screen (category, module and protocol, each explained in plain language) and keeps every module in an <strong>Advanced Options</strong> window (<code>Ctrl+Shift+A</code>). <code>Ctrl+F</code> searches every program by name, instrument or input field. The classic <code>pica-gui</code> launcher remains the canonical one.</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>python -m pica.main_v2</code></pre>
-                    </div>
-
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">3. Command Line Interface (CLI)</h3>
-                    <p class="text-light-slate mb-4">For headless operation, without the GUI.</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>pica-cli</code></pre>
-                    </div>
-
-                    <div class="bg-blue-900/20 border-l-4 border-blue-500 text-blue-100 p-4 mb-6" role="alert">
-                        <p class="font-bold">Important</p>
-                        <p><strong>Template Scripts:</strong> The instrument control modules (CLI's) provided are designed as <strong>template scripts</strong>. Users are expected to modify these scripts programmatically to adapt them to their specific experimental requirements and custom workflows. They are also excellent for developing <strong>custom measurement protocols, sequences, and for learning instrument automation</strong>. These scripts are typically named with an 'Instrument_Control' suffix to denote their programmatic nature. This approach ensures maximum flexibility and customization for advanced research applications.</p>
-                    </div>
-
-                    <div class="bg-yellow-900/20 border-l-4 border-yellow-500 text-yellow-100 p-4 mb-6" role="alert">
-                        <p class="font-bold">Note</p>
-                        <p><strong>Legacy CLI Notice:</strong> The PICA CLI (<code>pica-cli</code>) is retained to support legacy headless workflows. While fully functional for specific protocols, this interface is <strong>less frequently maintained</strong> and may not support recent features available in the GUI. </p>
-                        <p>We <strong>strongly recommend</strong> new users utilize the PICA GUI for the most complete and supported experience.</p>
-                    </div>
+        <!-- What's New & History -->
+        <section id="whats-new" class="py-12 max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold section-title mb-2 text-center">What&rsquo;s New in v1.0.8</h2>
+            <p class="text-sm text-slate text-center mb-8">Released 27 October 2026 &middot; Upgrade with <code>pip install --upgrade pica-suite</code></p>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card p-6 rounded-lg">
+                    <p class="font-bold text-accent-orange mb-1">Novocontrol Alpha-AN (experimental)</p>
+                    <p class="text-sm text-slate">C&ndash;V, calibration (REF, load-short, open), temperature-step frequency scan, and temperature scan modules writing WinDETA-compatible files. Not yet run on hardware.</p>
+                </div>
+                <div class="card p-6 rounded-lg">
+                    <p class="font-bold text-accent-orange mb-1">Smaller Package &amp; Faster Launcher</p>
+                    <p class="text-sm text-slate">Wheel cut from 9.9 MB to 3.3 MB (dropped <code>scipy</code> dependency and bundled screenshots); lazy imports and incremental address status updates.</p>
+                </div>
+                <div class="card p-6 rounded-lg">
+                    <p class="font-bold text-accent-orange mb-1">Diagnostics, Plotter &amp; CI</p>
+                    <p class="text-sm text-slate">Read-only Connected Devices &amp; Drivers view, 64-bit VISA frequency scan, Excel/WinDETA file loading, Cryo-con 34 &amp; Pfeiffer TPG 361 fixes, and CI on Python 3.10&ndash;3.15.</p>
                 </div>
             </div>
-        </section>
 
-        <section id="system-requirements" class="py-20 border-t border-gray-800">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">System Requirements & Compatibility</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <ul class="list-disc list-inside text-light-slate mb-6 space-y-2">
-                        <li><strong>Windows 10 / 11 (x86_64):</strong> fully supported, and used daily in the lab with real instruments.</li>
-                        <li><strong>Linux:</strong> installation, tests and GUIs verified; measurements against real instruments not yet verified.</li>
-                        <li><strong>macOS:</strong> not tested.</li>
+            <details class="read-more mt-6 max-w-4xl mx-auto">
+                <summary class="read-more-toggle text-sm text-accent-orange font-semibold">Earlier releases &amp; project history (2022&ndash;2026)</summary>
+                <div class="card p-6 rounded-lg mt-4 text-sm text-light-slate space-y-2">
+                    <ul class="list-disc list-inside space-y-1">
+                        <li><strong>v1.0.7:</strong> Linux install guide, Keithley 2400 memristor modules, C&ndash;V v2, K6221/2182 custom-list I&ndash;V, launcher search and hover cards.</li>
+                        <li><strong>v1.0.6:</strong> Lakeshore step control, Cryo-con 34 &amp; LS340 support, AC resistivity (SR830/197A), PPMS dielectric protocol, Launcher v2, diagnostic tools.</li>
+                        <li><strong>v1.0.5:</strong> E4980A frequency/temperature scans, LS350 direct/step control, K6517B poling.</li>
+                        <li><strong>v1.0.3&ndash;v1.0.4:</strong> First PyPI release, Latte GUI theme, Read the Docs integration, automated preprint PDF build.</li>
+                        <li><strong>v1.0.0:</strong> Reset version numbering from legacy internal builds (v13&ndash;v17: multiprocessing, CI/CD, modular restructuring) for public distribution and citation.</li>
+                        <li><strong>2022&ndash;2023:</strong> Originated in an air-gapped lab at UGC-DAE CSR Mumbai (proposed by Dr. Sudip Mukherjee) as <code>pyvisa</code> scripts alongside cryogenic probe development, then migrated to GitHub.</li>
                     </ul>
-                    <div class="bg-yellow-900/20 border-l-4 border-yellow-500 text-yellow-100 p-4 mb-6">
-                        <p class="font-bold">Note</p>
-                        <p class="text-sm">The 32-bit Novocontrol Alpha-AN frequency scan and the 32-bit GPIB scanner call the Windows <code>gpib-32.dll</code> directly, so they run on Windows only.</p>
-                    </div>
-                    <h3 class="text-xl font-semibold text-accent-orange mb-4">A VISA Backend is Required</h3>
-                    <p class="text-sm text-light-slate mb-4">PyVISA is a wrapper, not a driver. You <strong>must</strong> install a backend:</p>
-                    <ul class="list-disc list-inside text-sm text-light-slate space-y-2">
-                        <li><strong>NI-VISA:</strong> The industry standard from National Instruments.</li>
-                        <li><strong>PyVISA-py:</strong> A pure Python backend (installed as a fallback).</li>
-                    </ul>
+                    <p class="text-xs text-slate pt-4">Full log in <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">CHANGELOG.md</a> and <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/releases" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">GitHub Releases</a>.</p>
                 </div>
-            </div>
+            </details>
         </section>
 
-        <section id="experimental-linux" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-3xl font-bold section-title mb-8 text-center">Installing on Linux</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <div class="bg-red-900/20 border-l-4 border-red-500 text-red-100 p-4 mb-6">
-                        <p class="font-bold">Warning</p>
-                        <p class="text-sm">Talking to real instruments from Linux has not been verified yet. Installation, the full test suite and the GUI windows are checked on Ubuntu in CI; lab use so far has been on Windows.</p>
-                    </div>
-                    <ol class="list-decimal list-inside text-sm text-light-slate space-y-3 mb-6">
-                        <li><strong>System packages:</strong> <code>sudo apt install python3-venv python3-tk fonts-noto-color-emoji</code> (Debian/Ubuntu).</li>
-                        <li><strong>Install PICA:</strong> create a venv, activate it with <code>source ~/pica-venv/bin/activate</code>, then <code>pip install pica-suite</code>.</li>
-                        <li><strong>VISA backend:</strong> the pure-Python <code>pyvisa-py</code> is installed for you. USB-TMC needs <code>pyusb</code> and a udev rule; GPIB cards need the linux-gpib driver and <code>pip install "pica-suite[gpib]"</code>.</li>
-                        <li><strong>Run:</strong> <code>pica-gui</code>. For overnight runs, block sleep with <code>systemd-inhibit</code>.</li>
-                    </ol>
-                    <p class="text-sm text-light-slate">Full details are in the <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation#option-3-installing-on-linux" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Linux install guide</a>.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="running-tests" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">Running Tests</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <p class="text-light-slate mb-4">The suite has <strong>3,500+ tests</strong>, all run against mocked VISA instruments, so no hardware is needed. To run it locally, first install the development dependencies:</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>pip install -r requirements-dev.txt</code></pre>
-                    </div>
-                    <p class="text-light-slate mb-4">Then, you can run the tests:</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>python -B -m pytest -p no:cacheprovider</code></pre>
-                    </div>
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">How to Check Coverage Locally</h3>
-                    <p class="text-light-slate mb-4">To see the coverage percentage on your local machine, run this command instead:</p>
-                    <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                        <pre class="text-sm text-light-slate overflow-x-auto"><code>python -B -m pytest --cov=pica --cov-report=term-missing -p no:cacheprovider</code></pre>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="project-history" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">Project History</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <p class="text-light-slate mb-4">PICA evolved from simple offline scripts in 2022 to a full-stack automated suite. Release builds are on the <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/releases" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">releases page</a>.</p>
-                    <ul class="list-disc list-inside text-light-slate mb-4">
-                        <li><strong>v1.0.8 (Latest):</strong> Novocontrol Alpha-AN modules (experimental, not yet run on hardware), wheel reduced from 9.9 MB to 3.3 MB, faster launcher, read-only Connected Devices and Drivers diagnostic, and CI on Python 3.10-3.15. Available on <a href="https://pypi.org/project/pica-suite/" class="text-accent-orange hover:underline">PyPI</a>.</li>
-                        <li><strong>v1.0.7:</strong> Linux install guide, Keithley 2400 memristor modules, C-V module v2, K6221/2182 custom-list I-V, launcher module search and hover cards. Available on <a href="https://pypi.org/project/pica-suite/" class="text-accent-orange hover:underline">PyPI</a>.</li>
-                        <li><strong>v1.0.6:</strong> Advanced Lakeshore step control, Cryo-con 34 and Lakeshore 340 support, AC resistivity (SR830 / 197A), PPMS dielectric protocol, Novocontrol Alpha-AN (experimental), launcher v2 and diagnostic tools.</li>
-                        <li><strong>v1.0.5:</strong> E4980A frequency and temperature scans, Lakeshore 350 direct and step control, K6517B poling and new utilities.</li>
-                        <li><strong>v1.0.4:</strong> Documentation release: Read the Docs integration and automated preprint PDF build.</li>
-                        <li><strong>v1.0.3:</strong> GUI refreshed with the <strong>Latte</strong> theme. First release published to PyPI.</li>
-                        <li><strong>v1.0.0 (Initial Public Release):</strong> Version numbering has been reset from legacy development builds (v17.0) to v1.0.0 to standardize the package for public distribution and citation.</li>
-                        <li><strong>v17.0:</strong> Professional directory restructuring, Semantic Versioning, and documentation overhaul.</li>
-                        <li><strong>v15.0:</strong> JOSS submission preparation, CI/CD integration.</li>
-                        <li><strong>v13.0:</strong> Transition to Multiprocessing and standardized GUI themes.</li>
-                    </ul>
-                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">2022 - 2023: Inception & Prototyping</h3>
-                    <ul class="list-disc list-inside text-light-slate mb-4">
-                        <li><strong>2023 (Migration):</strong> Moved from offline lab systems to GitHub; organized scripts into instrument modules (Keithley/Lake Shore).</li>
-                        <li><strong>2022 (Origins):</strong> Started in an air-gapped lab with <code>pyvisa</code> scripts replacing manual logging.
-                            <ul class="list-circle list-inside ml-4">
-                                <li><em>Concept:</em> Proposed by Dr. Sudip Mukherjee to automate characterization workflows.</li>
-                                <li><em>Prototypes:</em> Built alongside hardware upgrades and cryogenic probe work at UGC-DAE CSR.</li>
-                            </ul>
-                        </li>
-                    </ul>
-                    <div class="bg-blue-900/20 border-l-4 border-blue-500 text-blue-100 p-4 mb-6" role="alert">
-                        <p class="font-bold">Background:</p>
-                        <p class="text-sm">For a detailed chronological log, see <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/CHANGELOG.md" class="text-blue-300 hover:underline"><code>CHANGELOG.md</code></a>.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="resources-docs" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">Resources & Documentation</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <ul class="list-disc list-inside text-light-slate mb-4">
-                        <li><strong>Online Documentation:</strong> Full documentation site at <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/" class="text-accent-orange hover:underline">prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation</a>, also on <a href="https://pica-python-instrument-control-and-automation.readthedocs.io/en/latest/" class="text-accent-orange hover:underline">Read the Docs</a>.</li>
-                        <li><strong>PyPI Package:</strong> Install directly via <a href="https://pypi.org/project/pica-suite/" class="text-accent-orange hover:underline">pypi.org/project/pica-suite</a>.</li>
-                        <li><strong>User Manual:</strong> Detailed physics and usage guides are available in the <a href="https://pica-python-instrument-control-and-automation.readthedocs.io/en/latest/User_Manual.html" class="text-accent-orange hover:underline">Official User Manual</a>.</li>
-                        <li><strong>Source Files:</strong> Access the documentation source via the <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/User_Manual.md" class="text-accent-orange hover:underline">GitHub Markdown file</a>.</li>
-                        <li><strong>Instrument Manuals:</strong> A list of instrument manuals is available in <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/Instruments_Manuals_Lists.md" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">docs/Instruments_Manuals_Lists.md</a>.</li>
-                        <li><strong>Research Impact:</strong> Publications that used PICA are listed in <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/Research_Impact.md" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">docs/Research_Impact.md</a>.</li>
-                        <li><strong>GitLab Backup:</strong> Mirrored weekly to <a href="https://gitlab.com/prathameshnium/pica-python-instrument-control-and-automation" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">GitLab</a>.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="authors-acknowledgments" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">Authors & Acknowledgments</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <p class="text-light-slate mb-4">This project is led by <a href="https://www.researchgate.net/profile/Prathamesh-Deshmukh-6" class="text-accent-orange hover:underline"><strong>Prathamesh K. Deshmukh</strong></a> under the supervision of <a href="https://www.csr.res.in/Faculty/profile/889/893/Dr.SudipMukherjee" class="text-accent-orange hover:underline"><strong>Dr. Sudip Mukherjee</strong></a> at the <em>UGC-DAE Consortium for Scientific Research, Mumbai Centre</em>.</p>
-                    <p class="text-light-slate mb-4">We acknowledge the financial support provided under the <strong>SERB-CRG project grant No. CRG/2022/005676</strong> from the Anusandhan National Research Foundation (ANRF), a statutory body of the Department of Science and Technology (DST), Government of India.</p>
-                    <p class="mb-4 text-center">
-                        <img loading="lazy" decoding="async" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/pica/assets/LOGO/UGC_DAE_CSR_NBG.jpeg?raw=true" alt="UGC DAE CSR Logo" width="150" height="150" class="mx-auto">
+        <!-- Citation, Resources & Acknowledgments -->
+        <section id="citation" class="py-12 max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold section-title mb-8 text-center">Citation, Resources &amp; Acknowledgments</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold text-accent-orange mb-3">How to Cite</h3>
+                    <p class="text-sm text-light-slate mb-4">
+                        Cite the <a href="https://doi.org/10.5281/zenodo.18377216" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Zenodo archive</a> (software) or the preprint on <a href="https://doi.org/10.17605/OSF.IO/7QK2S" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">OSF</a> / <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/pica-paper.pdf" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">PDF</a>:
                     </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="license" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">License</h2>
-                <div class="card p-8 rounded-lg text-left">
-                    <p class="text-light-slate mb-4">This project is licensed under the MIT License - see the <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/LICENSE" class="text-accent-orange hover:underline">LICENSE file</a> for details.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- How to Cite Section -->
-        <section id="citation" class="py-20">
-            <div class="max-w-3xl mx-auto text-center">
-                <h2 class="text-4xl font-bold section-title mb-8">How to Cite This Software</h2>
-                                    <div class="card p-8 rounded-lg text-left">
-                                        <p class="text-light-slate mb-4">If you use this software in your research, please cite it:</p>
-                                        <p class="text-light-slate mb-4"><strong>Scientific Manuscript:</strong> The associated research paper pre-print is available on <a href="https://doi.org/10.17605/OSF.IO/7QK2S" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">OSF Project</a>, <a href="https://www.academia.edu/165176821/PICA_Advanced_High_Precision_Transport_Measurement_Automation_with_Python" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Academia.edu</a>, or via our <a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/publications/pica-paper.pdf" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">GitHub repository (PDF)</a>.</p>
-                                        <p class="text-light-slate mb-4">For more information, visit the <a href="https://doi.org/10.5281/zenodo.18377216" class="text-accent-orange hover:underline">Zenodo Archive</a>.</p>
-                                        <div class="bg-dark-bg p-4 rounded-lg mb-6">
-                                            <pre class="text-sm text-light-slate overflow-x-auto"><code>@software{Deshmukh_PICA_2026,
+                    <pre class="text-xs text-light-slate overflow-x-auto"><code>@software{Deshmukh_PICA_2026,
   author       = {Deshmukh, Prathamesh Keshao and Mukherjee, Sudip},
   title        = {{PICA: Advanced High-Precision Transport Measurement Automation with Python}},
   month        = oct,
@@ -725,10 +491,28 @@ pip install .</code></pre>
   version      = {1.0.8},
   doi          = {10.5281/zenodo.18377216},
   url          = {https://doi.org/10.5281/zenodo.18377216}
-}
-                </code></pre>
-                                        </div>
-                                    </div>
+}</code></pre>
+                </div>
+
+                <div class="card p-6 rounded-lg flex flex-col justify-between gap-4">
+                    <div>
+                        <h3 class="text-xl font-semibold text-accent-orange mb-3">Documentation &amp; Mirrors</h3>
+                        <ul class="list-disc list-inside text-sm text-light-slate space-y-1">
+                            <li><a href="https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Official Documentation Site</a> &amp; <a href="https://pica-python-instrument-control-and-automation.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Read the Docs</a></li>
+                            <li><a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/User_Manual.md" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">User Manual</a> &amp; <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/Instruments_Manuals_Lists.md" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Instrument Manuals List</a></li>
+                            <li><a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/docs/Research_Impact.md" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">Publications Using PICA</a></li>
+                            <li><a href="https://gitlab.com/prathameshnium/pica-python-instrument-control-and-automation" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">GitLab Weekly Mirror</a> &middot; <a href="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline">MIT License</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="border-t border-gray-700 pt-4">
+                        <h3 class="text-lg font-semibold text-accent-orange mb-2">Authors &amp; Funding</h3>
+                        <p class="text-sm text-light-slate mb-3">
+                            Led by <a href="https://www.researchgate.net/profile/Prathamesh-Deshmukh-6" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline"><strong>Prathamesh K. Deshmukh</strong></a> under <a href="https://www.csr.res.in/Faculty/profile/889/893/Dr.SudipMukherjee" target="_blank" rel="noopener noreferrer" class="text-accent-orange hover:underline"><strong>Dr. Sudip Mukherjee</strong></a> at UGC-DAE CSR, Mumbai Centre. Supported by SERB-CRG Grant <strong>CRG/2022/005676</strong> (ANRF, DST, Government of India).
+                        </p>
+                        <img loading="lazy" decoding="async" src="https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation/blob/main/pica/assets/LOGO/UGC_DAE_CSR_NBG.jpeg?raw=true" alt="UGC-DAE CSR Logo" width="96" height="96" class="mx-auto">
+                    </div>
+                </div>
             </div>
         </section>
     </main>
