@@ -52,24 +52,90 @@ main > section + section {
     left: 0.75rem;
 }
 
-/* ---------- Top-bar Copy llms.txt button & responsive search ---------- */
+/* ---------- Top-bar navigation, dropdowns, Copy llms.txt & responsive search ---------- */
 .site-brand {
     font-size: 1.2rem;
     line-height: 1.75rem;
+}
+.desktop-nav {
+    display: none;
+}
+.mobile-nav-controls {
+    display: flex;
 }
 .header-nav {
     gap: 1.1rem;
 }
 @media (min-width: 768px) {
     .site-brand {
-        font-size: 1.5rem;
+        font-size: 1.45rem;
         line-height: 2rem;
     }
 }
 @media (min-width: 1024px) {
-    .header-nav {
-        gap: 1.5rem;
+    .desktop-nav {
+        display: flex;
     }
+    .mobile-nav-controls,
+    .mobile-nav-drawer {
+        display: none !important;
+    }
+    .header-nav {
+        gap: 1.35rem;
+    }
+}
+.nav-dropdown-btn {
+    padding-top: 0.25rem;
+    padding-bottom: 0.5rem;
+}
+.nav-dropdown-btn .fa-chevron-down {
+    transition: transform 0.2s ease;
+}
+.nav-dropdown-btn[aria-expanded="true"] .fa-chevron-down {
+    transform: rotate(180deg);
+}
+.nav-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    max-height: calc(100vh - 5rem);
+    overflow-y: auto;
+}
+.nav-dropdown-menu--right {
+    left: auto;
+    right: 0;
+}
+.nav-dropdown-label {
+    padding: 0.35rem 1rem 0.2rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ix-muted);
+    opacity: 0.75;
+}
+.nav-dropdown-divider {
+    margin: 0.35rem 0.75rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+.nav-dropdown-link {
+    display: flex;
+    align-items: center;
+    padding: 0.45rem 1rem;
+    font-size: 0.875rem;
+    color: var(--ix-text);
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+.nav-dropdown-link:hover,
+.nav-dropdown-link:focus-visible {
+    background: rgba(245, 158, 11, 0.14);
+    color: var(--ix-accent);
+    outline: none;
+}
+.nav-dropdown-link.active {
+    color: var(--ix-accent);
+    font-weight: 600;
+    background: rgba(245, 158, 11, 0.1);
 }
 .llm-copy-btn {
     display: inline-flex;
@@ -350,6 +416,33 @@ main > section + section {
 .lightbox-prev { left: 0.9rem; top: 50%; transform: translateY(-50%); }
 .lightbox-next { right: 0.9rem; top: 50%; transform: translateY(-50%); }
 [data-lightbox] { cursor: zoom-in; }
+
+/* ---------- Collapsible read-more details ---------- */
+.read-more-toggle {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    list-style: none;
+    user-select: none;
+    transition: opacity 0.2s ease;
+}
+.read-more-toggle::-webkit-details-marker {
+    display: none;
+}
+.read-more-toggle::after {
+    content: "\25BE";
+    font-size: 0.75em;
+    transition: transform 0.2s ease;
+}
+.read-more[open] > .read-more-toggle::after {
+    transform: rotate(180deg);
+}
+.read-more-toggle:hover,
+.read-more-toggle:focus-visible {
+    text-decoration: underline;
+    outline: none;
+}
 
 /* ---------- Motion preferences + print ---------- */
 @media (prefers-reduced-motion: reduce) {

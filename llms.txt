@@ -23,7 +23,7 @@ Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathames
 - [Hardware & Instrumentation](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/hardware-development.html): Integrated Transport Measurement System (ITMS) and custom cryogenic probes (Liquid Nitrogen and 14 T PPMS).
 - [Materials Physics Lab](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/Sudip_Mukherjee_Materials_Physics_Lab.html): Overview of the Sudip Mukherjee Materials Physics Lab at UGC-DAE CSR Mumbai, its facilities, and members.
 - [Curriculum Vitae (CV)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv.html): Summary of education, research experience, skills, awards, and downloadable Academic and Technical PDF CVs.
-- [Presentations](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/presentations.html): Conference posters, seminars, and schools/workshops attended.
+- [Presentations](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/presentations.html): Oral presentations, conference posters, seminars, and schools/workshops attended.
 - [Blog](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/blog.html): Notes on physics, programming, and local AI.
 - [Gallery](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/gallery.html): Screenshots and visual items from software projects.
 - [Resources](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/resources.html): Curated physics databases and Python documentation links.
@@ -75,6 +75,9 @@ Author position is explicitly noted.
 - **Lean 4 formalization contributor** ([Left to Solve profile](https://lefttosolve.com/a/prathameshnium)) — Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community [`open-math-agents`](https://github.com/lefttosolve2/open-math-agents) repository.
 
 ## Presentations, Posters & Workshops
+
+### Oral Presentations
+- *"Near Room Temperature Magnetodielectric Coupling in BaFe10Sc2O19:KNbO3 Composite"*, Research Scholars' Workshop (RSW-2026), UGC-DAE CSR Annual Science Day, UGC-DAE CSR Headquarters, Indore (10 Dec 2026). Nominated by the Academic Committee, UGC-DAE CSR Mumbai Centre; 15-minute slot (12 min talk + 3 min Q&A). Based on published work in *J. Phys. Chem. Solids* 196, 112309 (2025) (DOI: `10.1016/j.jpcs.2024.112309`): biphasic BFSO–KNbO3 ceramic composite showing −5.42% magnetodielectric response at 305 K (5 T, 1 kHz; −2.6% at 100 kHz), linear M^2 scaling below ~1 T, dielectric loss relaxation (small-polaron hopping at 0.093 ± 0.002 eV; grain-boundary IBLC at 0.156 ± 0.002 eV), plus an overview of the in-house cryogen-free ITMS/CCR setup and PICA Python automation suite at UGC-DAE CSR Mumbai Centre.
 
 ### Conference Poster Presentations
 - Emerging Trends in Advanced Materials (ETAM), CSIR-CGCRI, Kolkata (Feb 2025).

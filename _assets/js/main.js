@@ -15,61 +15,51 @@
     const R = inPagesDir ? '../' : '';               // prefix for links to root files
     const H = inPagesDir ? '../index.html' : '';     // prefix for home-page section anchors
 
-    const dropdownLink = 'block px-4 py-2 text-sm text-white hover:bg-accent-orange';
-    const submenuBox = 'absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-48 top-0 left-full z-50';
+    const dropdownLink = 'nav-dropdown-link';
     const profileLink = 'flex items-center p-2 text-sm text-light-slate hover:bg-slate/20 hover:text-accent-orange rounded-md';
 
     const headerHTML = `
         <a href="#main-content" class="skip-link">Skip to content</a>
         <div class="container mx-auto px-6 py-4 flex justify-between items-center gap-3">
             <a href="${R}index.html" class="site-brand font-bold text-white font-serif whitespace-nowrap">Prathamesh Deshmukh</a>
-            <nav class="hidden md:flex items-center header-nav" aria-label="Main navigation">
-                <a href="${R}index.html" class="nav-link">Home</a>
-                <div id="about-container" class="relative nav-dropdown">
-                    <button id="about-button" type="button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="about-menu">
-                        About <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
+            <nav class="desktop-nav items-center header-nav" aria-label="Main navigation">
+                <a href="${P}research.html" class="nav-link whitespace-nowrap">Research</a>
+                <div id="projects-container" class="relative nav-dropdown">
+                    <button id="projects-button" type="button" class="nav-link nav-dropdown-btn flex items-center whitespace-nowrap" aria-haspopup="true" aria-expanded="false" aria-controls="projects-menu">
+                        Projects <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
                     </button>
-                    <div id="about-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-56 top-full left-0 mt-2 z-50">
-                        <a href="${H}#about" class="${dropdownLink}">Biography</a>
-                        <a href="${P}cv.html" class="${dropdownLink}">CV / R&eacute;sum&eacute;</a>
-                        <a href="${P}presentations.html" class="${dropdownLink}">Presentations</a>
+                    <div id="projects-menu" class="hidden dropdown-menu nav-dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-64 z-50">
+                        <div class="nav-dropdown-label">Hardware &amp; Lab</div>
+                        <a href="${P}hardware-development.html" class="${dropdownLink}">Hardware &amp; Instrumentation</a>
+                        <a href="${P}Sudip_Mukherjee_Materials_Physics_Lab.html" class="${dropdownLink}">Materials Physics Lab</a>
+                        <div class="nav-dropdown-divider" role="separator"></div>
+                        <div class="nav-dropdown-label">Software &amp; Code</div>
+                        <a href="${P}computational-works.html" class="${dropdownLink}">Computational Works</a>
+                        <a href="${P}project-pica.html" class="${dropdownLink}">Project PICA</a>
+                        <a href="${P}Project_Kusanagi-AI.html" class="${dropdownLink}">Kusanagi-AI</a>
+                        <a href="${P}Project_TupperTransformer.html" class="${dropdownLink}">TupperTransformer</a>
+                    </div>
+                </div>
+                <a href="${P}presentations.html" class="nav-link whitespace-nowrap">Talks</a>
+                <a href="${P}cv.html" class="nav-link whitespace-nowrap">CV</a>
+                <div id="more-container" class="relative nav-dropdown">
+                    <button id="more-button" type="button" class="nav-link nav-dropdown-btn flex items-center whitespace-nowrap" aria-haspopup="true" aria-expanded="false" aria-controls="more-menu">
+                        More <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
+                    </button>
+                    <div id="more-menu" class="hidden dropdown-menu nav-dropdown-menu nav-dropdown-menu--right border border-gray-700 rounded-md shadow-lg py-2 w-56 z-50">
+                        <div class="nav-dropdown-label">Explore</div>
+                        <a href="${R}index.html" class="${dropdownLink}">Home &amp; Biography</a>
+                        <a href="${H}#skills" class="${dropdownLink}">Skills Overview</a>
                         <a href="${P}blog.html" class="${dropdownLink}">Blog</a>
                         <a href="${P}gallery.html" class="${dropdownLink}">Gallery</a>
-                        <a href="${P}Sudip_Mukherjee_Materials_Physics_Lab.html" class="${dropdownLink}">Materials Physics Lab</a>
-                    </div>
-                </div>
-                <div id="skills-container" class="relative nav-dropdown">
-                    <button id="skills-button" type="button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="skills-menu">
-                        Skills <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
-                    </button>
-                    <div id="skills-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-56 top-full left-0 mt-2 z-50">
-                        <a href="${H}#skills" class="${dropdownLink}">Skills Overview</a>
-                        <a href="${P}research.html" class="${dropdownLink}">Research &amp; Publications</a>
-                        <a href="${P}hardware-development.html" class="${dropdownLink}">Hardware &amp; Instrumentation</a>
-                        <div class="relative">
-                            <a href="${P}computational-works.html" class="w-full text-left px-4 py-2 text-sm text-white hover:bg-accent-orange flex justify-between items-center">
-                                Computational Works <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
-                            </a>
-                            <div class="${submenuBox} -mt-9">
-                                <a href="${P}computational-works.html" class="${dropdownLink}">Overview</a>
-                                <a href="${P}project-pica.html" class="${dropdownLink}">Project PICA</a>
-                                <a href="${P}Project_Kusanagi-AI.html" class="${dropdownLink}">Kusanagi-AI</a>
-                                <a href="${P}Project_TupperTransformer.html" class="${dropdownLink}">TupperTransformer</a>
-                            </div>
-                        </div>
                         <a href="${P}resources.html" class="${dropdownLink}">Resources</a>
-                    </div>
-                </div>
-                <div id="contact-container" class="relative nav-dropdown">
-                    <button id="contact-button" type="button" class="nav-link flex items-center" aria-haspopup="true" aria-expanded="false" aria-controls="contact-menu">
-                        Contact <i class="fas fa-chevron-down text-xs ml-2" aria-hidden="true"></i>
-                    </button>
-                    <div id="contact-menu" class="absolute hidden dropdown-menu border border-gray-700 rounded-md shadow-lg py-2 w-56 top-full left-0 mt-2 z-50">
-                        <a href="${H}#contact" class="${profileLink}"><i class="fas fa-envelope w-6 mr-2" aria-hidden="true"></i> Email</a>
-                        <a href="https://www.linkedin.com/in/prathamesh-k-deshmukh" target="_blank" rel="noopener noreferrer" class="${profileLink}"><i class="fab fa-linkedin w-6 mr-2" aria-hidden="true"></i> LinkedIn</a>
-                        <a href="https://github.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="${profileLink}"><i class="fab fa-github w-6 mr-2" aria-hidden="true"></i> GitHub</a>
-                        <a href="https://scholar.google.com/citations?user=DJgzI30AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" class="${profileLink}"><i class="fas fa-graduation-cap w-6 mr-2" aria-hidden="true"></i> Google Scholar</a>
-                        <a href="https://x.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="${profileLink}"><i class="fab fa-x-twitter w-6 mr-2" aria-hidden="true"></i> X (Twitter)</a>
+                        <div class="nav-dropdown-divider" role="separator"></div>
+                        <div class="nav-dropdown-label">Connect</div>
+                        <a href="${H}#contact" class="${dropdownLink}"><i class="fas fa-envelope w-6 mr-2 text-accent-orange" aria-hidden="true"></i>Email / Contact</a>
+                        <a href="https://scholar.google.com/citations?user=DJgzI30AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" class="${dropdownLink}"><i class="fas fa-graduation-cap w-6 mr-2 text-accent-orange" aria-hidden="true"></i>Google Scholar</a>
+                        <a href="https://github.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="${dropdownLink}"><i class="fab fa-github w-6 mr-2 text-accent-orange" aria-hidden="true"></i>GitHub</a>
+                        <a href="https://www.linkedin.com/in/prathamesh-k-deshmukh" target="_blank" rel="noopener noreferrer" class="${dropdownLink}"><i class="fab fa-linkedin w-6 mr-2 text-accent-orange" aria-hidden="true"></i>LinkedIn</a>
+                        <a href="https://x.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="${dropdownLink}"><i class="fab fa-x-twitter w-6 mr-2 text-accent-orange" aria-hidden="true"></i>X (Twitter)</a>
                     </div>
                 </div>
                 <!-- AI / LLM / Agent Context Copy Button (copies llms.txt plain-text Markdown summary) -->
@@ -84,9 +74,9 @@
                     </button>
                 </form>
             </nav>
-            <div class="flex items-center gap-3 md:hidden">
+            <div class="mobile-nav-controls items-center gap-3">
                 <!-- AI / LLM / Agent Context Copy Button (copies llms.txt) -->
-                <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy profile info as llms.txt for AI assistants, LLMs, and agents" title="Copy plain-text profile info (llms.txt) for AI assistants, LLMs, or agents">
+                <button type="button" class="llm-copy-btn llm-copy-btn--compact" data-copy-llm data-llm-source="${R}llms.txt" aria-label="Copy profile info as llms.txt for AI assistants, LLMs, and agents" title="Copy plain-text profile info (llms.txt) to paste into AI assistants, LLMs, or agents">
                     <i class="fas fa-copy" aria-hidden="true"></i>
                     <span>llms.txt</span>
                 </button>
@@ -95,50 +85,47 @@
                 </button>
             </div>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+        <div id="mobile-menu" class="hidden mobile-nav-drawer px-6 pb-4">
             <div class="my-2">
                 <a href="${R}index.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Home</a>
             </div>
             <div class="my-2">
-                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-about-menu">
-                    <span>About</span>
+                <a href="${P}research.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Research &amp; Publications</a>
+            </div>
+            <div class="my-2">
+                <a href="${P}presentations.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Talks &amp; Presentations</a>
+            </div>
+            <div class="my-2">
+                <a href="${P}cv.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">CV / R&eacute;sum&eacute;</a>
+            </div>
+            <div class="my-2">
+                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-projects-menu">
+                    <span>Projects &amp; Lab</span>
                     <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
                 </button>
-                <div id="mobile-about-menu" class="hidden pl-4 mt-2">
-                    <a href="${H}#about" class="block py-2 nav-link">Biography</a>
-                    <a href="${P}cv.html" class="block py-2 nav-link">CV / R&eacute;sum&eacute;</a>
-                    <a href="${P}presentations.html" class="block py-2 nav-link">Presentations</a>
+                <div id="mobile-projects-menu" class="hidden pl-4 mt-2">
+                    <a href="${P}hardware-development.html" class="block py-2 nav-link">Hardware &amp; Instrumentation</a>
+                    <a href="${P}Sudip_Mukherjee_Materials_Physics_Lab.html" class="block py-2 nav-link">Materials Physics Lab</a>
+                    <a href="${P}computational-works.html" class="block py-2 nav-link">Computational Works</a>
+                    <a href="${P}project-pica.html" class="block py-2 nav-link">Project PICA</a>
+                    <a href="${P}Project_Kusanagi-AI.html" class="block py-2 nav-link">Kusanagi-AI</a>
+                    <a href="${P}Project_TupperTransformer.html" class="block py-2 nav-link">TupperTransformer</a>
+                </div>
+            </div>
+            <div class="my-2">
+                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-more-menu">
+                    <span>More &amp; Connect</span>
+                    <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
+                </button>
+                <div id="mobile-more-menu" class="hidden pl-4 mt-2">
+                    <a href="${H}#skills" class="block py-2 nav-link">Skills Overview</a>
                     <a href="${P}blog.html" class="block py-2 nav-link">Blog</a>
                     <a href="${P}gallery.html" class="block py-2 nav-link">Gallery</a>
-                    <a href="${P}Sudip_Mukherjee_Materials_Physics_Lab.html" class="block py-2 nav-link">Materials Physics Lab</a>
-                </div>
-            </div>
-            <div class="my-2">
-                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-skills-menu">
-                    <span>Skills</span>
-                    <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
-                </button>
-                <div id="mobile-skills-menu" class="hidden pl-4 mt-2">
-                    <a href="${H}#skills" class="block py-2 nav-link">Skills Overview</a>
-                    <a href="${P}research.html" class="block py-2 nav-link">Research &amp; Publications</a>
-                    <a href="${P}hardware-development.html" class="block py-2 nav-link">Hardware &amp; Instrumentation</a>
-                    <a href="${P}computational-works.html" class="block py-2 nav-link">Computational Works</a>
-                    <a href="${P}project-pica.html" class="block py-2 nav-link pl-4">&mdash; Project PICA</a>
-                    <a href="${P}Project_Kusanagi-AI.html" class="block py-2 nav-link pl-4">&mdash; Kusanagi-AI</a>
-                    <a href="${P}Project_TupperTransformer.html" class="block py-2 nav-link pl-4">&mdash; TupperTransformer</a>
                     <a href="${P}resources.html" class="block py-2 nav-link">Resources</a>
-                </div>
-            </div>
-            <div class="my-2">
-                <button type="button" class="mobile-accordion-button w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold flex justify-between items-center" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-contact-menu">
-                    <span>Contact</span>
-                    <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
-                </button>
-                <div id="mobile-contact-menu" class="hidden pl-4 mt-2">
-                    <a href="${H}#contact" class="block py-2 nav-link">Email</a>
-                    <a href="https://www.linkedin.com/in/prathamesh-k-deshmukh" target="_blank" rel="noopener noreferrer" class="block py-2 nav-link">LinkedIn</a>
-                    <a href="https://github.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="block py-2 nav-link">GitHub</a>
+                    <a href="${H}#contact" class="block py-2 nav-link">Email / Contact</a>
                     <a href="https://scholar.google.com/citations?user=DJgzI30AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" class="block py-2 nav-link">Google Scholar</a>
+                    <a href="https://github.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="block py-2 nav-link">GitHub</a>
+                    <a href="https://www.linkedin.com/in/prathamesh-k-deshmukh" target="_blank" rel="noopener noreferrer" class="block py-2 nav-link">LinkedIn</a>
                     <a href="https://x.com/prathameshnium" target="_blank" rel="noopener noreferrer" class="block py-2 nav-link">X (Twitter)</a>
                 </div>
             </div>
@@ -262,8 +249,17 @@
         });
     }
 
-    // Generic dropdown handler (hover + click + Escape) used for top-level
-    // desktop hubs and the "more links" menus
+    // Mutually exclusive dropdown manager (hover + click + Escape) so two menus
+    // can never stay open and overlap at the same time.
+    const registeredDropdowns = [];
+    function closeAllDropdowns(exceptMenu) {
+        registeredDropdowns.forEach(entry => {
+            if (entry.menu !== exceptMenu) {
+                entry.closeImmediate();
+            }
+        });
+    }
+
     function setupDropdown(containerId, buttonId, menuId) {
         const container = document.getElementById(containerId);
         const button = document.getElementById(buttonId);
@@ -274,23 +270,29 @@
 
         let menuTimeout;
 
+        const closeImmediate = () => {
+            clearTimeout(menuTimeout);
+            menu.classList.add('hidden');
+            button.setAttribute('aria-expanded', 'false');
+        };
+
         const showMenu = () => {
             clearTimeout(menuTimeout);
+            closeAllDropdowns(menu);
             menu.classList.remove('hidden');
             button.setAttribute('aria-expanded', 'true');
         };
 
         const hideMenu = (immediate = false) => {
             if (immediate) {
-                menu.classList.add('hidden');
-                button.setAttribute('aria-expanded', 'false');
+                closeImmediate();
             } else {
-                menuTimeout = setTimeout(() => {
-                    menu.classList.add('hidden');
-                    button.setAttribute('aria-expanded', 'false');
-                }, 200);
+                clearTimeout(menuTimeout);
+                menuTimeout = setTimeout(closeImmediate, 150);
             }
         };
+
+        registeredDropdowns.push({ menu, closeImmediate });
 
         container.addEventListener('mouseenter', showMenu);
         container.addEventListener('mouseleave', () => hideMenu());
@@ -318,30 +320,6 @@
         });
     }
 
-    // Hover behavior for nested fly-out submenus inside the desktop dropdowns.
-    function setupDesktopSubmenus() {
-        document.querySelectorAll('header nav .dropdown-menu .relative').forEach(item => {
-            const menu = item.querySelector('.dropdown-menu');
-            if (!menu) return;
-
-            let timeout;
-
-            item.addEventListener('mouseenter', () => {
-                clearTimeout(timeout);
-                item.parentElement.querySelectorAll(':scope > .relative > .dropdown-menu').forEach(m => {
-                    if (m !== menu) m.classList.add('hidden');
-                });
-                menu.classList.remove('hidden');
-            });
-
-            item.addEventListener('mouseleave', () => {
-                timeout = setTimeout(() => {
-                    menu.classList.add('hidden');
-                }, 200);
-            });
-        });
-    }
-
     // Hamburger toggle for the mobile menu
     function setupMobileMenu() {
         const button = document.getElementById('mobile-menu-button');
@@ -364,13 +342,16 @@
         const currentPath = window.location.pathname.replace(/\/$/, '/index.html');
         document.querySelectorAll('header nav a[href]').forEach(link => {
             const href = link.getAttribute('href');
-            if (!href || href.startsWith('#') || href.startsWith('http')) return;
+            if (!href || href.startsWith('#') || href.startsWith('http') || href.includes('#')) return;
             try {
                 const resolved = new URL(href, window.location.href).pathname;
                 if (resolved === currentPath) {
                     link.setAttribute('aria-current', 'page');
-                    if (link.classList.contains('nav-link')) {
-                        link.classList.add('active');
+                    link.classList.add('active');
+                    const parentDropdown = link.closest('.nav-dropdown');
+                    if (parentDropdown) {
+                        const trigger = parentDropdown.querySelector('.nav-dropdown-btn');
+                        if (trigger) trigger.classList.add('active');
                     }
                 }
             } catch (_) { /* ignore */ }
@@ -544,11 +525,10 @@
             }
         });
 
-        ['about', 'skills', 'contact'].forEach(k =>
+        ['projects', 'more'].forEach(k =>
             setupDropdown(`${k}-container`, `${k}-button`, `${k}-menu`));
         setupDropdown('more-links-container', 'more-links-button', 'more-links-menu');
         setupDropdown('footer-more-links-container', 'footer-more-links-button', 'footer-more-links-menu');
-        setupDesktopSubmenus();
         setupMobileMenu();
         markActiveNav();
         setupLlmCopyButtons();
