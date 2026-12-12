@@ -54,12 +54,12 @@ main > section + section {
 
 /* ---------- Top-bar navigation, dropdowns, Copy llms.txt & responsive search ---------- */
 .site-brand {
-    font-size: 1.15rem;
+    font-size: 1.2rem;
     line-height: 1.75rem;
 }
 .header-nav {
-    gap: 0.75rem;
-    font-size: 0.9rem;
+    gap: 1.25rem;
+    font-size: 0.95rem;
 }
 .llm-copy-label-full {
     display: none;
@@ -73,13 +73,13 @@ main > section + section {
         line-height: 2rem;
     }
     .header-nav {
-        gap: 1.25rem;
+        gap: 1.5rem;
         font-size: 1rem;
     }
 }
 @media (min-width: 1280px) {
     .header-nav {
-        gap: 1.4rem;
+        gap: 1.75rem;
     }
     .llm-copy-label-full {
         display: inline;
@@ -89,8 +89,8 @@ main > section + section {
     }
 }
 .nav-dropdown-btn {
-    padding-top: 0.25rem;
-    padding-bottom: 0.5rem;
+    padding-top: 0;
+    padding-bottom: 4px;
 }
 .nav-dropdown-btn .fa-chevron-down {
     transition: transform 0.2s ease;

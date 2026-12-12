@@ -41,7 +41,6 @@
                         <a href="${P}Project_TupperTransformer.html" class="${dropdownLink}">TupperTransformer</a>
                     </div>
                 </div>
-                <a href="${P}presentations.html" class="nav-link whitespace-nowrap">Talks</a>
                 <a href="${P}cv.html" class="nav-link whitespace-nowrap">CV</a>
                 <div id="more-container" class="relative nav-dropdown">
                     <button id="more-button" type="button" class="nav-link nav-dropdown-btn flex items-center whitespace-nowrap" aria-haspopup="true" aria-expanded="false" aria-controls="more-menu">
@@ -49,6 +48,7 @@
                     </button>
                     <div id="more-menu" class="hidden dropdown-menu nav-dropdown-menu nav-dropdown-menu--right border border-gray-700 rounded-md shadow-lg py-2 w-56 z-50">
                         <div class="nav-dropdown-label">Explore</div>
+                        <a href="${P}presentations.html" class="${dropdownLink}">Presentations</a>
                         <a href="${H}#about" class="${dropdownLink}">Biography</a>
                         <a href="${H}#skills" class="${dropdownLink}">Skills Overview</a>
                         <a href="${P}blog.html" class="${dropdownLink}">Blog</a>
@@ -95,9 +95,6 @@
                 <a href="${P}research.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Research &amp; Publications</a>
             </div>
             <div class="my-2">
-                <a href="${P}presentations.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">Talks &amp; Presentations</a>
-            </div>
-            <div class="my-2">
                 <a href="${P}cv.html" class="block w-full text-left py-2 px-4 rounded-lg bg-accent-orange/10 border border-accent-orange text-accent-orange font-semibold">CV / R&eacute;sum&eacute;</a>
             </div>
             <div class="my-2">
@@ -120,6 +117,7 @@
                     <i class="fas fa-chevron-down text-xs" aria-hidden="true"></i>
                 </button>
                 <div id="mobile-more-menu" class="hidden pl-4 mt-2">
+                    <a href="${P}presentations.html" class="block py-2 nav-link">Presentations</a>
                     <a href="${H}#skills" class="block py-2 nav-link">Skills Overview</a>
                     <a href="${P}blog.html" class="block py-2 nav-link">Blog</a>
                     <a href="${P}gallery.html" class="block py-2 nav-link">Gallery</a>
