@@ -54,34 +54,38 @@ main > section + section {
 
 /* ---------- Top-bar navigation, dropdowns, Copy llms.txt & responsive search ---------- */
 .site-brand {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     line-height: 1.75rem;
 }
-.desktop-nav {
+.header-nav {
+    gap: 0.75rem;
+    font-size: 0.9rem;
+}
+.llm-copy-label-full {
     display: none;
 }
-.mobile-nav-controls {
-    display: flex;
+.llm-copy-label-short {
+    display: inline;
 }
-.header-nav {
-    gap: 1.1rem;
-}
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
     .site-brand {
         font-size: 1.45rem;
         line-height: 2rem;
     }
-}
-@media (min-width: 1024px) {
-    .desktop-nav {
-        display: flex;
-    }
-    .mobile-nav-controls,
-    .mobile-nav-drawer {
-        display: none !important;
-    }
     .header-nav {
-        gap: 1.35rem;
+        gap: 1.25rem;
+        font-size: 1rem;
+    }
+}
+@media (min-width: 1280px) {
+    .header-nav {
+        gap: 1.4rem;
+    }
+    .llm-copy-label-full {
+        display: inline;
+    }
+    .llm-copy-label-short {
+        display: none;
     }
 }
 .nav-dropdown-btn {
