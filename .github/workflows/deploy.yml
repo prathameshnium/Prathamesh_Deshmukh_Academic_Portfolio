@@ -52,6 +52,7 @@ jobs:
             npm ci --no-audit --no-fund
           fi
           ./node_modules/.bin/tailwindcss -i ./input.css -o ./_assets/style.css --minify
+          python3 tools/build_search_index.py
           python3 -m unittest discover -s tests
           mkdir -p _site/.well-known
           cp -r *.html pages _assets _site/

@@ -148,14 +148,14 @@
         <section id="features" class="py-10 max-w-4xl mx-auto">
             <h2 class="text-3xl font-bold section-title mb-8 text-center">Features</h2>
             <ul class="space-y-4">
-                <li class="card p-4 rounded-lg"><i class="fas fa-lock text-accent-orange mr-3"></i><strong>Local & Private:</strong> The desktop apps run 100% offline, so your research data stays on your machine.</li>
-                <li class="card p-4 rounded-lg"><i class="fas fa-cogs text-accent-orange mr-3"></i><strong>Efficient Local LLM Inference:</strong> Run up to three LLMs concurrently on a decent laptop.</li>
-                <li class="card p-4 rounded-lg"><i class="fas fa-robot text-accent-orange mr-3"></i><strong>Research Assistant (Orochimaru):</strong> The flagship RAG application for academic use.</li>
-                <li class="card p-4 rounded-lg ml-6"><i class="fas fa-file-pdf text-accent-orange/80 mr-3"></i>Ask questions against PDF, Word, OpenDocument, PowerPoint, HTML, RTF and text documents.</li>
-                <li class="card p-4 rounded-lg ml-6"><i class="fas fa-book-open text-accent-orange/80 mr-3"></i>Summaries and critical reviews from a physicist, chemist or editor persona.</li>
-                <li class="card p-4 rounded-lg"><i class="fas fa-check-double text-accent-orange mr-3"></i><strong>Answer Quality:</strong> No invented citations, claims marked as established, contested or inferred, numbers with units and conditions, and refusing is a valid answer.</li>
-                <li class="card p-4 rounded-lg"><i class="fas fa-comments text-accent-orange mr-3"></i><strong>Experimental Chatbots:</strong> A collection of scripts for exploring different AI models.</li>
-                <li class="card p-4 rounded-lg"><i class="fas fa-chart-bar text-accent-orange mr-3"></i><strong>AI Visualizer:</strong> Watch next-token probabilities as you type.</li>
+                <li class="card p-4 rounded-lg"><i class="fas fa-lock text-accent-orange mr-3" aria-hidden="true"></i><strong>Local & Private:</strong> The desktop apps run 100% offline, so your research data stays on your machine.</li>
+                <li class="card p-4 rounded-lg"><i class="fas fa-cogs text-accent-orange mr-3" aria-hidden="true"></i><strong>Efficient Local LLM Inference:</strong> Run up to three LLMs concurrently on a decent laptop.</li>
+                <li class="card p-4 rounded-lg"><i class="fas fa-robot text-accent-orange mr-3" aria-hidden="true"></i><strong>Research Assistant (Orochimaru):</strong> The flagship RAG application for academic use.</li>
+                <li class="card p-4 rounded-lg ml-6"><i class="fas fa-file-pdf text-accent-orange/80 mr-3" aria-hidden="true"></i>Ask questions against PDF, Word, OpenDocument, PowerPoint, HTML, RTF and text documents.</li>
+                <li class="card p-4 rounded-lg ml-6"><i class="fas fa-book-open text-accent-orange/80 mr-3" aria-hidden="true"></i>Summaries and critical reviews from a physicist, chemist or editor persona.</li>
+                <li class="card p-4 rounded-lg"><i class="fas fa-check-double text-accent-orange mr-3" aria-hidden="true"></i><strong>Answer Quality:</strong> No invented citations, claims marked as established, contested or inferred, numbers with units and conditions, and refusing is a valid answer.</li>
+                <li class="card p-4 rounded-lg"><i class="fas fa-comments text-accent-orange mr-3" aria-hidden="true"></i><strong>Experimental Chatbots:</strong> A collection of scripts for exploring different AI models.</li>
+                <li class="card p-4 rounded-lg"><i class="fas fa-chart-bar text-accent-orange mr-3" aria-hidden="true"></i><strong>AI Visualizer:</strong> Watch next-token probabilities as you type.</li>
             </ul>
         </section>
 
@@ -209,10 +209,10 @@ python local_apps/Orochimaru_Local_Research_Assistent.py</code></pre>
             <h2 class="text-3xl font-bold section-title mb-8 text-center">Security & Privacy</h2>
             <div class="card p-6 rounded-lg">
                 <ul class="space-y-3 text-sm text-light-slate">
-                    <li><i class="fas fa-key text-accent-orange mr-2"></i><strong>Your keys:</strong> held for the tab session only, or stored encrypted (AES-256-GCM, with a key derived from a password you choose) if you tick <em>Remember on this device</em>. A key is only ever sent to the provider that issued it.</li>
-                    <li><i class="fas fa-file-shield text-accent-orange mr-2"></i><strong>Your documents:</strong> parsed in the browser and never uploaded. Only the excerpts retrieved for a question go to your chosen provider; for fully offline work, use the desktop app with a local Ollama.</li>
-                    <li><i class="fas fa-shield-alt text-accent-orange mr-2"></i><strong>Strict CSP:</strong> every page ships <code>default-src 'none'</code>, no inline scripts, no third-party origins, and a <code>connect-src</code> naming exactly the APIs it uses. The test suite fails the build if any of this regresses.</li>
-                    <li><i class="fas fa-box text-accent-orange mr-2"></i><strong>No CDNs:</strong> every library and font is committed to the repository, so no page load reaches a third party.</li>
+                    <li><i class="fas fa-key text-accent-orange mr-2" aria-hidden="true"></i><strong>Your keys:</strong> held for the tab session only, or stored encrypted (AES-256-GCM, with a key derived from a password you choose) if you tick <em>Remember on this device</em>. A key is only ever sent to the provider that issued it.</li>
+                    <li><i class="fas fa-file-shield text-accent-orange mr-2" aria-hidden="true"></i><strong>Your documents:</strong> parsed in the browser and never uploaded. Only the excerpts retrieved for a question go to your chosen provider; for fully offline work, use the desktop app with a local Ollama.</li>
+                    <li><i class="fas fa-shield-alt text-accent-orange mr-2" aria-hidden="true"></i><strong>Strict CSP:</strong> every page ships <code>default-src 'none'</code>, no inline scripts, no third-party origins, and a <code>connect-src</code> naming exactly the APIs it uses. The test suite fails the build if any of this regresses.</li>
+                    <li><i class="fas fa-box text-accent-orange mr-2" aria-hidden="true"></i><strong>No CDNs:</strong> every library and font is committed to the repository, so no page load reaches a third party.</li>
                 </ul>
             </div>
         </section>

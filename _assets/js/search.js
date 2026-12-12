@@ -22,6 +22,7 @@
         'Sudip_Mukherjee_Materials_Physics_Lab.html'
     ];
 
+    const PREBUILT_INDEX_URL = '../_assets/search-index.json';
     const SOCIAL_INDEX_URL = '../_assets/social-search-index.json';
     const SNIPPET_PADDING = 50;
 
@@ -83,16 +84,57 @@
         }
     }
 
-    // Cache fetched index in memory so repeat searches don't re-download every page.
+    async function fetchPrebuiltIndex() {
+        try {
+            const response = await fetch(PREBUILT_INDEX_URL);
+            if (!response.ok) return null;
+            const items = await response.json();
+            if (!Array.isArray(items) || items.length === 0) return null;
+            return items.map(item => ({
+                url: item.url || pageUrl(item.path),
+                title: item.title,
+                content: item.content
+            }));
+        } catch (_) {
+            return null;
+        }
+    }
+
+    // Cache fetched index in memory so repeat searches don't re-download anything.
+    // Prefers the single pre-built JSON index; falls back to live page fetches if missing.
     let cachedIndexPromise = null;
     function loadIndex() {
         if (!cachedIndexPromise) {
-            cachedIndexPromise = Promise.all([
-                fetchSocialProfiles(),
-                ...PAGES.map(fetchPage)
-            ]).then(([profiles, ...pages]) => [...profiles, ...pages].filter(Boolean));
+            cachedIndexPromise = fetchPrebuiltIndex().then(prebuilt => {
+                if (prebuilt) return prebuilt;
+                return Promise.all([
+                    fetchSocialProfiles(),
+                    ...PAGES.map(fetchPage)
+                ]).then(([profiles, ...pages]) => [...profiles, ...pages].filter(Boolean));
+            });
         }
         return cachedIndexPromise;
+    }
+
+    function scoreEntry(entry, needle, terms) {
+        const title = entry.title.toLowerCase();
+        const content = entry.content.toLowerCase();
+        const combined = title + ' ' + content;
+
+        // Require either the exact phrase or every individual word to appear.
+        if (!combined.includes(needle) && !terms.every(t => combined.includes(t))) {
+            return 0;
+        }
+
+        let score = 0;
+        if (title.includes(needle)) score += 100;
+        else if (terms.length > 1 && terms.every(t => title.includes(t))) score += 60;
+        else if (terms.some(t => title.includes(t))) score += 20;
+
+        if (content.includes(needle)) score += 30;
+        else score += 10;
+
+        return score;
     }
 
     async function performSearch() {
@@ -102,22 +144,31 @@
             return;
         }
 
-        searchResults.textContent = 'Searching…';
+        const url = new URL(window.location.href);
+        if (url.searchParams.get('q') !== query) {
+            url.searchParams.set('q', query);
+            window.history.replaceState(null, '', url.toString());
+        }
 
         const entries = await loadIndex();
         const needle = query.toLowerCase();
+        const terms = needle.split(/\s+/).filter(Boolean);
         const results = entries
-            .filter(entry => `${entry.title} ${entry.content}`.toLowerCase().includes(needle));
+            .map(entry => ({ entry, score: scoreEntry(entry, needle, terms) }))
+            .filter(item => item.score > 0)
+            .sort((a, b) => b.score - a.score)
+            .map(item => item.entry);
 
-        displayResults(results, query);
+        displayResults(results, query, terms);
     }
 
-    function displayResults(results, query) {
+    function displayResults(results, query, terms) {
         if (results.length === 0) {
-            searchResults.textContent = 'No results found.';
+            searchResults.textContent = `No results found for "${query}".`;
             return;
         }
 
+        const countLabel = `${results.length} ${results.length === 1 ? 'result' : 'results'} for "${escapeHTML(query)}"`;
         const items = results.map(result => {
             const isExternal = /^https?:/i.test(result.url);
             const target = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
@@ -125,34 +176,59 @@
             const shown = isExternal ? result.url : window.location.origin + result.url;
             return `<li class="mb-4">
                 <a href="${escapeHTML(result.url)}" class="text-xl text-accent-orange hover:underline"${target}>${escapeHTML(result.title)}${icon}</a>
-                <p class="text-light-slate">${snippetHTML(result.content, query)}</p>
+                <p class="text-light-slate">${snippetHTML(result.content, query, terms)}</p>
                 <p class="text-sm text-slate mt-1">${escapeHTML(shown)}</p>
             </li>`;
         });
 
-        searchResults.innerHTML = `<ul>${items.join('')}</ul>`;
+        searchResults.innerHTML = `<p class="text-sm text-slate mb-4">${countLabel}</p><ul>${items.join('')}</ul>`;
     }
 
-    // Returns escaped HTML with every occurrence of the query highlighted.
-    function snippetHTML(content, query) {
-        const index = content.toLowerCase().indexOf(query.toLowerCase());
+    // Returns escaped HTML with every occurrence of the query (or its terms) highlighted.
+    function snippetHTML(content, query, terms) {
+        const lower = content.toLowerCase();
+        let index = lower.indexOf(query.toLowerCase());
+        let matchLen = query.length;
+        if (index === -1 && terms && terms.length) {
+            for (const t of terms) {
+                const idx = lower.indexOf(t);
+                if (idx !== -1) {
+                    index = idx;
+                    matchLen = t.length;
+                    break;
+                }
+            }
+        }
         if (index === -1) return '';
 
         const start = Math.max(0, index - SNIPPET_PADDING);
-        const end = Math.min(content.length, index + query.length + SNIPPET_PADDING);
+        const end = Math.min(content.length, index + matchLen + SNIPPET_PADDING);
+        const highlightTerms = (terms && terms.length > 1 ? [query, ...terms] : [query])
+            .map(t => escapeRegExp(escapeHTML(t)));
         const highlighted = escapeHTML(content.slice(start, end))
             .replace(
-                new RegExp(escapeRegExp(escapeHTML(query)), 'gi'),
+                new RegExp(highlightTerms.join('|'), 'gi'),
                 match => `<strong class="text-accent-orange">${match}</strong>`
             );
 
         return `…${highlighted}…`;
     }
 
+    let debounceTimer;
     searchButton.addEventListener('click', performSearch);
-    searchInput.addEventListener('keyup', (event) => {
-        if (event.key === 'Enter') performSearch();
+    searchInput.addEventListener('input', () => {
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(performSearch, 180);
     });
+    searchInput.addEventListener('keyup', (event) => {
+        if (event.key === 'Enter') {
+            clearTimeout(debounceTimer);
+            performSearch();
+        }
+    });
+
+    // Warm the index immediately so typing is instant.
+    loadIndex();
 
     // Run immediately when arriving from the header search form (search.html?q=...).
     const initialQuery = new URLSearchParams(window.location.search).get('q');

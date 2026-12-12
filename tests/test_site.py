@@ -32,6 +32,7 @@ DYNAMIC_OR_HOOK_CLASSES = {
     "is-visible",
     "copied",
     "active",
+    "equipment-list",
 }
 
 
@@ -155,20 +156,33 @@ class TestLinksIconsAndCss(unittest.TestCase):
         self.assertNotIn("font-display: block", FA_CSS)
         self.assertGreaterEqual(FA_CSS.count("font-display:swap"), 3)
 
-    def test_index_classes_exist_in_committed_stylesheets(self) -> None:
-        index_html = strip_html_comments((ROOT / "index.html").read_text(encoding="utf-8"))
-        classes = {
-            cls
-            for m in re.finditer(r'class="([^"]+)"', index_html)
-            for cls in m.group(1).split()
-        }
-        missing = sorted(cls for cls in classes if not class_defined_in_css(cls))
-        self.assertEqual(missing, [], f"Classes in index.html missing from style.css/interactive.css: {missing}")
+    def test_all_html_classes_exist_in_committed_stylesheets(self) -> None:
+        missing_by_page: dict[str, list[str]] = {}
+        for path in HTML_FILES:
+            html = strip_html_comments(path.read_text(encoding="utf-8"))
+            classes = {
+                cls
+                for m in re.finditer(r'class="([^"]+)"', html)
+                for cls in m.group(1).split()
+            }
+            missing = sorted(cls for cls in classes if not class_defined_in_css(cls))
+            if missing:
+                missing_by_page[path.relative_to(ROOT).as_posix()] = missing
+        self.assertEqual(missing_by_page, {}, f"Classes missing from style.css/interactive.css: {missing_by_page}")
+
+    def test_decorative_fontawesome_icons_have_aria_hidden(self) -> None:
+        missing: list[str] = []
+        for path in HTML_FILES:
+            html = strip_html_comments(path.read_text(encoding="utf-8"))
+            for m in re.finditer(r"<i\b[^>]*\bfa-[^>]*>", html, flags=re.I):
+                if "aria-hidden" not in m.group(0).lower():
+                    missing.append(f"{path.relative_to(ROOT).as_posix()}: {m.group(0)}")
+        self.assertEqual(missing, [], f"FontAwesome <i> icons missing aria-hidden='true': {missing}")
 
 
 class TestDataFilesGroundTruthAndWorkflow(unittest.TestCase):
     def test_json_files_are_valid(self) -> None:
-        for rel in ["package.json", "site.webmanifest", "_assets/social-search-index.json"]:
+        for rel in ["package.json", "site.webmanifest", "_assets/social-search-index.json", "_assets/search-index.json"]:
             with self.subTest(file=rel):
                 data = json.loads((ROOT / rel).read_text(encoding="utf-8"))
                 self.assertIsNotNone(data)
