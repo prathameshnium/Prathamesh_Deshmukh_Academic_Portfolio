@@ -11,7 +11,7 @@
 #   3. DISALLOW non-public build/deployment paths from all crawlers
 #      (keeping /_assets/ crawlable so search engines can render CSS/JS).
 #
-# Last reviewed: 2026-05-21
+# Last reviewed: 2026-12-14
 # =====================================================================
 
 
@@ -71,7 +71,23 @@ User-agent: Scribbr-bot
 Disallow: /
 
 # DrillBit
+User-agent: DrillBit
+Disallow: /
+
 User-agent: DrillBitBot
+Disallow: /
+
+# Ouriginal / Urkund / Copyleaks / Compilatio
+User-agent: Ouriginal
+Disallow: /
+
+User-agent: Urkund
+Disallow: /
+
+User-agent: Copyleaks
+Disallow: /
+
+User-agent: Compilatio
 Disallow: /
 
 # Other commonly-listed similarity / paper-checking crawlers

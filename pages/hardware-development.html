@@ -8,7 +8,7 @@
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="Portfolio of custom-designed cryogenic instrumentation and the Integrated Transport Measurement System (ITMS) developed by Prathamesh Deshmukh.">
-    <meta name="keywords" content="Instrumentation, Physics, Hardware Design, Cryogenics, PPMS, ITMS, Integrated Transport Measurement System, Open Source Hardware, Lab Automation, Signal Conditioning, Vacuum Systems">
+    <meta name="keywords" content="Instrumentation, Physics, Hardware Design, Cryogenics, PPMS, CCR, ITMS, Integrated Transport Measurement System, Lab Automation, Photo-dielectric, Ferroelectric, Broadband Impedance Spectroscopy, Signal Conditioning, Vacuum Systems">
     <link rel="canonical" href="https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/hardware-development.html">
     <meta property="og:title" content="Instrumentation &amp; Hardware Development">
     <meta property="og:description" content="Development of the Integrated Transport Measurement System (ITMS) and custom cryogenic probes.">
@@ -44,13 +44,13 @@
                     A fully integrated, automated in-situ platform developed to bridge the gap between complex physical phenomena and precision data acquisition. This system unifies custom cryogenic hardware with intelligent software control.
                 </p>
                 <p class="text-sm text-slate max-w-3xl mx-auto mt-4">
-                    Hardware designs (Bill of Materials, wiring schematics, assembly descriptors) are released as open-source hardware under CC BY-SA 4.0.
+                    This repository provides a high-level technical overview and supplementary documentation under CC BY-NC-ND 4.0; proprietary design files (schematics, CAD models, and BOM) are not published.
                 </p>
                 <div class="flex flex-wrap justify-center gap-4 mt-6">
-                    <a href="https://github.com/prathameshnium/ITMS-Hardware" target="_blank" rel="noopener noreferrer" class="cta-button border border-gray-600 text-white font-semibold py-2 px-6 rounded-lg hover:border-accent-orange hover:text-accent-orange transition-colors">
+                    <a href="https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System" target="_blank" rel="noopener noreferrer" class="cta-button border border-gray-600 text-white font-semibold py-2 px-6 rounded-lg hover:border-accent-orange hover:text-accent-orange transition-colors">
                         <i class="fab fa-github mr-2" aria-hidden="true"></i>ITMS on GitHub
                     </a>
-                    <a href="https://prathameshnium.github.io/ITMS-Hardware/" target="_blank" rel="noopener noreferrer" class="cta-button border border-gray-600 text-white font-semibold py-2 px-6 rounded-lg hover:border-accent-orange hover:text-accent-orange transition-colors">
+                    <a href="https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/" target="_blank" rel="noopener noreferrer" class="cta-button border border-gray-600 text-white font-semibold py-2 px-6 rounded-lg hover:border-accent-orange hover:text-accent-orange transition-colors">
                         <i class="fas fa-book mr-2" aria-hidden="true"></i>Documentation
                     </a>
                 </div>
@@ -91,9 +91,11 @@
                     </div>
                     <div class="p-8 md:w-2/3">
                         <h3 class="text-2xl font-bold text-white mb-2">Multifunctional PPMS Probe</h3>
-                        <div class="flex gap-2 mb-4">
-                            <span class="text-xs font-semibold bg-accent-orange/20 text-accent-orange px-2 py-1 rounded">14 Tesla</span>
-                            <span class="text-xs font-semibold bg-accent-orange/20 text-accent-orange px-2 py-1 rounded">5 K - 380 K</span>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-semibold bg-accent-orange/20 text-accent-orange px-2 py-1 rounded">9 T &amp; 14 T</span>
+                            <span class="text-xs font-semibold bg-accent-orange/20 text-accent-orange px-2 py-1 rounded">10 K &ndash; 370 K</span>
+                            <span class="text-xs font-semibold bg-accent-orange/20 text-accent-orange px-2 py-1 rounded">20 Hz &ndash; 2 MHz</span>
+                            <span class="text-xs font-semibold bg-accent-orange/20 text-accent-orange px-2 py-1 rounded">Sample &le; 12 &times; 12 mm</span>
                         </div>
                         <p class="text-light-slate mb-6">
                             Designed for the Quantum Design PPMS to investigate materials under high magnetic fields. The architecture prioritizes low-noise signal acquisition and thermal stability.
@@ -116,22 +118,22 @@
                     </div>
                     <div class="p-8 md:w-2/3">
                         <h3 class="text-2xl font-bold text-white mb-2">Liquid Nitrogen Cryogenic Probes</h3>
-                        <div class="flex gap-2 mb-4">
-                            <span class="text-xs font-semibold bg-blue-500/20 text-blue-400 px-2 py-1 rounded">77 K - 320 K</span>
-                            <span class="text-xs font-semibold bg-blue-500/20 text-blue-400 px-2 py-1 rounded">Vacuum: 10<sup>-5</sup> torr</span>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs font-semibold bg-blue-500/20 text-blue-400 px-2 py-1 rounded">80 K &ndash; 350 K</span>
+                            <span class="text-xs font-semibold bg-blue-500/20 text-blue-400 px-2 py-1 rounded">Poling up to 10 kV</span>
                             <span class="text-xs font-semibold bg-blue-500/20 text-blue-400 px-2 py-1 rounded">PID Controlled</span>
                         </div>
                         <p class="text-light-slate mb-6">
-                            Two specialized probes developed for operations in liquid nitrogen dewars, featuring custom vacuum jacketing and active temperature control.
+                            An operational LN<sub>2</sub> dewar probe with active Lake Shore temperature control, plus a next-generation upgraded LN<sub>2</sub> insert currently planned.
                         </p>
                         <div class="space-y-4">
                             <div>
-                                <h4 class="font-semibold text-white text-sm"><i class="fas fa-chevron-right text-accent-orange text-xs mr-2" aria-hidden="true"></i>Probe 1: High-Voltage &amp; Pyroelectric</h4>
-                                <p class="text-sm text-slate pl-6">Optimized for Polarization-Electric Field (P-E) loops and pyroelectric current. Features high-voltage isolation for poling experiments.</p>
+                                <h4 class="font-semibold text-white text-sm"><i class="fas fa-chevron-right text-accent-orange text-xs mr-2" aria-hidden="true"></i>Probe 1: LN<sub>2</sub> Dewar Probe (Operational)</h4>
+                                <p class="text-sm text-slate pl-6">Pyroelectric current to the fA level, high-voltage poling up to 10 kV, ferroelectric P&ndash;E loops, high-resistance I&ndash;V / R&ndash;T, and dielectric measurements (80&ndash;350 K).</p>
                             </div>
                             <div>
-                                <h4 class="font-semibold text-white text-sm"><i class="fas fa-chevron-right text-accent-orange text-xs mr-2" aria-hidden="true"></i>Probe 2: Variable Range Transport</h4>
-                                <p class="text-sm text-slate pl-6">Dedicated configuration for precision transport measurements (low to high resistance) with minimal thermal gradients.</p>
+                                <h4 class="font-semibold text-white text-sm"><i class="fas fa-chevron-right text-accent-orange text-xs mr-2" aria-hidden="true"></i>Probe 3: Upgraded LN<sub>2</sub> Probe (Planned)</h4>
+                                <p class="text-sm text-slate pl-6">Planned next-generation LN<sub>2</sub> measurement insert improving upon the current dewar probe.</p>
                             </div>
                         </div>
                     </div>
