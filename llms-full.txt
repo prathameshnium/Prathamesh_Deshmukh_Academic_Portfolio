@@ -91,13 +91,13 @@ Abstract reproduced from J. Phys. Chem. Solids 2026, 218, 113952. DOI: 10.1016/j
 - **Journal**: Small (2026)
 - **DOI**: https://doi.org/10.1002/smll.75971
 - **Topics**: Gas sensing, Plasmonics, Nanomaterials
-- **Citation**: Rudra, P., Mandal, I., Zhou, R., Pal, S., Nandi, A., Srihari, V., Bysakh, S., Yadav, K., Deshmukh, P., Mukherjee, D., Varrla, E., Krishnan, N. M. A., Ahmad, S., Allu, A. R., & Mondal, S. (2026). Magneto-Photoactivated Gold Plasmonic Nano-Islands and Quantum Dot Assemblies for ppt-Level NO2 Detection. Small, e75971. https://doi.org/10.1002/smll.75971
+- **Citation**: Rudra, P., Mandal, I., Zhou, R., Pal, S., Nandi, A., Srihari, V., Bysakh, S., Yadav, K., Deshmukh, P., Mukherjee, D., Varrla, E., Krishnan, N. M. A., Ahmad, S., Allu, A. R., & Mondal, S. (2026). Magneto-Photoactivated Gold Plasmonic Nano-Islands and Quantum Dot Assemblies for ppt-Level NO2 Detection. Small, 22(68), e75971. https://doi.org/10.1002/smll.75971
 
 ### Abstract
 
 The intrinsic instability and limited chemical reactivity of metal nanoparticles have long restricted their direct integration in chemiresistive gas sensing. Here, we present a highly selective, tunable, ultra-stable, and ultra-sensitive NO2 sensor derived from gold nano-islands (GNIs) and quantum dot (QD) assemblies anchored on a reactive sodium aluminophosphosilicate glass matrix (H1-glass). Thermal dewetting of sputtered Au films at 550°C under ambient conditions initiates a reactive glass-metal interaction (RGMI), leading to the formation of Au-rich core/semiconducting shell GNIs along with spatially dispersed QDs on the glass surface. Magnetometry and magnetic force microscopy reveal the emergence of room-temperature ferromagnetism across the GNI array. The resulting H1-Au sensor, featuring robustly embedded GNIs and QDs, demonstrates an exceptional chemiresistive response of 73.5% toward 40 ppm NO2, with a remarkable detection limit of 50 ppb, and maintains full functionality at temperatures down to 0°C. Notably, the synergistic application of external magnetic fields and light irradiation further amplifies the sensor response to 11.67% at an ultralow concentration of 50 ppt NO2, outperforming all previously reported chemiresistive gas sensing platforms. These findings establish RGMI-stabilized GNIs as a highly reliable and versatile platform for ultra-trace, low-temperature gas detection, with broad implications for chemical, environmental, and biomedical monitoring applications.
 
-Abstract reproduced from Small 2026, e75971. DOI: 10.1002/smll.75971. Copyright © 2026 Wiley-VCH GmbH.
+Abstract reproduced from Small 2026, 22 (68), e75971. DOI: 10.1002/smll.75971. Copyright © 2026 Wiley-VCH GmbH.
 
 ## Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System
 
