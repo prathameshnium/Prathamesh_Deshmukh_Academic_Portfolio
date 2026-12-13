@@ -9,10 +9,10 @@ Notation: "_" marks a subscript (T_N2 is T with subscript N2) and "^" a power of
 ## Exploration of near room temperature magnetoelectric coupling in BaFe10Sc2O19:KNbO3 composite
 
 - **Authors**: Prathamesh Deshmukh, Srishti Kashyap, Swastika Mukherjee, Surbhi Gupta, Sudip Mukherjee
-- **Journal**: Journal of Physics and Chemistry of Solids (2024)
+- **Journal**: Journal of Physics and Chemistry of Solids (2025)
 - **DOI**: https://doi.org/10.1016/j.jpcs.2024.112309
 - **Topics**: Multiferroics, Magnetoelectric, Magnetodielectric, Dielectric
-- **Citation**: Deshmukh, P., Kashyap, S., Mukherjee, S., Gupta, S., & Mukherjee, S. (2024). Exploration of near room temperature magnetoelectric coupling in BaFe10Sc2O19:KNbO3 composite. Journal of Physics and Chemistry of Solids, 196, 112309. https://doi.org/10.1016/j.jpcs.2024.112309
+- **Citation**: Deshmukh, P., Kashyap, S., Mukherjee, S., Gupta, S., & Mukherjee, S. (2025). Exploration of near room temperature magnetoelectric coupling in BaFe10Sc2O19:KNbO3 composite. Journal of Physics and Chemistry of Solids, 196, 112309. https://doi.org/10.1016/j.jpcs.2024.112309
 
 ### Highlights
 
