@@ -234,7 +234,7 @@
                         <tr>
                             <td class="px-6 py-3 font-semibold text-white">Broadband Dielectric <em>(experimental)</em></td>
                             <td class="px-6 py-3">Novocontrol Alpha-AN + ZG4</td>
-                            <td class="px-6 py-3">20 Hz &ndash; 10 MHz (not yet hardware-tested)</td>
+                            <td class="px-6 py-3">20 Hz &ndash; 10 MHz (under hardware testing)</td>
                         </tr>
                         <tr>
                             <td class="px-6 py-3 font-semibold text-white">AC Transport <em>(experimental)</em></td>
@@ -393,7 +393,7 @@
                         <pre class="text-sm text-light-slate overflow-x-auto"><code>pip install pica-suite
 pica-gui</code></pre>
                         <p class="text-xs text-slate mt-4">
-                            Also available: Launcher v2 in testing (<code>python -m pica.main_v2</code>), legacy headless CLI (<code>pica-cli</code>), or individual modules (e.g., <code>python -m pica.keithley.k6517b.High_Resistance.IV_K6517B_GUI</code>).
+                            Also available: Quick Select view (<code>python -m pica.main_v2</code>), legacy headless CLI (<code>pica-cli</code>), or individual modules (e.g., <code>python -m pica.keithley.k6517b.High_Resistance.IV_K6517B_GUI</code>).
                         </p>
                     </div>
                     <div>
@@ -442,7 +442,7 @@ python -B -m pytest -p no:cacheprovider</code></pre>
             <div class="grid md:grid-cols-3 gap-6">
                 <div class="card p-6 rounded-lg">
                     <p class="font-bold text-accent-orange mb-1">Novocontrol Alpha-AN (experimental)</p>
-                    <p class="text-sm text-slate">C&ndash;V, calibration (REF, load-short, open), temperature-step frequency scan, and temperature scan modules writing WinDETA-compatible files. Not yet run on hardware.</p>
+                    <p class="text-sm text-slate">C&ndash;V, calibration (REF, load-short, open), temperature-step frequency scan, and temperature scan modules writing WinDETA-compatible files (under testing on Novocontrol hardware).</p>
                 </div>
                 <div class="card p-6 rounded-lg">
                     <p class="font-bold text-accent-orange mb-1">Smaller Package &amp; Faster Launcher</p>
