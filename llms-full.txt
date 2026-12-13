@@ -105,13 +105,13 @@ Abstract reproduced from Small 2026, e75971. DOI: 10.1002/smll.75971. Copyright 
 - **Journal**: Inorganic Chemistry (2026)
 - **DOI**: https://doi.org/10.1021/acs.inorgchem.6c03227
 - **Topics**: Magnetoelectric, Magnetodielectric, Multiferroics
-- **Citation**: Kashyap, S., Pathak, A. K., Deshmukh, P., Mukherjee, S., Jha, P., Batabyal, S. K., & Mukherjee, S. (2026). Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System. Inorganic Chemistry. https://doi.org/10.1021/acs.inorgchem.6c03227
+- **Citation**: Kashyap, S., Pathak, A. K., Deshmukh, P., Mukherjee, S., Jha, P., Batabyal, S. K., & Mukherjee, S. (2026). Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System. Inorganic Chemistry, 65(48), 27698–27710. https://doi.org/10.1021/acs.inorgchem.6c03227
 
 ### Abstract
 
 Significant experimental efforts have been undertaken to investigate the optical processes that facilitate charge transfer and influence the magnetic and transport properties of a transition element-doped chalcohalide system, consisting of 1.0 mol % Co-substituted SbSI microrods synthesized via a sonochemical route. Consequently, the collective and complementary evidence from Rietveld refinement of XRD data, elemental compositional analysis, EDAX elemental mapping, optical absorption measurements, and Raman spectroscopy strongly supports the successful incorporation of cobalt into the host lattice through atomic substitution at the Sb site. Magnetic measurements reveal a broad anomaly near 200 K, characteristic of superparamagnetic blocking, while the low-temperature response exhibits ferromagnetic-like behavior. Moreover, the M versus H/T curves collapse onto a single curve above 200 K, providing further evidence for superparamagnetic behavior. A field-induced enhancement of permittivity near the blocking regime demonstrates a positive magnetodielectric response, indicating coupling between magnetic and dielectric degrees of freedom. The linearity of the Δε′(H) vs M² plot is phenomenologically described with the Ginzburg–Landau theory with the magnetoelectric coupling term γP²M². Moreover, the photoinduced enhancement of dielectric response under magnetic fields highlights coupled electric, magnetic, and optical functionalities arising from the interplay of charge, spin, orbital, and lattice degrees of freedom.
 
-Abstract reproduced from Inorg. Chem. 2026, Article ASAP. DOI: 10.1021/acs.inorgchem.6c03227. Copyright © 2026 American Chemical Society.
+Abstract reproduced from Inorg. Chem. 2026, 65 (48), 27698–27710. DOI: 10.1021/acs.inorgchem.6c03227. Copyright © 2026 American Chemical Society.
 
 ## PICA: Advanced High-Precision Transport Measurement Automation with Python (software)
 
