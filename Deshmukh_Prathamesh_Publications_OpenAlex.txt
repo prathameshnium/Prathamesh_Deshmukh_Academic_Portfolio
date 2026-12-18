@@ -17,6 +17,8 @@ PUBLICATIONS
 
 6. Kashyap, S., Pathak, A. K., Deshmukh, P., Mukherjee, S., Jha, P., Batabyal, S. K., Mukherjee, S. (2026). Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System. Inorganic Chemistry, 65(48), 27698-27710. https://doi.org/10.1021/acs.inorgchem.6c03227
 
+7. Mukherjee, S., Deshmukh, P., Kashyap, S., Samanta, S., Mukherjee, S. (2026). Emergence of Memristor and Negative Capacitive Behavior in a Quasi-One-Dimensional System. Journal of the American Ceramic Society, 109(12), e71537. https://doi.org/10.1111/jace.71537
+
 SOFTWARE / PREPRINTS
 
-7. Deshmukh, P., Mukherjee, S. (2026). PICA: Advanced High-Precision Transport Measurement Automation with Python (v1.0.8). Zenodo. https://doi.org/10.5281/zenodo.18377216
+8. Deshmukh, P., Mukherjee, S. (2026). PICA: Advanced High-Precision Transport Measurement Automation with Python (v1.0.8). Zenodo. https://doi.org/10.5281/zenodo.18377216

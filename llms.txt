@@ -40,7 +40,7 @@ Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathames
 - **PhD Research** (May 2022–present, UGC-DAE CSR Mumbai): Synthesis and characterization of multiferroic composites and low-dimensional copper oxides/cuprates (including BaFe10Sc2O19:KNbO3 composites and Li-substituted CuO); structural and magnetic studies using neutron powder diffraction (including Dhruva reactor, BARC Mumbai), X-ray diffraction, dielectric/magnetodielectric spectroscopy, and magnetometry (VSM); design and fabrication of custom cryogenic probes for liquid nitrogen dewars and a 14 T Quantum Design PPMS; Python-based laboratory instrument automation.
 - **M.Sc. Project** (2021): Literature review on earth-abundant electrocatalytic bifunctional materials for energy conversion and storage applications.
 
-## Peer-Reviewed Publications (6)
+## Peer-Reviewed Publications (7)
 
 Author position is explicitly noted.
 
@@ -50,6 +50,7 @@ Author position is explicitly noted.
 4. [Rigid lattice, short-range spin correlations and hopping-dominated charge dynamics in stoichiometric Na2Cu2TeO6](https://doi.org/10.1016/j.jpcs.2026.113952): Patil, S., Deshmukh, P., & Kaushik, S. D. *Journal of Physics and Chemistry of Solids*, 218, 113952 (2026). DOI: `10.1016/j.jpcs.2026.113952`. Second author (2 of 3). Neutron powder diffraction, magnetization, specific heat, UV–Vis, and dielectric spectroscopy of stoichiometric Na2Cu2TeO6.
 5. [Magneto-Photoactivated Gold Plasmonic Nano-Islands and Quantum Dot Assemblies for ppt-Level NO2 Detection](https://doi.org/10.1002/smll.75971): Rudra, P., Mandal, I., Zhou, R., Pal, S., Nandi, A., Srihari, V., Bysakh, S., Yadav, K., Deshmukh, P., Mukherjee, D., Varrla, E., Krishnan, N. M. A., Ahmad, S., Allu, A. R., & Mondal, S. *Small*, 22(68), e75971 (2026). DOI: `10.1002/smll.75971`. Ninth author (9 of 15). Chemiresistive NO2 sensor using gold nano-islands and quantum dots with magnetic-field and light-enhanced response down to 50 ppt.
 6. [Room-Temperature Magnetoelectric Behavior in a Photoferroic SbCoSI Chalcohalide System](https://doi.org/10.1021/acs.inorgchem.6c03227): Kashyap, S., Pathak, A. K., Deshmukh, P., Mukherjee, S., Jha, P., Batabyal, S. K., & Mukherjee, S. *Inorganic Chemistry*, 65(48), 27698–27710 (2026). DOI: `10.1021/acs.inorgchem.6c03227`. Third author (3 of 7). Superparamagnetic blocking near 200 K, positive magnetodielectric response, and photoinduced dielectric enhancement under magnetic field in 1 mol% Co-substituted SbSI microrods.
+7. [Emergence of Memristor and Negative Capacitive Behavior in a Quasi-One-Dimensional System](https://doi.org/10.1111/jace.71537): Mukherjee, S., Deshmukh, P., Kashyap, S., Samanta, S., & Mukherjee, S. *Journal of the American Ceramic Society*, 109(12), e71537 (2026). DOI: `10.1111/jace.71537`. Second author (2 of 5). Low-frequency negative capacitance, pinched I–V hysteresis (resistive switching), negative magnetodielectric response up to 5 T, and light-modified (∼650 nm) ac conductivity in ∼0.8 mol% V-substituted CuO with a mixed-valence Cu2O–CuO configuration.
 
 ## Software & Preprints (Not Peer-Reviewed)
 
