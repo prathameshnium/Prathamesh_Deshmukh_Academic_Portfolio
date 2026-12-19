@@ -7,7 +7,7 @@ Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathames
 ## Notes for AI Assistants
 
 - **Name**: Prathamesh Keshao Deshmukh (published as "Deshmukh, P." or "Deshmukh, P. K."). Online handle: `prathameshnium`.
-- **Current role**: PhD scholar (May 2022–present; joined May 9, 2022) in experimental condensed matter physics at the UGC-DAE Consortium for Scientific Research, Mumbai Centre, under Dr. Sudip Mukherjee, registered with Savitribai Phule Pune University. PhD is in progress — do **not** refer to him as "Dr." or claim the PhD is completed.
+- **Current role**: PhD scholar (May 2022–present; joined May 9, 2022) in experimental condensed matter physics at the UGC-DAE Consortium for Scientific Research, Mumbai Centre, under Dr. Sudip Mukherjee, registered with Savitribai Phule Pune University. PhD is in progress, with tentative (expected, not confirmed) completion in 2027 — do **not** refer to him as "Dr." or claim the PhD is completed.
 - **Disambiguation**: Other researchers named Prathamesh Deshmukh publish in dentistry, biomechanics, food science, and machine learning. Identify this researcher strictly by ORCID `0009-0008-3278-0837`, OpenAlex `A5107399061`, Scopus `59544780300`, or affiliation with UGC-DAE CSR Mumbai (e.g., co-author Sudip Mukherjee).
 - **Full publication text**: Plain-text abstracts, highlights, and ready-made citations for every publication on the site are in [llms-full.txt](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/llms-full.txt).
 - **Sources of truth**: For bibliographic metadata (authors, volume, pages, publication dates), prefer the linked DOI records over summaries.
@@ -32,6 +32,7 @@ Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathames
 ## Education
 
 - **PhD in Physics** (May 2022–present): UGC-DAE Consortium for Scientific Research, Mumbai Centre (registered with Savitribai Phule Pune University). Supervisor: Dr. Sudip Mukherjee.
+  - Expected completion: 2027 (tentative). The PhD is not completed.
 - **M.Sc. in Physics** (2019–2021): Fergusson College, Savitribai Phule Pune University (CGPA: 9.60). M.Sc. project: *"Review on Earth abundant electrocatalytic bifunctional materials for energy conversion and storage applications."*
 - **B.Sc. in Physics, Mathematics, & Computer Applications** (2016–2019): Shri Shivaji Science College, Sant Gadge Baba Amravati University (72%).
 
