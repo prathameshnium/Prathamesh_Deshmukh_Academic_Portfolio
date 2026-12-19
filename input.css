@@ -50,13 +50,14 @@
     .timeline::before { content: ''; position: absolute; left: 0; top: 0.25rem; bottom: 0.25rem; width: 2px; background-color: theme('colors.slate / 50%'); }
     .timeline-item { position: relative; margin-bottom: 2.5rem; }
     .timeline-item:last-child { margin-bottom: 0; }
-    .timeline-dot { position: absolute; left: -2.0625rem; top: 0.25rem; height: 1rem; width: 1rem; background-color: theme('colors.accent-orange'); border-radius: 50%; border: 2px solid theme('colors.card-bg'); }
-    .timeline-tentative { padding-bottom: 2.5rem; }
-    .timeline-tentative::before { background-color: transparent; background-image: repeating-linear-gradient(to bottom, rgba(148, 163, 184, 0.7) 0 6px, transparent 6px 12px); bottom: -0.25rem; animation: timeline-flicker 3.2s ease-in-out infinite; }
-    .timeline-dot-tentative { background-color: transparent; border: 2px dashed #f59e0b; animation: timeline-flicker 3.2s ease-in-out infinite; }
-    .timeline-item-tentative { opacity: 0.6; }
-    @keyframes timeline-flicker { 0%, 100% { opacity: 1; } 20% { opacity: 0.25; } 24% { opacity: 0.85; } 50% { opacity: 0.15; } 56% { opacity: 0.9; } 78% { opacity: 0.35; } }
-    @media (prefers-reduced-motion: reduce) { .timeline-tentative::before, .timeline-dot-tentative { animation: none; } }
+    .timeline-dot { position: absolute; left: -1.9375rem; top: 0.25rem; height: 1rem; width: 1rem; background-color: theme('colors.accent-orange'); border-radius: 50%; border: 2px solid theme('colors.card-bg'); }
+    .timeline-tentative { padding-bottom: 2.5rem; animation: timeline-breathe 7s ease-in-out infinite alternate; }
+    @keyframes timeline-breathe { from { opacity: 1; } to { opacity: 0.3; } }
+    .timeline-tentative::before { background-color: transparent; background-image: repeating-linear-gradient(to bottom, rgba(148, 163, 184, 0.75) 0 6px, transparent 6px 12px); bottom: -0.25rem; }
+    .timeline .timeline-dot-tentative { background-color: #0f172a; border: 2px solid rgba(245, 158, 11, 0.75); box-shadow: 0 0 0 3px #0f172a; }
+    .timeline-item-tentative .tentative-date { color: #64748b; font-style: italic; }
+    .timeline-item-tentative .tentative-title { color: rgba(245, 158, 11, 0.6); }
+    .timeline-item-tentative .tentative-place { color: rgba(168, 178, 209, 0.55); }
     .cta-button { transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
     .cta-button:hover { background-color: theme('colors.accent-orange'); color: theme('colors.dark-bg'); transform: translateY(-3px); box-shadow: 0 4px 6px theme('colors.accent-orange / 20%'); }
     .social-icon { transition: transform 0.2s ease-in-out, color 0.2s ease-in-out; color: theme('colors.light-slate'); }
