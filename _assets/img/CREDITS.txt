@@ -31,8 +31,12 @@ PICA screenshots - https://github.com/prathameshnium/PICA-Python-Instrument-Cont
 
 Project logos and gallery images - https://github.com/prathameshnium/static-files
     pica-logo.webp, kusanagi-logo.webp, one-tail.webp, orochimaru.webp,
-    gallery-one-tail.webp, gallery-pica-launcher.webp, gallery-profile-avatar.webp
-    The original artist of gallery-profile-avatar.webp is not recorded in the source.
+    gallery-one-tail.webp, gallery-pica-launcher.webp
+
+Profile avatar artwork - source not known
+    gallery-profile-avatar.webp
+    The original artist and source of this artwork are not known.
+    Resized from the copy in https://github.com/prathameshnium/static-files
 
 ----------------------------------------------------------------------
 Devicon licence
