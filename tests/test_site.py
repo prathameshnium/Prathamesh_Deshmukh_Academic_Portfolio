@@ -8,6 +8,10 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
+import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -238,6 +242,50 @@ class TestDataFilesGroundTruthAndWorkflow(unittest.TestCase):
         self.assertIn(".well-known/security.txt", wf)
         self.assertIn("include-hidden-files: true", wf, "upload-pages-artifact must include .well-known/security.txt")
         self.assertIn("actions/deploy-pages@v5", wf)
+        self.assertIn("tools/inline_css.py _site", wf)
+        self.assertLess(
+            wf.index("unittest discover -s tests"),
+            wf.index("actions/deploy-pages@v5"),
+            "Tests must run before the first deploy step",
+        )
+
+
+class TestPerformanceGuards(unittest.TestCase):
+    def test_inline_css_step_keeps_pages_and_urls_intact(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp) / "_site"
+            shutil.copytree(ROOT / "_assets", site / "_assets")
+            shutil.copytree(ROOT / "pages", site / "pages")
+            for name in ("index.html", "404.html"):
+                shutil.copy(ROOT / name, site / name)
+            subprocess.run(
+                [sys.executable, str(ROOT / "tools" / "inline_css.py"), str(site)],
+                check=True, capture_output=True,
+            )
+            for source in HTML_FILES:
+                rel = source.relative_to(ROOT)
+                with self.subTest(page=rel.as_posix()):
+                    built = (site / rel).read_text(encoding="utf-8")
+                    self.assertNotIn('rel="stylesheet"', built)
+                    self.assertEqual(built.count("<style data-inlined-css="), 1)
+                    body = source.read_text(encoding="utf-8").split("</head>", 1)[1]
+                    self.assertEqual(built.split("</head>", 1)[1], body, "Page body must not change")
+                    style = re.search(r"<style data-inlined-css=[^>]*>(.*?)</style>", built, flags=re.S).group(1)
+                    urls = [u for u in re.findall(r"url\([\"']?([^\"')]+)", style) if not u.startswith("data:")]
+                    self.assertGreaterEqual(len(urls), 13)
+                    for url in urls:
+                        self.assertTrue(((site / rel).parent / url).resolve().is_file(), f"{rel}: missing {url}")
+
+    def test_page_images_are_self_hosted(self) -> None:
+        # Live status badges are the only images that may come from another host.
+        badges = ("https://img.shields.io/", "https://zenodo.org/badge/")
+        remote: list[str] = []
+        for path in HTML_FILES:
+            html = strip_html_comments(path.read_text(encoding="utf-8"))
+            for src in re.findall(r'<img\b[^>]*?\ssrc="(https?://[^"]+)"', html):
+                if not src.startswith(badges) and "/badge.svg" not in src:
+                    remote.append(f"{path.name}: {src}")
+        self.assertEqual(remote, [], f"Add these to tools/build_images.py instead: {remote}")
 
 
 if __name__ == "__main__":

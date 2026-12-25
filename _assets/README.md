@@ -17,7 +17,8 @@ Static assets served by the **Academic Portfolio Website** ([live site](https://
 
 - `style.css` — Minified Tailwind CSS v3 output built from `input.css` via `npm run build`.
 - `interactive.css` — Standalone custom UI & interactive styles loaded on every page (preserved across CI Tailwind rebuilds).
-- `fonts.css` & `fonts/` — Self-hosted Inter and Junicode `.woff2` font files.
+- `fonts.css` & `fonts/` — Self-hosted Inter and Junicode `.woff2` font files, with small `*-core` subsets built by `tools/build_fonts.py`.
+- `img/` — Display-size images built from the full-size originals by `tools/build_images.py`.
 - `js/` — Vanilla JavaScript modules:
   - `main.js` — Shared header/footer injection, dropdowns, mobile menu, copy-to-clipboard (`llms.txt`, citations, DOIs, code), active navigation.
   - `interactive.js` — Scroll progress bar, back-to-top button, viewport-aware scroll reveal, `[data-filter]` search/tag/sort toolbars, lightbox, hover link prefetching.

@@ -9,7 +9,9 @@ on:
       - 'DOMAIN.md'
       - 'latex_cv/**'
       - 'tests/**'
-      - 'tools/**'
+      - 'tools/build_fonts.py'
+      - 'tools/build_icons.py'
+      - 'tools/build_images.py'
       - '.gitignore'
       - '.claude/**'
       - 'index.rst'
@@ -44,7 +46,7 @@ jobs:
           path: node_modules
           key: ${{ runner.os }}-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - name: Build CSS, test & stage site
+      - name: Build CSS & stage site
         # Publish only what the site serves, so node_modules, build config and
         # repo docs never reach the live site.
         run: |
@@ -53,13 +55,13 @@ jobs:
           fi
           ./node_modules/.bin/tailwindcss -i ./input.css -o ./_assets/style.css --minify
           python3 tools/build_search_index.py
-          python3 -m unittest discover -s tests
           mkdir -p _site/.well-known
           cp -r *.html pages _assets _site/
           cp favicon.ico favicon-*.png apple-touch-icon.png android-chrome-*.png site.webmanifest _site/
           cp robots.txt sitemap.xml humans.txt llms.txt llms-full.txt security.txt LICENSE CITATION.cff _site/
           cp security.txt _site/.well-known/security.txt
           rm -f _site/_assets/README.md
+          python3 tools/inline_css.py _site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
@@ -67,23 +69,29 @@ jobs:
           path: '_site'
           include-hidden-files: true
 
+      - name: Test before deploying
+        # Runs after the upload on purpose: a failure still stops the deploy, and the
+        # time it takes lets GitHub register the artifact. Deploying straight after the
+        # upload often failed with "No artifacts named github-pages" and had to retry.
+        run: python3 -m unittest discover -s tests
+
       - name: Deploy to GitHub Pages
         id: deployment
         continue-on-error: true
         uses: actions/deploy-pages@v5
         with:
-          reporting_interval: 2000
+          reporting_interval: 1000
 
       - name: Back off before retry
         if: steps.deployment.outcome == 'failure'
-        run: sleep 5
+        run: sleep 2
 
       - name: Retry deploy on transient Pages error
         id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
         with:
-          reporting_interval: 2000
+          reporting_interval: 1000
 
       - name: Notify IndexNow (Bing, Yandex, DuckDuckGo, Seznam, Naver)
         if: steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success'

@@ -471,7 +471,7 @@
     function ensureInteractive() {
         if (!thisScript || !thisScript.src) return;
         const hasScript = Boolean(document.querySelector('script[src*="interactive.js"]'));
-        const hasCss = Boolean(document.querySelector('link[href*="interactive.css"]'));
+        const hasCss = Boolean(document.querySelector('link[href*="interactive.css"], style[data-inlined-css]'));
         if (hasScript && hasCss) return;
 
         const jsBase = thisScript.src.replace(/[^/]*$/, '');
