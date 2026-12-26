@@ -340,6 +340,7 @@
     // Mark the current page in the navigation for accessibility
     function markActiveNav() {
         const currentPath = window.location.pathname.replace(/\/$/, '/index.html');
+        const isCvSubpage = /\/pages\/cv-(?:academic|technical)\.html$/i.test(currentPath);
         document.querySelectorAll('header nav a[href]').forEach(link => {
             const href = link.getAttribute('href');
             if (!href || href.startsWith('#') || href.startsWith('http') || href.includes('#')) return;
@@ -353,6 +354,8 @@
                         const trigger = parentDropdown.querySelector('.nav-dropdown-btn');
                         if (trigger) trigger.classList.add('active');
                     }
+                } else if (isCvSubpage && /\/pages\/cv\.html$/i.test(resolved)) {
+                    link.classList.add('active');
                 }
             } catch (_) { /* ignore */ }
         });

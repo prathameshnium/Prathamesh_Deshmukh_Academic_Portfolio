@@ -22,7 +22,9 @@ Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathames
 - [Project TupperTransformer](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/Project_TupperTransformer.html): Experimental integer-domain image transformation tool based on a 2018 preprint.
 - [Hardware & Instrumentation](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/hardware-development.html): Integrated Transport Measurement System (ITMS) — LN2 (80–350 K), 9/14 T PPMS (10–370 K), CCR (4–325 K), and Novocontrol broadband impedance platform (4–1400 K).
 - [Materials Physics Lab](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/Sudip_Mukherjee_Materials_Physics_Lab.html): Overview of the Sudip Mukherjee Materials Physics Lab at UGC-DAE CSR Mumbai, its facilities, and members.
-- [Curriculum Vitae (CV)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv.html): Summary of education, research experience, skills, awards, and downloadable Academic and Technical PDF CVs.
+- [Curriculum Vitae (CV Overview)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv.html): Summary of education, research experience, skills, awards, and links to both HTML and PDF Academic and Technical CVs.
+- [Academic CV (HTML)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv-academic.html): Full web-readable Academic CV matching the compiled LaTeX Academic PDF.
+- [Technical CV (HTML)](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/cv-technical.html): Full web-readable Technical CV matching the compiled LaTeX Technical PDF.
 - [Presentations](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/presentations.html): Oral presentations, conference posters, seminars, and schools/workshops attended.
 - [Blog](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/blog.html): Notes on physics, programming, and local AI.
 - [Gallery](https://prathameshnium.github.io/Prathamesh_Deshmukh_Academic_Portfolio/pages/gallery.html): Screenshots and visual items from software projects.
@@ -38,7 +40,7 @@ Static HTML + Tailwind CSS portfolio hosted on GitHub Pages at https://prathames
 
 ## Research Experience
 
-- **PhD Research** (May 2022–present, UGC-DAE CSR Mumbai): Synthesis and characterization of multiferroic composites and low-dimensional copper oxides/cuprates (including BaFe10Sc2O19:KNbO3 composites and Li-substituted CuO); structural and magnetic studies using neutron powder diffraction (including Dhruva reactor, BARC Mumbai), X-ray diffraction, dielectric/magnetodielectric spectroscopy, and magnetometry (VSM); design and fabrication of custom cryogenic probes for liquid nitrogen dewars and a 14 T Quantum Design PPMS; Python-based laboratory instrument automation.
+- **PhD Research** (May 2022–present, UGC-DAE CSR Mumbai): Synthesis and characterization of multiferroic composites and low-dimensional copper oxides/cuprates (including BaFe10Sc2O19:KNbO3 composites and Li-substituted CuO); structural and magnetic studies using neutron powder diffraction (including Dhruva reactor, BARC Mumbai), X-ray diffraction, XPS, FESEM/EDS, broadband dielectric/magnetodielectric spectroscopy, ferroelectric P–E loops, and magnetometry (VSM); in-house ITMS cryogenic probes for liquid nitrogen dewars (80–350 K) and 9/14 T Quantum Design PPMS (10–370 K), cryogen-free CCR platform integration (4–325 K with light illumination), Novocontrol Alpha-AN + ZG4 broadband impedance spectrometer upgrade (3 µHz–20 MHz, 4–1400 K), and Python-based laboratory instrument automation (PICA).
 - **M.Sc. Project** (2021): Literature review on earth-abundant electrocatalytic bifunctional materials for energy conversion and storage applications.
 
 ## Peer-Reviewed Publications (7)
@@ -60,7 +62,7 @@ Author position is explicitly noted.
 
 ## Software & Instrumentation Projects
 
-- **PICA (Python-based Instrument Control and Automation)**: Modular Python suite built on PyVISA and PyMeasure with a Tkinter GUI and multiprocessing process isolation for transport, I-V, R–T, capacitance/dielectric (20 Hz–2 MHz), pyroelectric (~10^-15 A resolution), and memristor measurements across 10^-8 to 10^16 Ω. Supports Keithley, Keysight, Lakeshore, Cryo-con, and Novocontrol hardware; validated with a Quantum Design PPMS (5–380 K, up to 14 T). License: MIT. GitHub: https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation | Docs: https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/ | PyPI: https://pypi.org/project/pica-suite/
+- **PICA (Python-based Instrument Control and Automation)**: Modular Python suite built on PyVISA and PyMeasure with a Tkinter GUI and multiprocessing process isolation for transport, I-V, R–T, capacitance/dielectric (20 Hz–2 MHz), pyroelectric (~10^-15 A resolution), and memristor measurements across 10^-8 to 10^16 Ω. Supports Keithley, Keysight, Lakeshore, Cryo-con, and Novocontrol Alpha-AN hardware; validated with a Quantum Design PPMS (10–370 K, up to 14 T). License: MIT. GitHub: https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation | Docs: https://prathameshnium.github.io/PICA-Python-Instrument-Control-and-Automation/ | PyPI: https://pypi.org/project/pica-suite/
 - **ITMS (Integrated Transport Measurement System)**: Technical overview and supplementary documentation (CC BY-NC-ND 4.0; proprietary design files/CAD/BOM not published) for the modular cryogenic measurement platform at UGC-DAE CSR Mumbai: operational LN2 dewar probe (80–350 K; fA pyroelectric, 10 kV poling, P–E loops, high-R I–V/R–T, dielectric), operational 9/14 T PPMS multifunctional probe (10–370 K, 20 Hz–2 MHz, ≤ 12 × 12 mm, 650 nm laser photo-dielectric), planned upgraded LN2 probe, CCR light-illumination setup (4–325 K), and Novocontrol Alpha-AN + ZG4 broadband impedance upgrade (3 µHz–20 MHz, 4–1400 K), all automated with PICA. GitHub: https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System | Docs: https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/ | llms.txt: https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/llms.txt
 - **Kusanagi-AI**: Open-source (MIT) local and browser-based AI toolkit for researchers. Includes offline Tkinter desktop apps using Ollama (Orochimaru RAG assistant, OneTail multi-model chat, Visualize AI, Kusanagi Local, Hopfield demo) and client-side browser apps (Orochimaru web, Kakashi grounded search) that call user-supplied API keys directly with no intermediary server. GitHub: https://github.com/prathameshnium/Kusanagi-AI | Web: https://prathameshnium.github.io/Kusanagi-AI/
 - **TupperTransformer**: Experimental JavaScript/BigInt web demo applying pixel and translation operations directly to the integer k-value of Tupper's self-referential formula. GitHub: https://github.com/prathameshnium/TupperTransformer | Demo: https://prathameshnium.github.io/TupperTransformer/
@@ -108,12 +110,13 @@ Author position is explicitly noted.
 - **Analysis & Modeling Software**: FullProf Suite (Rietveld refinement), Origin / OriginPro, MATLAB; coursework/hands-on training in COMSOL Multiphysics.
 - **Certificates**: *Master COMSOL Multiphysics Simulation Software* (Udemy, Apr 2025); *FDP/Workshop on DFT Modelling of Materials* (Dec 2023); *NUCLEAR01x: Understanding Nuclear Energy* (DelftX).
 
-## Awards & Recognition
+## Awards, Fellowships & Memberships
 
-- Associated with the SERB-CRG Project Grant (ANRF, DST, Government of India).
+- Project Associate I (Jan 2024–Dec 2025) and Project Associate II (Jan–Nov 2026) under SERB-CRG Grant No. CRG/2022/005676 (ANRF, DST, Government of India).
 - Ranked 3rd in class during M.Sc. 2nd Year Physics.
 - Awarded 2nd rank in a seminar competition at Technotsav-2019 for a presentation on Quantum Computing.
 - Qualified the Savitribai Phule Pune University (SPPU) Ph.D. Entrance Examination.
+- Life Member, Neutron Scattering Society of India (NSSI).
 
 ## How to Cite
 

@@ -1,42 +1,53 @@
 \documentclass[a4paper,10pt]{article}
 \input{sections/preamble}
+\hypersetup{
+    pdftitle={Technical Curriculum Vitae - Prathamesh Keshao Deshmukh},
+    pdfauthor={Prathamesh Keshao Deshmukh}
+}
 
 \begin{document}
 
 \input{sections/header}
 
 \section*{Technical Profile}
-Experimental condensed matter physics PhD scholar specializing in custom cryogenic measurement hardware, low-noise signal conditioning, and Python-based laboratory instrument automation. Lead developer of the open-source PICA automation suite and ITMS cryogenic probe hardware validated up to 14~T and across 24 orders of magnitude in electrical resistance ($10^{-8}$ to $10^{16}~\Omega$).
+Experimental condensed matter physics PhD scholar specializing in custom cryogenic measurement hardware, cryogen-free CCR and broadband impedance spectrometer integration, low-noise signal conditioning, and Python-based laboratory instrument automation. Lead developer of the open-source PICA automation suite and contributor to the ITMS cryogenic measurement platform validated up to 14~T, across 4--1400~K, and over 24 orders of magnitude in electrical resistance ($10^{-8}$ to $10^{16}~\Omega$).
 
 \section*{Core Technical Skills}
 \begin{itemize}[leftmargin=*, itemsep=0.4ex]
     \item \textbf{Lab Automation \& Software:} Python (\texttt{PyVISA}, \texttt{PyMeasure}, NumPy, Pandas, SciPy, Matplotlib, Tkinter), SCPI/GPIB/VISA instrument control, multiprocessing UI-isolated acquisition, OriginPro Python automation (\texttt{originpro}), Git, \LaTeX, HTML/JavaScript.
-    \item \textbf{Instrumentation \& Hardware:} Cryogenic probe design and fabrication (LN$_2$ dewars 77--320~K; Quantum Design PPMS 5--380~K, 14~T), high-vacuum systems ($10^{-5}$~torr), RG178 micro-coaxial low-noise cabling, sapphire thermal stages, custom glass-epoxy PCB layout, opto-electronic laser integration (650~nm), PID temperature control.
-    \item \textbf{Hardware Interfaced:} Keithley (6221, 2182A, 2400, 6517B), Keysight (E4980A, E4991B), LakeShore (340, 350), Cryo-con, Novocontrol Alpha-AN, Quantum Design PPMS, Pfeiffer HiCube Vacuum Station.
-    \item \textbf{Characterization \& Analysis:} Broadband dielectric and magnetodielectric spectroscopy, I--V / R--T / pyroelectric transport, VSM magnetometry, neutron powder diffraction, XRD, UV--Vis/Raman spectroscopy, FullProf Suite, OriginPro, MATLAB; coursework/training in COMSOL Multiphysics.
+    \item \textbf{Instrumentation \& Hardware:} Cryogenic probe design and fabrication (LN$_2$ dewars 80--350~K; Quantum Design PPMS 10--370~K, 9~T / 14~T), cryogen-free CCR platform integration (4--325~K with light illumination), Novocontrol broadband impedance spectrometer upgrade (4--1400~K), high-vacuum systems ($10^{-5}$~torr), low-noise coaxial/triaxial guarding and cabling, sapphire thermal stages, custom glass-epoxy PCB layout, opto-electronic laser integration (650~nm), PID temperature control.
+    \item \textbf{Hardware Interfaced:} Keithley (6221, 2182, 2400, 6517B), Keysight (E4980A, E4991B), Lake Shore (340, 350), Cryo-con 34, SR830 Lock-In Amplifier, SRS PS365 HV Supply, Radiant Technologies Precision Multiferroic II, Novocontrol Alpha-AN + ZG4, Quantum Design PPMS, Pfeiffer Vacuum systems.
+    \item \textbf{Characterization \& Analysis:} Broadband dielectric, impedance, and magnetodielectric spectroscopy (3~$\mu$Hz--20~MHz; 1~MHz--3~GHz RF extension), I--V / R--T / pyroelectric / ferroelectric P--E transport, VSM magnetometry, neutron powder diffraction, XRD, XPS, FESEM/EDS, UV--Vis/Raman spectroscopy, FullProf Suite, OriginPro, MATLAB; coursework/training in COMSOL Multiphysics.
 \end{itemize}
 
 \section*{Key Instrumentation \& Software Projects}
 \begin{itemize}[leftmargin=*, itemsep=0.5ex]
-    \item \textbf{PICA (Python-based Instrument Control and Automation):} \textbf{Deshmukh, P.}, \& Mukherjee, S. Open-source (MIT) modular Python suite (\texttt{pica-suite}, v1.0.8) with a central Tkinter launcher and fault-tolerant multiprocessing architecture automating I--V, R--T, capacitance/dielectric (20~Hz--2~MHz), pyroelectric ($\sim 10^{-15}$~A resolution), and memristor measurements from $10^{-8}$ to $10^{16}~\Omega$. \\
-    \textit{Zenodo DOI:} \href{https://doi.org/10.5281/zenodo.18377216}{10.5281/zenodo.18377216} \quad -- \quad \textit{OSF Preprint (Dec 2025):} \href{https://doi.org/10.17605/OSF.IO/7QK2S}{10.17605/OSF.IO/7QK2S}.
+    \item \textbf{PICA (Python-based Instrument Control and Automation):} \textbf{Deshmukh, P.}, \& Mukherjee, S. Open-source (MIT) modular Python suite (\texttt{pica-suite}, v1.0.8) with a system-first Tkinter launcher and fault-tolerant multiprocessing architecture automating I--V, R--T, capacitance/dielectric (20~Hz--2~MHz), pyroelectric ($\sim 10^{-15}$~A resolution), memristor, and Novocontrol Alpha-AN broadband impedance measurements from $10^{-8}$ to $10^{16}~\Omega$ across CCR, PPMS, and LN$_2$ setups. \\
+    \textit{Zenodo DOI:} \href{https://doi.org/10.5281/zenodo.18377216}{\nolinkurl{https://doi.org/10.5281/zenodo.18377216}} \\
+    \textit{OSF Preprint (Dec 2025):} \href{https://doi.org/10.17605/OSF.IO/7QK2S}{\nolinkurl{https://doi.org/10.17605/OSF.IO/7QK2S}} \\
+    \textit{Repository:} \href{https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation}{\nolinkurl{https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation}}
 
-    \item \textbf{ITMS Hardware (Integrated Transport Measurement System):} Open-source hardware designs (CC BY-SA 4.0) including BOM, wiring schematics, and assembly documentation for modular LN$_2$ (high-voltage pyroelectric \& variable-range transport) and 14~T PPMS multifunctional probes. \\
-    \textit{Repository:} \href{https://github.com/prathameshnium/ITMS-Hardware}{github.com/prathameshnium/ITMS-Hardware} \quad -- \quad \textit{Documentation:} \href{https://prathameshnium.github.io/ITMS-Hardware/}{ITMS Docs}.
+    \item \textbf{ITMS (Integrated Transport Measurement System):} In-house modular cryogenic measurement platform at UGC-DAE CSR Mumbai integrating operational LN$_2$ (80--350~K) and 9~T / 14~T Quantum Design PPMS (10--370~K) inserts, a newly installed cryogen-free CCR light-illumination platform (4--325~K, Lake Shore 350), and an upgraded Novocontrol Alpha-AN + ZG4 broadband impedance spectrometer (3~$\mu$Hz--20~MHz, $10~\text{m}\Omega$--$100~\text{T}\Omega$, $\tan\delta$ resolution $10^{-5}$, 4--1400~K across CCR, LN$_2$ gas flow, and high-temperature stages), all operated via PICA. Repository provides technical overview and supplementary documentation only (CC BY-NC-ND 4.0; proprietary design files/BOM not published). \\
+    \textit{Documentation:} \href{https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/}{\nolinkurl{https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/}} \\
+    \textit{Repository:} \href{https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System}{\nolinkurl{https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System}}
 
-    \item \textbf{Kusanagi-AI:} Open-source (MIT) local and browser-based AI toolkit for researchers using Ollama (offline Tkinter desktop apps for RAG over PDFs and multi-model chat) and client-side API workflows with no intermediary server. \href{https://github.com/prathameshnium/Kusanagi-AI}{github.com/prathameshnium/Kusanagi-AI}.
+    \item \textbf{Kusanagi-AI:} Open-source (MIT) local and browser-based AI toolkit for researchers using Ollama (offline Tkinter desktop apps for RAG over PDFs and multi-model chat) and client-side API workflows with no intermediary server. \href{https://github.com/prathameshnium/Kusanagi-AI}{\nolinkurl{https://github.com/prathameshnium/Kusanagi-AI}}
 
     \item \textbf{Analysis \& Automation Toolkits:} \href{https://github.com/prathameshnium/Solid-State-Physics-Calculators}{Solid-State-Physics-Calculators} (Arrhenius, Mott-VRH, Curie--Weiss fits), \href{https://github.com/prathameshnium/Python-for-OriginPro}{Python-for-OriginPro} (\texttt{originpro} plotting/fitting pipelines), and \href{https://github.com/prathameshnium/Physics-Simulation-Toolkit}{Physics-Simulation-Toolkit} (Ising \& dielectric simulations).
 
-    \item \textbf{Lean 4 Formalization Contributor:} Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community \href{https://github.com/lefttosolve2/open-math-agents}{\texttt{open-math-agents}} repository (\href{https://lefttosolve.com/a/prathameshnium}{Left to Solve profile}).
+    \item \textbf{Lean 4 Formalization Contributor:} Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community \href{https://github.com/lefttosolve2/open-math-agents}{\texttt{open-math-agents}} repository (\mbox{\href{https://lefttosolve.com/a/prathameshnium}{\nolinkurl{https://lefttosolve.com/a/prathameshnium}}}).
 \end{itemize}
 
-\newpage
 \input{sections/education}
 \input{sections/phd_research}
 \input{sections/publications}
 \input{sections/conferences}
 \input{sections/awards}
 \input{sections/certificates}
+
+\vspace{1.2em}
+\begin{flushright}
+    \textit{\small Last updated: \today \quad -- \quad Mumbai, India}
+\end{flushright}
 
 \end{document}

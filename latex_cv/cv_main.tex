@@ -1,5 +1,9 @@
 \documentclass[a4paper,10pt]{article}
 \input{sections/preamble}
+\hypersetup{
+    pdftitle={Academic Curriculum Vitae - Prathamesh Keshao Deshmukh},
+    pdfauthor={Prathamesh Keshao Deshmukh}
+}
 
 \begin{document}
 
@@ -8,21 +12,25 @@
 
 \section*{Research Interests}
 \begin{itemize}[leftmargin=*, itemsep=0.2ex]
-    \item Multiferroic magnetoelectric composites and low-dimensional cuprates
-    \item Heterostructures / multi-layer structures and spin--charge--lattice coupling
-    \item Custom cryogenic instrumentation and scientific Python automation
+    \item Multiferroic magnetoelectric composites (strain-mediated and flexomagnetoelectric coupling) and low-dimensional cuprates
+    \item Heterostructures and spin--charge--lattice coupling
+    \item Broadband dielectric / impedance spectroscopy, custom cryogenic instrumentation, and scientific Python automation
 \end{itemize}
 
 \input{sections/publications}
 
-\section*{Software, Open Hardware \& Other Projects}
+\section*{Software, Instrumentation \& Other Projects}
 \begin{itemize}[leftmargin=*, itemsep=0.5ex]
-    \item \textbf{PICA (Python-based Instrument Control and Automation):} \textbf{Deshmukh, P.}, \& Mukherjee, S. Open-source MIT-licensed Python suite (\texttt{pica-suite}, v1.0.8) automating transport, I--V, R--T, dielectric (20~Hz--2~MHz), and pyroelectric ($\sim 10^{-15}$~A) measurements across $10^{-8}$ to $10^{16}~\Omega$ using \texttt{PyVISA}/\texttt{PyMeasure} and process isolation. \\
-    \textit{Zenodo DOI:} \href{https://doi.org/10.5281/zenodo.18377216}{10.5281/zenodo.18377216} \quad -- \quad \textit{OSF Preprint (Dec 2025):} \href{https://doi.org/10.17605/OSF.IO/7QK2S}{10.17605/OSF.IO/7QK2S}.
+    \item \textbf{PICA (Python-based Instrument Control and Automation):} \textbf{Deshmukh, P.}, \& Mukherjee, S. Open-source MIT-licensed Python suite (\texttt{pica-suite}, v1.0.8) automating transport, I--V, R--T, dielectric (20~Hz--2~MHz), pyroelectric ($\sim 10^{-15}$~A), and Novocontrol Alpha-AN broadband impedance measurements across $10^{-8}$ to $10^{16}~\Omega$ using \texttt{PyVISA}/\texttt{PyMeasure} and process isolation across CCR, PPMS, and LN$_2$ setups. \\
+    \textit{Zenodo DOI:} \href{https://doi.org/10.5281/zenodo.18377216}{\nolinkurl{https://doi.org/10.5281/zenodo.18377216}} \\
+    \textit{OSF Preprint (Dec 2025):} \href{https://doi.org/10.17605/OSF.IO/7QK2S}{\nolinkurl{https://doi.org/10.17605/OSF.IO/7QK2S}} \\
+    \textit{Repository:} \href{https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation}{\nolinkurl{https://github.com/prathameshnium/PICA-Python-Instrument-Control-and-Automation}}
 
-    \item \textbf{ITMS Hardware (Integrated Transport Measurement System):} Open-source hardware designs (CC BY-SA 4.0) with BOM, wiring schematics, and assembly documentation for modular LN$_2$ (77--320~K) and 14~T Quantum Design PPMS (5--380~K) cryogenic probes. \href{https://github.com/prathameshnium/ITMS-Hardware}{github.com/prathameshnium/ITMS-Hardware}.
+    \item \textbf{ITMS (Integrated Transport Measurement System):} In-house modular cryogenic measurement platform at UGC-DAE CSR Mumbai combining operational LN$_2$ (80--350~K) and 9~T / 14~T Quantum Design PPMS (10--370~K) probes, a newly installed cryogen-free CCR light-illumination platform (4--325~K), and an upgraded Novocontrol Alpha-AN + ZG4 broadband impedance spectrometer (3~$\mu$Hz--20~MHz, 4--1400~K), operated via PICA. Technical overview and supplementary documentation only (CC BY-NC-ND 4.0; proprietary design files/BOM not published). \\
+    \textit{Documentation:} \href{https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/}{\nolinkurl{https://prathameshnium.github.io/ITMS-Integrated-Transport-Measurement-System/}} \\
+    \textit{Repository:} \href{https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System}{\nolinkurl{https://github.com/prathameshnium/ITMS-Integrated-Transport-Measurement-System}}
 
-    \item \textbf{Lean 4 Formalization Contributor:} Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community \href{https://github.com/lefttosolve2/open-math-agents}{\texttt{open-math-agents}} repository (\href{https://lefttosolve.com/a/prathameshnium}{Left to Solve profile}).
+    \item \textbf{Lean 4 Formalization Contributor:} Contributing AI-assisted, kernel-checked Lean 4 proofs and reductions for OEIS conjectures and number theory problems to the community \href{https://github.com/lefttosolve2/open-math-agents}{\texttt{open-math-agents}} repository (\mbox{\href{https://lefttosolve.com/a/prathameshnium}{\nolinkurl{https://lefttosolve.com/a/prathameshnium}}}).
 \end{itemize}
 
 \input{sections/phd_research}
@@ -30,8 +38,8 @@
 
 \section*{Skills}
 \begin{itemize}[leftmargin=*, itemsep=0.4ex]
-    \item \textbf{Experimental \& Instrumentation:} Ceramic and sol-gel synthesis; broadband dielectric and magnetodielectric spectroscopy; neutron powder diffraction; X-ray diffraction (XRD); magnetometry (VSM); AC susceptibility; UV--Vis and Raman spectroscopy; custom cryogenic probe fabrication, vacuum systems ($10^{-5}$~torr), and low-noise wiring/PCB layout.
-    \item \textbf{Programming \& Automation:} Python (\texttt{PyVISA}, \texttt{PyMeasure}, NumPy, Pandas, SciPy, Matplotlib, Tkinter); SCPI/GPIB instrument control (Keithley, Keysight, Lakeshore, Cryo-con, Novocontrol); Git; \LaTeX.
+    \item \textbf{Experimental \& Instrumentation:} Ceramic and sol-gel synthesis; broadband dielectric, impedance, and magnetodielectric spectroscopy (4--1400~K); neutron powder diffraction; X-ray diffraction (XRD); magnetometry (VSM); AC susceptibility; ferroelectric P--E loops and pyroelectric transport; XPS, FESEM/EDS, UV--Vis, and Raman spectroscopy; cryogenic probe fabrication, CCR integration, vacuum systems ($10^{-5}$~torr), and low-noise wiring/PCB layout.
+    \item \textbf{Programming \& Automation:} Python (\texttt{PyVISA}, \texttt{PyMeasure}, NumPy, Pandas, SciPy, Matplotlib, Tkinter); SCPI/GPIB instrument control (Keithley, Keysight, Lake Shore, Cryo-con, SR830, Novocontrol Alpha-AN); Git; \LaTeX.
     \item \textbf{Analysis \& Modeling:} FullProf Suite (Rietveld refinement), Origin / OriginPro, MATLAB; coursework/training in COMSOL Multiphysics.
 \end{itemize}
 

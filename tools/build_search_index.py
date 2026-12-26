@@ -21,6 +21,8 @@ PAGES = [
     "blog.html",
     "computational-works.html",
     "cv.html",
+    "cv-academic.html",
+    "cv-technical.html",
     "gallery.html",
     "hardware-development.html",
     "presentations.html",

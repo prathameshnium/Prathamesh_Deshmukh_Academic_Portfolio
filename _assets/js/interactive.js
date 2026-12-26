@@ -73,6 +73,7 @@
     // ---------- Scroll reveal ----------
     function setupReveal() {
         if (reduceMotion || !('IntersectionObserver' in window)) return;
+        if (document.body.classList.contains('cv-doc-page')) return;
 
         const selector = [
             'main .card-link',

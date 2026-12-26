@@ -585,6 +585,220 @@ main > section + section {
     to { opacity: 0.3; }
 }
 
+/* ---------- CV Hub Variant Cards & LaTeX-Style Web CV Document ---------- */
+.cv-variant-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2.25rem;
+}
+@media (min-width: 768px) {
+    .cv-variant-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+.cv-variant-card {
+    background: var(--ix-card);
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 0.75rem;
+    padding: 1.35rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.cv-variant-card:hover {
+    border-color: var(--ix-accent);
+    box-shadow: 0 8px 20px rgba(245, 158, 11, 0.08);
+}
+.cv-variant-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+.cv-toolbar {
+    max-width: 54rem;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+.cv-toolbar-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+.cv-switch-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    color: var(--ix-text);
+    background: var(--ix-card);
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+.cv-switch-link:hover {
+    border-color: var(--ix-accent);
+    color: var(--ix-accent);
+}
+.cv-switch-link:focus-visible {
+    border-color: var(--ix-accent);
+    color: var(--ix-accent);
+    outline: 2px solid var(--ix-accent);
+    outline-offset: 2px;
+}
+.cv-switch-link--active {
+    background: var(--ix-accent);
+    border-color: var(--ix-accent);
+    color: var(--ix-bg);
+}
+.cv-switch-link--active:hover {
+    background: var(--ix-accent);
+    color: var(--ix-bg);
+}
+.cv-switch-link--active:focus-visible {
+    background: var(--ix-accent);
+    color: var(--ix-bg);
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+.cv-sheet {
+    max-width: 54rem;
+    margin: 0 auto;
+    background: #fdfdfc;
+    color: #111827;
+    font-family: 'Junicode', Georgia, 'Times New Roman', serif;
+    font-size: 1.04rem;
+    line-height: 1.55;
+    padding: 2.5rem 2.75rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+@media (max-width: 640px) {
+    .cv-sheet {
+        padding: 1.5rem 1.25rem;
+        font-size: 0.98rem;
+    }
+}
+.cv-doc-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+.cv-doc-kicker {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 0.25rem;
+}
+.cv-doc-name {
+    font-size: 2.35rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #030712;
+    margin: 0 0 0.65rem;
+}
+@media (max-width: 640px) {
+    .cv-doc-name {
+        font-size: 1.85rem;
+    }
+}
+.cv-doc-meta {
+    margin: 0.2rem 0;
+    font-size: 0.96rem;
+    color: #1f2937;
+}
+.cv-doc-privacy {
+    margin-top: 0.55rem;
+    font-size: 0.88rem;
+    font-style: italic;
+    color: #4b5563;
+}
+.cv-doc-section {
+    margin-top: 1.35rem;
+}
+.cv-doc-section > p {
+    margin-bottom: 0.45rem;
+}
+.cv-doc-heading {
+    font-size: 1.22rem;
+    font-weight: 700;
+    color: #030712;
+    border-bottom: 1px solid #1f2937;
+    padding-bottom: 0.2rem;
+    margin: 0 0 0.65rem;
+}
+.cv-doc-list {
+    list-style-type: disc;
+    padding-left: 1.4rem;
+    margin: 0;
+}
+.cv-doc-list li {
+    margin-bottom: 0.45rem;
+}
+.cv-doc-olist {
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+    margin: 0;
+}
+.cv-doc-olist li {
+    margin-bottom: 0.55rem;
+}
+.cv-doc-sub {
+    display: block;
+    color: #1f2937;
+}
+.cv-doc-link {
+    color: #1d4ed8;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.cv-doc-link:hover {
+    text-decoration: underline;
+}
+.cv-doc-link:focus-visible {
+    text-decoration: underline;
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+.cv-doc-mono {
+    font-family: 'SF Mono', 'Fira Code', Consolas, monospace;
+    font-size: 0.86em;
+    color: #111827;
+}
+.cv-doc-table {
+    margin: 0.65rem auto;
+    border-collapse: collapse;
+    border-top: 2px solid #111827;
+    border-bottom: 2px solid #111827;
+}
+.cv-doc-table th,
+.cv-doc-table td {
+    text-align: left;
+    padding: 0.28rem 1rem 0.28rem 0.45rem;
+    vertical-align: top;
+}
+.cv-doc-table th {
+    font-weight: 700;
+    color: #030712;
+    white-space: nowrap;
+}
+.cv-doc-signoff {
+    margin-top: 1.25rem;
+    text-align: right;
+    color: #111827;
+}
+
 /* ---------- Motion preferences + print ---------- */
 @media (prefers-reduced-motion: reduce) {
     .js-reveal {
@@ -603,5 +817,38 @@ main > section + section {
     #back-to-top,
     .filter-bar,
     .llm-copy-btn,
-    .lightbox { display: none !important; }
+    .lightbox,
+    .cv-toolbar { display: none !important; }
+    body.cv-doc-page {
+        background: #ffffff !important;
+        color: #111827 !important;
+    }
+    body.cv-doc-page #site-header,
+    body.cv-doc-page #site-footer {
+        display: none !important;
+    }
+    body.cv-doc-page main {
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: none !important;
+    }
+    body.cv-doc-page .cv-sheet {
+        max-width: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+        background: #ffffff !important;
+    }
+    body.cv-doc-page .cv-doc-heading {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+    body.cv-doc-page .cv-doc-list li,
+    body.cv-doc-page .cv-doc-olist li,
+    body.cv-doc-page .cv-doc-table,
+    body.cv-doc-page .cv-doc-signoff {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
 }

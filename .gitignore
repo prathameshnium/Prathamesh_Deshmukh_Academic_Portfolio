@@ -13,3 +13,7 @@ latex_cv/*.fdb_latexmk
 latex_cv/*.synctex.gz
 latex_cv/*.toc
 latex_cv/build/
+
+# Python bytecode
+__pycache__/
+*.pyc

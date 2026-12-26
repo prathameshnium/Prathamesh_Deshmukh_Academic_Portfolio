@@ -93,7 +93,7 @@
                          class="w-32 h-32 mx-auto mb-6">
                     <h1 class="text-3xl md:text-5xl font-bold section-title mb-4">PICA: Python-based Instrument Control &amp; Automation</h1>
                     <p class="text-lg text-slate max-w-2xl mx-auto mb-6 leading-relaxed">
-                        Open-source modular Python suite for laboratory transport measurements covering <strong>24 orders of magnitude (10<sup>&minus;8</sup> to 10<sup>16</sup> &Omega;)</strong>. Orchestrates Keithley, Keysight, Lake Shore, Cryo-con, and Novocontrol hardware over GPIB/VISA/SCPI with process-isolated GUI modules. Validated on a Quantum Design PPMS (5&ndash;380 K, up to 14 T).
+                        Open-source modular Python suite for laboratory transport measurements covering <strong>24 orders of magnitude (10<sup>&minus;8</sup> to 10<sup>16</sup> &Omega;)</strong>. Orchestrates Keithley, Keysight, Lake Shore, Cryo-con, and Novocontrol hardware over GPIB/VISA/SCPI with process-isolated GUI modules. Validated on a Quantum Design PPMS (10&ndash;370 K, up to 14 T).
                     </p>
 
                     <!-- Essential Status Badges -->
@@ -232,9 +232,9 @@
                             <td class="px-6 py-3">&plusmn;200 V source, per-run compliance</td>
                         </tr>
                         <tr>
-                            <td class="px-6 py-3 font-semibold text-white">Broadband Dielectric <em>(experimental)</em></td>
+                            <td class="px-6 py-3 font-semibold text-white">Broadband Dielectric</td>
                             <td class="px-6 py-3">Novocontrol Alpha-AN + ZG4</td>
-                            <td class="px-6 py-3">20 Hz &ndash; 10 MHz (under hardware testing)</td>
+                            <td class="px-6 py-3">3 &mu;Hz &ndash; 20 MHz (WinDETA-compatible output)</td>
                         </tr>
                         <tr>
                             <td class="px-6 py-3 font-semibold text-white">AC Transport <em>(experimental)</em></td>
@@ -442,8 +442,8 @@ python -B -m pytest -p no:cacheprovider</code></pre>
             <p class="text-sm text-slate text-center mb-8">Released 27 October 2026 &middot; Upgrade with <code>pip install --upgrade pica-suite</code></p>
             <div class="grid md:grid-cols-3 gap-6">
                 <div class="card p-6 rounded-lg">
-                    <p class="font-bold text-accent-orange mb-1">Novocontrol Alpha-AN (experimental)</p>
-                    <p class="text-sm text-slate">C&ndash;V, calibration (REF, load-short, open), temperature-step frequency scan, and temperature scan modules writing WinDETA-compatible files (under testing on Novocontrol hardware).</p>
+                    <p class="font-bold text-accent-orange mb-1">Novocontrol Alpha-AN</p>
+                    <p class="text-sm text-slate">C&ndash;V, calibration (REF, load-short, open), temperature-step frequency scan, and temperature scan modules writing WinDETA-compatible files.</p>
                 </div>
                 <div class="card p-6 rounded-lg">
                     <p class="font-bold text-accent-orange mb-1">Smaller Package &amp; Faster Launcher</p>
